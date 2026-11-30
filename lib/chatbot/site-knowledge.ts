@@ -989,6 +989,27 @@ The Galactic Activation is held by the Modern Mystery School UK. You will find d
 Dates & Sign-Up on MMS UK
 Hello, I would like to ask about the Galactic Activation.
 
+## PAGE: /get-started
+Your First Step
+Let's Get Started
+Choose your session and book a time that works for you
+Book a Free Call
+Learn more
+Free Consultation Call
+30 minutes, on Zoom
+A space to connect with us, share where you are and what you are looking for, and find your right next step together. Whether you're curious about the work or looking for clarity in one area of your life, this call is here for you.
+2 hours, in person
+8.500 CZK
+Activates 22 of your 24 strands of DNA, so you can hold more Light and step into your highest potential. The first step for most people.
+About 1 hour, in person
+3.669 CZK
+For when other people's negativity weighs on you. Clears what isn't yours and brings back your lightness.
+For when someone still lives in your thoughts and it costs you energy. Releases the cords that keep you tied to the past.
+The next step after the Life Activation. Awakens and anchors your soul and spirit into your body.
+Have You Chosen a Package?
+Write to us and tell us which package you chose. We'll plan your sessions and classes together with you.
+Hello, I would like to start with one of your packages.
+
 ## PAGE: /healers-academy
 The Second Level of Initiation
 Train as a certified practitioner in the lineage of King Salomon
@@ -1974,6 +1995,7 @@ Healing & Workshops
 Workshops
 About
 Begin Your Journey
+Packages
 Meditation and Prayer
 Classes & Workshops
 All Healing Modalities
@@ -1993,6 +2015,30 @@ Know thyself, and thou shalt know
 the universe and the gods
 Inscribed at the Temple of Apollo · Delphi
 Milky Way over the Temple of Poseidon, Sounion · Kouts182, CC BY-SA 4.0
+
+## PAGE: /packages
+For Those Ready to Commit to Their Journey
+Packages
+A clear path of healing and self-mastery, walked as one journey
+Why Choose a Package?
+Our packages are created for those who feel ready to commit fully to their journey. They bring together powerful sessions and classes in an order that has proven itself again and again, so that each step prepares you for the next. If you are serious about your healing and your self-mastery, a package is the most supportive way to begin your transformation.
+When you give yourself a clear path, the shifts go deeper: a stronger sense of purpose, a clearer sense of who you are, and a new way of being, with more joy, abundance and Light in your life.
+Let's Get Started
+The beginning
+Awaken
+Release what weighs on you, awaken your DNA and spirit, and step into the lineage through your initiation.
+The deepening
+Alchemy
+The beginning, deepened by Isis Healing and two classes that open your inner senses.
+The full transformation
+Transformation
+The beginning, followed by ten sessions of deep purification of your aura through the King Salomon Healing Modality.
+A Package Made for You
+We also create packages around your own needs. Tell us where you are on your journey, and we will shape a path together.
+Hello, I would like to ask about your packages.
+Please reach out to us with any questions. We are happy to talk it through with you.
+See the Packages
+Real change asks for a sincere wish and steady commitment.
 
 ## PAGE: /
 Know thyself, and thou shalt know
@@ -2969,6 +3015,7 @@ Healing & Workshops
 About
 Begin Your Journey
 Our Mission
+Packages
 Meditation and Prayer
 All Healing Modalities
 Specialty Healings (KSHM)
@@ -3248,6 +3295,7 @@ Workshops
 About
 Begin Your Journey
 Our Mission
+Packages
 Meditation and Prayer
 Classes & Workshops
 All Healing Modalities
@@ -3344,6 +3392,7 @@ Workshops
 About
 Begin Your Journey
 Our Mission
+Packages
 Meditation and Prayer
 Classes & Workshops
 All Healing Modalities

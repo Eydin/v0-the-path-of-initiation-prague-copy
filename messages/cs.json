@@ -19,6 +19,7 @@
     "beginJourney": "Začněte svou cestu",
     "nav": {
       "mission": "Naše poslání",
+      "packages": "Balíčky",
       "meditationPrayer": "Meditace a modlitba",
       "workshops": "Kurzy a workshopy",
       "healings": "Všechny léčebné modality",
@@ -4033,5 +4034,76 @@
     "duration": "10 × 2 hodiny",
     "bookingNote": "Tímto rezervujete první z deseti dvouhodinových sezení, konzultaci, osobně v Praze (Vršovice), za plnou cenu programu. Devět léčebných sezení naplánujeme společně s vámi při setkání.",
     "inquiry": "Dobrý den, mám zájem o aurickou oblast KSHM."
+  },
+  "PackagesPage": {
+    "heroEyebrow": "Pro ty, kdo jsou připraveni oddat se své cestě",
+    "heroTitle": "Balíčky",
+    "heroSubtitle": "Jasná cesta uzdravení a sebeovládání, prožitá jako jedna pouť",
+    "whyHeading": "Proč si vybrat balíček?",
+    "whyBody1": "Naše balíčky jsou vytvořeny pro ty, kdo cítí, že jsou připraveni plně se oddat své cestě. Spojují mocná sezení a kurzy v pořadí, které se znovu a znovu osvědčuje, takže každý krok vás připraví na ten další. Pokud to se svým uzdravením a sebeovládáním myslíte vážně, je balíček tím nejpodporujícím způsobem, jak začít svou proměnu.",
+    "whyBody2": "Když si dopřejete jasnou cestu, proměny jdou hlouběji: silnější pocit smyslu, jasnější vědomí toho, kým jste, a nový způsob bytí, s více radostí, hojností a Světlem ve vašem životě.",
+    "includedInEmpower": "Zahrnuto v {brand}",
+    "empowerItem": "{brand} + iniciace (dvoudenní kurz)",
+    "kshmItem": "{name} (10 sezení)",
+    "save": "Ušetříte {amount}",
+    "getStarted": "Začněme",
+    "awaken": {
+      "eyebrow": "Začátek",
+      "name": "Probuzení",
+      "text": "Uvolněte, co vás tíží, probuďte svou DNA a ducha a skrze iniciaci vstupte do linie."
+    },
+    "alchemy": {
+      "eyebrow": "Prohloubení",
+      "name": "Alchymie",
+      "text": "Začátek, prohloubený léčením Isis a dvěma kurzy, které otevírají vaše vnitřní smysly."
+    },
+    "transformation": {
+      "eyebrow": "Úplná proměna",
+      "name": "Proměna",
+      "text": "Začátek, po kterém následuje deset sezení hlubokého očištění vaší aury prostřednictvím King Salomon Healing Modality."
+    },
+    "customHeading": "Balíček vytvořený pro vás",
+    "customBody": "Vytváříme také balíčky podle vašich potřeb. Řekněte nám, kde se na své cestě nacházíte, a společně vytvoříme cestu pro vás.",
+    "inquiry": "Dobrý den, rád/a bych se zeptal/a na vaše balíčky.",
+    "whyBody3": "S jakoukoli otázkou se na nás obraťte. Rádi si o tom s vámi promluvíme.",
+    "seePackages": "Prohlédnout balíčky",
+    "whyStatement": "Skutečná změna vyžaduje upřímné přání a vytrvalé odhodlání."
+  },
+  "GetStartedPage": {
+    "heroEyebrow": "Váš první krok",
+    "heroTitle": "Začněme",
+    "heroSubtitle": "Vyberte si sezení a zarezervujte si čas, který vám vyhovuje",
+    "book": "Rezervovat",
+    "bookCall": "Rezervovat bezplatný hovor",
+    "learnMore": "Více informací",
+    "call": {
+      "name": "Bezplatný konzultační hovor",
+      "duration": "30 minut, přes Zoom",
+      "price": "Zdarma",
+      "text": "Prostor spojit se s námi, sdílet, kde se právě nacházíte a co hledáte, a společně najít váš správný další krok. Ať vás tato práce jen zajímá, nebo hledáte jasnost v jedné oblasti svého života, tento hovor je tu pro vás."
+    },
+    "lifeActivation": {
+      "duration": "2 hodiny, osobně",
+      "price": "8.500 CZK",
+      "text": "Aktivuje 22 z vašich 24 vláken DNA, abyste mohli pojmout více Světla a vstoupit do svého nejvyššího potenciálu. Pro většinu lidí první krok."
+    },
+    "negativeEnergy": {
+      "duration": "Asi 1 hodina, osobně",
+      "price": "3.669 CZK",
+      "text": "Když vás tíží negativita druhých. Očistí to, co není vaše, a vrátí vám lehkost."
+    },
+    "cordCutting": {
+      "duration": "Asi 1 hodina, osobně",
+      "price": "3.669 CZK",
+      "text": "Když vám někdo stále zůstává v myšlenkách a stojí vás to energii. Uvolní pouta, která vás drží v minulosti."
+    },
+    "fullSpirit": {
+      "duration": "2 hodiny, osobně",
+      "price": "8.500 CZK",
+      "text": "Další krok po Life Activation. Probouzí a ukotvuje vaši duši a ducha ve vašem těle."
+    },
+    "packageHeading": "Vybrali jste si balíček?",
+    "packageBody": "Napište nám, který balíček jste si vybrali. Vaše sezení a kurzy naplánujeme společně s vámi.",
+    "inquiry": "Dobrý den, rád/a bych začal/a s jedním z vašich balíčků."
   }
 }

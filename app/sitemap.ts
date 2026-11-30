@@ -11,6 +11,8 @@ const CORE_ROUTES = [
   "/our-mission",
   "/lineage",
   "/community",
+  "/packages",
+  "/get-started",
   "/calendar",
   "/testimonials",
   "/certifications",

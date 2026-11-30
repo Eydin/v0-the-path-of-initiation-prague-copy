@@ -19,6 +19,7 @@
     "beginJourney": "Begin Your Journey",
     "nav": {
       "mission": "Our Mission",
+      "packages": "Packages",
       "meditationPrayer": "Meditation and Prayer",
       "workshops": "Classes & Workshops",
       "healings": "All Healing Modalities",
@@ -4033,5 +4034,76 @@
     "duration": "10 × 2 Hours",
     "bookingNote": "This books the first of your ten 2-hour sessions, the consultation, in person in Prague (Vršovice), at the full programme price. We'll schedule the nine healing sessions together with you when you meet.",
     "inquiry": "Hello, I am interested in the KSHM Auric Region."
+  },
+  "PackagesPage": {
+    "heroEyebrow": "For Those Ready to Commit to Their Journey",
+    "heroTitle": "Packages",
+    "heroSubtitle": "A clear path of healing and self-mastery, walked as one journey",
+    "whyHeading": "Why Choose a Package?",
+    "whyBody1": "Our packages are created for those who feel ready to commit fully to their journey. They bring together powerful sessions and classes in an order that has proven itself again and again, so that each step prepares you for the next. If you are serious about your healing and your self-mastery, a package is the most supportive way to begin your transformation.",
+    "whyBody2": "When you give yourself a clear path, the shifts go deeper: a stronger sense of purpose, a clearer sense of who you are, and a new way of being, with more joy, abundance and Light in your life.",
+    "includedInEmpower": "Included in {brand}",
+    "empowerItem": "{brand} + Initiation (2-day class)",
+    "kshmItem": "{name} (10 sessions)",
+    "save": "Save {amount}",
+    "getStarted": "Let's Get Started",
+    "awaken": {
+      "eyebrow": "The beginning",
+      "name": "Awaken",
+      "text": "Release what weighs on you, awaken your DNA and spirit, and step into the lineage through your initiation."
+    },
+    "alchemy": {
+      "eyebrow": "The deepening",
+      "name": "Alchemy",
+      "text": "The beginning, deepened by Isis Healing and two classes that open your inner senses."
+    },
+    "transformation": {
+      "eyebrow": "The full transformation",
+      "name": "Transformation",
+      "text": "The beginning, followed by ten sessions of deep purification of your aura through the King Salomon Healing Modality."
+    },
+    "customHeading": "A Package Made for You",
+    "customBody": "We also create packages around your own needs. Tell us where you are on your journey, and we will shape a path together.",
+    "inquiry": "Hello, I would like to ask about your packages.",
+    "whyBody3": "Please reach out to us with any questions. We are happy to talk it through with you.",
+    "seePackages": "See the Packages",
+    "whyStatement": "Real change asks for a sincere wish and steady commitment."
+  },
+  "GetStartedPage": {
+    "heroEyebrow": "Your First Step",
+    "heroTitle": "Let's Get Started",
+    "heroSubtitle": "Choose your session and book a time that works for you",
+    "book": "Book",
+    "bookCall": "Book a Free Call",
+    "learnMore": "Learn more",
+    "call": {
+      "name": "Free Consultation Call",
+      "duration": "30 minutes, on Zoom",
+      "price": "Free",
+      "text": "A space to connect with us, share where you are and what you are looking for, and find your right next step together. Whether you're curious about the work or looking for clarity in one area of your life, this call is here for you."
+    },
+    "lifeActivation": {
+      "duration": "2 hours, in person",
+      "price": "8.500 CZK",
+      "text": "Activates 22 of your 24 strands of DNA, so you can hold more Light and step into your highest potential. The first step for most people."
+    },
+    "negativeEnergy": {
+      "duration": "About 1 hour, in person",
+      "price": "3.669 CZK",
+      "text": "For when other people's negativity weighs on you. Clears what isn't yours and brings back your lightness."
+    },
+    "cordCutting": {
+      "duration": "About 1 hour, in person",
+      "price": "3.669 CZK",
+      "text": "For when someone still lives in your thoughts and it costs you energy. Releases the cords that keep you tied to the past."
+    },
+    "fullSpirit": {
+      "duration": "2 hours, in person",
+      "price": "8.500 CZK",
+      "text": "The next step after the Life Activation. Awakens and anchors your soul and spirit into your body."
+    },
+    "packageHeading": "Have You Chosen a Package?",
+    "packageBody": "Write to us and tell us which package you chose. We'll plan your sessions and classes together with you.",
+    "inquiry": "Hello, I would like to start with one of your packages."
   }
 }

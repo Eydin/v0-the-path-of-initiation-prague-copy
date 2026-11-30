@@ -89,6 +89,9 @@ export function Header() {
         {/* Desktop Navigation */}
         <nav className="hidden items-center gap-7 lg:flex">
           <DropdownLink label={t("activationsGroup")} items={activations} />
+          <Link href="/packages" className="text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary">
+            {t("nav.packages")}
+          </Link>
           <DropdownLink label={t("healingGroup")} items={healing} />
           <DropdownLink label={t("workshopsGroup")} items={workshops} />
           <DropdownLink label={t("aboutGroup")} items={aboutLinks} />
@@ -142,6 +145,13 @@ export function Header() {
                 ))}
               </div>
             </div>
+            <Link
+              href="/packages"
+              className="font-serif text-xs uppercase tracking-[0.3em] text-primary"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              {t("nav.packages")}
+            </Link>
             <div>
               <p className="mb-2 font-serif text-xs uppercase tracking-[0.3em] text-primary">{t("healingGroup")}</p>
               <div className="flex flex-col gap-2.5 pl-1">

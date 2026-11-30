@@ -19,6 +19,7 @@
     "beginJourney": "Beginne deine Reise",
     "nav": {
       "mission": "Unsere Mission",
+      "packages": "Pakete",
       "meditationPrayer": "Meditation und Gebet",
       "workshops": "Kurse & Workshops",
       "healings": "Alle Heilmethoden",
@@ -4033,5 +4034,76 @@
     "duration": "10 × 2 Stunden",
     "bookingNote": "Dies bucht die erste deiner zehn zweistündigen Sitzungen, das Beratungsgespräch, persönlich in Prag (Vršovice), zum vollen Programmpreis. Die neun Heilsitzungen planen wir gemeinsam mit dir, wenn wir uns treffen.",
     "inquiry": "Hallo, ich interessiere mich für die KSHM-Aura-Region."
+  },
+  "PackagesPage": {
+    "heroEyebrow": "Für alle, die bereit sind, sich ihrem Weg zu verpflichten",
+    "heroTitle": "Pakete",
+    "heroSubtitle": "Ein klarer Weg der Heilung und Selbstmeisterung, gegangen als eine Reise",
+    "whyHeading": "Warum ein Paket?",
+    "whyBody1": "Unsere Pakete sind für alle geschaffen, die sich bereit fühlen, sich ganz ihrem Weg zu verpflichten. Sie verbinden kraftvolle Sitzungen und Kurse in einer Reihenfolge, die sich immer wieder bewährt hat, sodass jeder Schritt dich auf den nächsten vorbereitet. Wenn es dir ernst ist mit deiner Heilung und deiner Selbstmeisterung, ist ein Paket der unterstützendste Weg, deine Verwandlung zu beginnen.",
+    "whyBody2": "Wenn du dir einen klaren Weg schenkst, gehen die Veränderungen tiefer: ein stärkeres Gefühl für deinen Sinn, ein klareres Bewusstsein dafür, wer du bist, und eine neue Art zu sein, mit mehr Freude, Fülle und Licht in deinem Leben.",
+    "includedInEmpower": "In {brand} enthalten",
+    "empowerItem": "{brand} + Initiation (2-tägiger Kurs)",
+    "kshmItem": "{name} (10 Sitzungen)",
+    "save": "Du sparst {amount}",
+    "getStarted": "Lass uns beginnen",
+    "awaken": {
+      "eyebrow": "Der Anfang",
+      "name": "Erwachen",
+      "text": "Löse, was auf dir lastet, erwecke deine DNA und deinen Geist und tritt durch deine Initiation in die Linie ein."
+    },
+    "alchemy": {
+      "eyebrow": "Die Vertiefung",
+      "name": "Alchemie",
+      "text": "Der Anfang, vertieft durch die Isis-Heilung und zwei Kurse, die deine inneren Sinne öffnen."
+    },
+    "transformation": {
+      "eyebrow": "Die ganze Verwandlung",
+      "name": "Verwandlung",
+      "text": "Der Anfang, gefolgt von zehn Sitzungen tiefer Reinigung deiner Aura durch die King Salomon Healing Modality."
+    },
+    "customHeading": "Ein Paket nur für dich",
+    "customBody": "Wir stellen auch Pakete nach deinen eigenen Bedürfnissen zusammen. Erzähl uns, wo du auf deinem Weg stehst, und wir gestalten gemeinsam einen Weg für dich.",
+    "inquiry": "Hallo, ich möchte mich nach euren Paketen erkundigen.",
+    "whyBody3": "Wende dich mit jeder Frage gern an uns. Wir sprechen gern mit dir darüber.",
+    "seePackages": "Zu den Paketen",
+    "whyStatement": "Echte Veränderung braucht einen aufrichtigen Wunsch und beständige Hingabe."
+  },
+  "GetStartedPage": {
+    "heroEyebrow": "Dein erster Schritt",
+    "heroTitle": "Lass uns beginnen",
+    "heroSubtitle": "Wähle deine Sitzung und buche eine Zeit, die zu dir passt",
+    "book": "Buchen",
+    "bookCall": "Kostenloses Gespräch buchen",
+    "learnMore": "Mehr erfahren",
+    "call": {
+      "name": "Kostenloses Beratungsgespräch",
+      "duration": "30 Minuten, über Zoom",
+      "price": "Kostenlos",
+      "text": "Ein Raum, um mit uns in Kontakt zu kommen, zu erzählen, wo du gerade stehst und was du suchst, und gemeinsam deinen richtigen nächsten Schritt zu finden. Ob du einfach neugierig bist oder Klarheit in einem Bereich deines Lebens suchst, dieses Gespräch ist für dich da."
+    },
+    "lifeActivation": {
+      "duration": "2 Stunden, persönlich",
+      "price": "8.500 CZK",
+      "text": "Aktiviert 22 deiner 24 DNA-Stränge, damit du mehr Licht halten und in dein höchstes Potenzial treten kannst. Für die meisten Menschen der erste Schritt."
+    },
+    "negativeEnergy": {
+      "duration": "Etwa 1 Stunde, persönlich",
+      "price": "3.669 CZK",
+      "text": "Wenn die Negativität anderer auf dir lastet. Löst, was nicht deins ist, und bringt dir deine Leichtigkeit zurück."
+    },
+    "cordCutting": {
+      "duration": "Etwa 1 Stunde, persönlich",
+      "price": "3.669 CZK",
+      "text": "Wenn jemand noch in deinen Gedanken lebt und dich das Energie kostet. Löst die Bänder, die dich an die Vergangenheit binden."
+    },
+    "fullSpirit": {
+      "duration": "2 Stunden, persönlich",
+      "price": "8.500 CZK",
+      "text": "Der nächste Schritt nach der Life Activation. Erweckt und verankert deine Seele und deinen Geist in deinem Körper."
+    },
+    "packageHeading": "Hast du ein Paket gewählt?",
+    "packageBody": "Schreib uns, welches Paket du gewählt hast. Wir planen deine Sitzungen und Kurse gemeinsam mit dir.",
+    "inquiry": "Hallo, ich möchte mit einem eurer Pakete beginnen."
   }
 }

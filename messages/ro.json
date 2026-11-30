@@ -19,6 +19,7 @@
     "beginJourney": "Începe-ți călătoria",
     "nav": {
       "mission": "Misiunea noastră",
+      "packages": "Pachete",
       "meditationPrayer": "Meditație și rugăciune",
       "workshops": "Cursuri și ateliere",
       "healings": "Toate modalitățile de vindecare",
@@ -4033,5 +4034,76 @@
     "duration": "10 × 2 ore",
     "bookingNote": "Aceasta rezervă prima dintre cele zece ședințe de 2 ore, consultația, în persoană la Praga (Vršovice), la prețul integral al programului. Cele nouă ședințe de vindecare le vom programa împreună cu tine când ne întâlnim.",
     "inquiry": "Bună, sunt interesat(ă) de Regiunea Aurică KSHM."
+  },
+  "PackagesPage": {
+    "heroEyebrow": "Pentru cei pregătiți să se dedice călătoriei lor",
+    "heroTitle": "Pachete",
+    "heroSubtitle": "Un drum clar de vindecare și stăpânire de sine, parcurs ca o singură călătorie",
+    "whyHeading": "De ce să alegi un pachet?",
+    "whyBody1": "Pachetele noastre sunt create pentru cei care simt că sunt pregătiți să se dedice pe deplin călătoriei lor. Ele reunesc sesiuni și cursuri puternice într-o ordine care s-a dovedit iar și iar, astfel încât fiecare pas te pregătește pentru următorul. Dacă îți iei în serios vindecarea și stăpânirea de sine, un pachet este cel mai susținător mod de a-ți începe transformarea.",
+    "whyBody2": "Când îți oferi un drum clar, schimbările merg mai adânc: un sens mai puternic al scopului, o înțelegere mai clară a cine ești și un nou mod de a fi, cu mai multă bucurie, abundență și Lumină în viața ta.",
+    "includedInEmpower": "Inclus în {brand}",
+    "empowerItem": "{brand} + Inițiere (curs de 2 zile)",
+    "kshmItem": "{name} (10 sesiuni)",
+    "save": "Economisești {amount}",
+    "getStarted": "Să începem",
+    "awaken": {
+      "eyebrow": "Începutul",
+      "name": "Trezire",
+      "text": "Eliberează ce te apasă, trezește-ți ADN-ul și spiritul și intră în linie prin inițierea ta."
+    },
+    "alchemy": {
+      "eyebrow": "Aprofundarea",
+      "name": "Alchimie",
+      "text": "Începutul, aprofundat prin Isis Healing și două cursuri care îți deschid simțurile interioare."
+    },
+    "transformation": {
+      "eyebrow": "Transformarea completă",
+      "name": "Transformare",
+      "text": "Începutul, urmat de zece sesiuni de purificare profundă a aurei tale prin King Salomon Healing Modality."
+    },
+    "customHeading": "Un pachet creat pentru tine",
+    "customBody": "Creăm și pachete după nevoile tale. Spune-ne unde te afli în călătoria ta și vom contura împreună un drum.",
+    "inquiry": "Bună, aș dori să întreb despre pachetele voastre.",
+    "whyBody3": "Scrie-ne cu orice întrebare. Vorbim cu drag despre asta împreună.",
+    "seePackages": "Vezi pachetele",
+    "whyStatement": "Schimbarea reală cere o dorință sinceră și un angajament constant."
+  },
+  "GetStartedPage": {
+    "heroEyebrow": "Primul tău pas",
+    "heroTitle": "Să începem",
+    "heroSubtitle": "Alege-ți sesiunea și rezervă un moment care ți se potrivește",
+    "book": "Rezervă",
+    "bookCall": "Rezervă un apel gratuit",
+    "learnMore": "Află mai mult",
+    "call": {
+      "name": "Apel de consultare gratuit",
+      "duration": "30 de minute, pe Zoom",
+      "price": "Gratuit",
+      "text": "Un spațiu în care să te conectezi cu noi, să ne spui unde te afli și ce cauți și să găsim împreună următorul pas potrivit pentru tine. Fie că ești curios(oasă) despre această muncă, fie că cauți claritate într-un domeniu al vieții tale, acest apel este pentru tine."
+    },
+    "lifeActivation": {
+      "duration": "2 ore, în persoană",
+      "price": "8.500 CZK",
+      "text": "Activează 22 dintre cele 24 de spirale ale ADN-ului tău, ca să poți primi mai multă Lumină și să pășești în cel mai înalt potențial al tău. Pentru cei mai mulți, primul pas."
+    },
+    "negativeEnergy": {
+      "duration": "Aproximativ 1 oră, în persoană",
+      "price": "3.669 CZK",
+      "text": "Când negativitatea celorlalți te apasă. Curăță ce nu e al tău și îți aduce înapoi ușurința."
+    },
+    "cordCutting": {
+      "duration": "Aproximativ 1 oră, în persoană",
+      "price": "3.669 CZK",
+      "text": "Când cineva încă îți ocupă gândurile și te costă energie. Eliberează legăturile care te țin în trecut."
+    },
+    "fullSpirit": {
+      "duration": "2 ore, în persoană",
+      "price": "8.500 CZK",
+      "text": "Următorul pas după Life Activation. Îți trezește și îți ancorează sufletul și spiritul în corp."
+    },
+    "packageHeading": "Ți-ai ales un pachet?",
+    "packageBody": "Scrie-ne ce pachet ai ales. Îți planificăm sesiunile și cursurile împreună.",
+    "inquiry": "Bună, aș dori să încep cu unul dintre pachetele voastre."
   }
 }
