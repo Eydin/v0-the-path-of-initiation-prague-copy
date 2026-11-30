@@ -103,7 +103,7 @@ export function ModalityShell({
 
 // ── Hero ──────────────────────────────────────────────────────────────────
 // Inside a cream ModalityShell this is the painting header (ImageHero, as on Life Activation)
-// with the page's own painting; its Book Now button scrolls to the page's booking box, when
+// with the page's own painting; its booking button scrolls to the page's booking box, when
 // there is one. Elsewhere it falls back to the original title card.
 export function ModalityHero({
   eyebrow,
@@ -124,9 +124,9 @@ export function ModalityHero({
   image?: string
   position?: string
   caption?: string
-  /** When set, "Book Now" opens the Cal.com popup directly instead of scrolling to the page's BookingBlock. */
+  /** When set, the booking button opens the Cal.com popup directly instead of scrolling to the page's BookingBlock. */
   calEmbed?: CalEmbed
-  /** Replaces the "Book Now" label (e.g. "Book a Free Consultation"). */
+  /** Replaces the default booking label (e.g. "Book a Free Consultation"). */
   bookLabel?: string
 }) {
   const art = useContext(ShellArt)
@@ -474,10 +474,10 @@ export function BookingBlock({
   slug?: string
   /** Optional id for URL anchoring. If not provided, extracts from slug (the part after #). */
   id?: string
-  /** Optional direct checkout (Stripe) link — renders a prominent Book Now button. */
+  /** Optional direct checkout (Stripe) link — renders a prominent booking button. */
   bookHref?: string
   bookLabel?: string
-  /** Wires the Book Now button to open the Cal.com booking popup instead of navigating. bookHref stays as the plain-navigation fallback. */
+  /** Wires the booking button to open the Cal.com booking popup instead of navigating. bookHref stays as the plain-navigation fallback. */
   bookCalEmbed?: CalEmbed
   /** Two (or more) booking buttons side by side instead of one — e.g. "Book In Person" / "Book Remote", each its own Cal.com event type. Takes precedence over bookHref/bookCalEmbed. labelKey resolves against the Modality namespace (e.g. "bookInPerson"). */
   bookOptions?: { labelKey: "bookInPerson" | "bookRemote"; href: string; calEmbed?: CalEmbed }[]
@@ -520,7 +520,7 @@ export function BookingBlock({
 
                 <p className="text-lg font-semibold text-foreground">{note ?? t("defaultNote")}</p>
 
-                {/* price and duration sit right above the Book Now button, so the number and the action read together */}
+                {/* price and duration sit right above the booking button, so the number and the action read together */}
                 {(investment || duration) && (
                   <div className="grid gap-12 py-2 md:grid-cols-2">
                     {investment && (

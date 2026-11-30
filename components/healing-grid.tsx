@@ -12,10 +12,10 @@ export type Healing = {
   description: string
   /** Optional small tag, e.g. "Foundation", "Advanced" */
   tag?: string
-  /** When any of these are set, the card shows a price and/or Book Now /
-   *  See Details buttons instead of the default single "inquire" link. */
+  /** When any of these are set, the card shows a price and/or booking and
+   *  details buttons instead of the default single "inquire" link. */
   price?: string
-  /** Cal.com event type slug — renders a Book Now button that opens its booking popup. */
+  /** Cal.com event type slug — renders a button that opens its booking popup. */
   bookSlug?: string
   /** Sessions with separate Cal.com events per format (in person / remote): one Book button each, instead of `bookSlug`. */
   bookOptions?: { slug: string; labelKey: "bookInPerson" | "bookRemote" }[]
@@ -40,8 +40,8 @@ function FormatBadge({ format }: { format?: Healing["format"] }) {
   )
 }
 
-// ── A single healing card — either a priced/linked card (price and/or Book
-// Now / See Details buttons), or the default card with a single "inquire"
+// ── A single healing card — either a priced/linked card (price and/or
+// booking and details buttons), or the default card with a single "inquire"
 // link ──────────────────────────────────────────────────────────────────
 function HealingCard({ healing }: { healing: Healing }) {
   const t = useTranslations("HealingGrid")
@@ -54,7 +54,7 @@ function HealingCard({ healing }: { healing: Healing }) {
 
   if (healing.price || bookings.length || healing.detailsHref || healing.externalHref) {
     // The whole card is clickable: its main link (See Details, else the MMS UK link, else
-    // Book Now) stretches over the card (after:inset-0); the other buttons sit above it (z-10).
+    // the booking link) stretches over the card (after:inset-0); the other buttons sit above it (z-10).
     const main = healing.detailsHref ? "details" : healing.externalHref ? "external" : bookings.length ? "book" : null
     const stretch = "after:absolute after:inset-0 after:rounded-lg after:content-['']"
     const raised = "relative z-10"

@@ -64,7 +64,7 @@ export async function HealingSessionPage({ locale, config }: { locale: string; c
   const tShared = await getTranslations({ locale, namespace: "HealingSession" })
   const has = (key: string) => t.has(key)
   const raduOnly = config.hosts === "radu"
-  // optional custom label for the booking buttons (e.g. a free consultation instead of "Book Now")
+  // Optional custom booking label (e.g. for a free consultation).
   const bookLabel = has("bookLabel") ? t("bookLabel") : undefined
 
   const benefits = (t.raw("benefits") as string[]).map((text) => ({ text }))

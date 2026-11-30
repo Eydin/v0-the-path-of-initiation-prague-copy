@@ -1,6 +1,6 @@
 ---
 name: poip-website
-description: Reference for working on this repo — "The Path of Initiation Prague" (Radu Coman's Modern Mystery School site). Covers the Next.js/next-intl architecture, the file map for pages/blog/schedule/chatbot-knowledge, i18n & translation conventions, editorial conventions, how the Cal.com booking popup ("Book Now") is wired up and maintained per event/session page, and known gotchas on this Windows dev machine (Nodist, OneDrive-locked builds, stray dev servers). Load this before making any change to the site so you don't have to re-derive the architecture from scratch.
+description: Reference for working on this repo — "The Path of Initiation Prague" (Radu Coman's Modern Mystery School site). Covers the Next.js/next-intl architecture, the file map for pages/blog/schedule/chatbot-knowledge, i18n & translation conventions, editorial conventions, how the Cal.com booking popup is wired up and maintained per event/session page, and known gotchas on this Windows dev machine (Nodist, OneDrive-locked builds, stray dev servers). Load this before making any change to the site so you don't have to re-derive the architecture from scratch.
 ---
 
 # The Path of Initiation Prague — working reference
@@ -89,7 +89,7 @@ scratch every time — read it fully before starting non-trivial work here.
 
 Pages with a **real, locally-run** class or session (as opposed to a
 referral page — see Editorial conventions below) should let the booker pick
-a date and book **without leaving the page**: clicking "Book Now" opens the
+a date and book **without leaving the page**: clicking "Let's Get Started" opens the
 live Cal.com booking calendar as a popup overlay on top of the current page.
 This is implemented once, generically, and reused per page — don't rebuild
 the embed mechanics from scratch.

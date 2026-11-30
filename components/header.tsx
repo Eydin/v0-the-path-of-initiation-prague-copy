@@ -64,11 +64,11 @@ export function Header() {
     { href: "/lineage", label: t("nav.lineage") },
     { href: "/testimonials", label: t("nav.testimonials") },
     { href: "/certifications", label: t("nav.certifications") },
+    { href: "/community", label: t("nav.community") },
   ]
 
   const simpleLinks = [
     { href: "/calendar", label: t("nav.calendar") },
-    { href: "/community", label: t("nav.community") },
     { href: "/blog", label: t("nav.blog") },
   ]
 

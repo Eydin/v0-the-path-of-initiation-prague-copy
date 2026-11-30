@@ -744,7 +744,7 @@ Email
 Free 30-min call
 Price
 Duration
-Book Now
+Let's Get Started
 Book In Person
 Book Remote
 Do you have any questions?
@@ -901,7 +901,7 @@ Awaken and anchor the soul and spirit into the body
 Open your soul to miracles
 Beneath the veil of our physical existence lies a vast and complex world of consciousness that, once awakened and activated, can radically transform the way we perceive and experience reality. Full Spirit Activation is a powerful process that brings light and clarity to our entire being, opening us to deeper levels of awareness and reconnecting us with our divine essence.
 While the Life Activation connects you to your original blueprint and Higher Self, the Full Spirit Activation acts as a portal to your true essence — awakening and anchoring the soul and the spirit into the physical body, creating a powerful bridge between the divine and the human experience.
-Book Now
+Let's Get Started
 A Practice That Works at the Level of the Soul
 Where the Life Activation strengthens your connection to your Higher Self, the Full Spirit Activation deepens your connection to your soul — opening the gates to higher dimensions of consciousness and being. It works deeply within different areas of the brain and reconnects them to specific points in the physical body, which are then linked to the subtle energy bodies, amplifying the flow of spiritual energy throughout your entire system.
 In a more tangible sense, it unlocks the channels of consciousness within the body, enlivening your senses and your felt connection to your body. This allows us to connect more deeply to our physical sensations — free from the emotional and mental blocks that may have limited us in the past — filling us with a radiant vitality and an overwhelming joy for life.
@@ -1021,7 +1021,7 @@ Email
 Free 30-min call
 Price
 Duration
-Book Now
+Let's Get Started
 Book In Person
 Book Remote
 Do you have any questions?
@@ -1480,7 +1480,7 @@ Email
 Free 30-min call
 Price
 Duration
-Book Now
+Let's Get Started
 Book In Person
 Book Remote
 Do you have any questions?
@@ -1969,7 +1969,7 @@ Hello, I read your mission page and would like to arrange a short consultation c
 Diana and Radu Coman
 The Path of Initiation, Prague
 Activations & Initiations
-Healings
+Healing Sessions
 Healing & Workshops
 Workshops
 About
@@ -2040,7 +2040,7 @@ Email
 Free 30-min call
 Price
 Duration
-Book Now
+Let's Get Started
 Book In Person
 Book Remote
 Do you have any questions?
@@ -2964,7 +2964,7 @@ Not Sure Which Class Is Right for You?
 Reach out and we will help you choose the class that fits where you are right now.
 Hello, I would like to learn more about your classes and workshops.
 Activations & Initiations
-Healings
+Healing Sessions
 Healing & Workshops
 About
 Begin Your Journey
@@ -3242,7 +3242,7 @@ Privacy Policy
 Terms and Conditions
 Withdraw from a Contract
 Activations & Initiations
-Healings
+Healing Sessions
 Healing & Workshops
 Workshops
 About
@@ -3338,7 +3338,7 @@ Portraits: historical artworks & photographs, Wikimedia Commons.
 ## PAGE: (component) header.tsx
 PATH OF
 Activations & Initiations
-Healings
+Healing Sessions
 Healing & Workshops
 Workshops
 About
@@ -3367,7 +3367,7 @@ Community
 For prices and sign-up, please see the Modern Mystery School UK website.
 Prices & Sign-Up on MMS UK
 Inquire
-Book Now
+Let's Get Started
 See Details
 In person · Prague
 In person or remote
@@ -3489,7 +3489,7 @@ Email
 Free 30-min call
 Price
 Duration
-Book Now
+Let's Get Started
 Book In Person
 Book Remote
 Do you have any questions?
