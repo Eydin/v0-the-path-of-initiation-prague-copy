@@ -1,25 +1,22 @@
 import type { Metadata } from "next"
+import Image from "next/image"
 import { getTranslations } from "next-intl/server"
+import { ArrowRight, Check, Clock, MapPin } from "lucide-react"
 import { BRAND } from "@/lib/brand-names"
-import {
-  ModalityShell,
-  ImageHero,
-  Panel,
-  PanelHeading,
-  Lead,
-  Body,
-  BenefitList,
-  BookingBlock,
-  type CalEmbed,
-} from "@/components/modality"
+import { ModalityShell, WhatsAppButton } from "@/components/modality"
 import { ModalityFaq, type FaqItem } from "@/components/modality-faq"
-import { QuoteBreaker } from "@/components/quote-breaker"
 import { CalcomPopupLoader } from "@/components/calcom-popup-loader"
 import { BookLink } from "@/components/book-link"
+import { ScrollReveal } from "@/components/scroll-reveal"
 
-const BOOKING_URL = "https://booking.thepathofinitiationprague.com/all/full-spirit-activation"
-const CAL_NAMESPACE = "full-spirit-activation"
-const CAL_EMBED: CalEmbed = { link: "all/full-spirit-activation", namespace: CAL_NAMESPACE }
+// Full Spirit Activation in the modern layout of the Packages page: a split hero with the
+// Vitruvian Man in a glowing circle, two-column statements, rounded cards, an espresso-and-gold
+// "soul" block and an espresso booking card. The copy is unchanged (FullSpiritActivation namespace).
+
+const SLUG = "full-spirit-activation"
+const PRICE = "8.500 CZK"
+
+const strip = (label: string) => label.replace(/:$/, "")
 
 export async function generateMetadata({
   params,
@@ -48,78 +45,190 @@ export default async function FullSpiritActivation({
   const tModality = await getTranslations({ locale, namespace: "Modality" })
   const tFaq = await getTranslations({ locale, namespace: "FullSpiritFaq" })
   const faqItems = tFaq.raw("items") as FaqItem[]
-  const aspects = [0, 1, 2].map((i) => ({ label: t(`aspects.${i}.label`), text: t(`aspects.${i}.text`) }))
-  const procedures = [0, 1, 2].map((i) => ({ label: t(`procedures.${i}.label`), text: t(`procedures.${i}.text`) }))
+  const aspects = t.raw("aspects") as { label: string; text: string }[]
+  const procedures = t.raw("procedures") as { label: string; text: string }[]
+
+  const bookButton = (light = false) => (
+    <BookLink
+      slug={SLUG}
+      className={`inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 font-serif text-sm uppercase tracking-widest transition-all ${
+        light
+          ? "bg-[#e7c667] text-[#2b1e16] hover:bg-[#f0d483]"
+          : "border border-primary bg-primary text-primary-foreground hover:bg-primary/90"
+      }`}
+    >
+      {t("bookNow")}
+      <ArrowRight className="h-4 w-4" />
+    </BookLink>
+  )
 
   return (
     <ModalityShell bg="plains-of-heaven.jpg" position="center 30%">
-      <CalcomPopupLoader namespace={CAL_NAMESPACE} />
-      <ImageHero
-        image="vitruvian-man.jpg"
-        position="50% 22%"
-        caption="Vitruvian Man · Leonardo da Vinci, c. 1490"
-        accent="cream"
-        eyebrow={t("heroEyebrow")}
-        title={BRAND.fullSpiritActivation}
-        subtitle={t("heroSubtitle")}
-        tagline={t("heroTagline")}
-        cta={{ href: BOOKING_URL, label: tModality("bookNow"), external: true, calEmbed: CAL_EMBED }}
-      />
+      <CalcomPopupLoader namespace={SLUG} />
 
-      <Panel>
-        <Lead>{t("introLead", { brand: BRAND.fullSpiritActivation })}</Lead>
-        <Body>{t("introBody1")}</Body>
-        <Body>{t("introBody2")}</Body>
-        <div className="border-t border-primary/20 pt-6 text-center">
-          <BookLink
-            slug="full-spirit-activation"
-            className="inline-flex items-center justify-center gap-3 rounded border border-primary bg-primary px-10 py-3.5 font-serif text-sm uppercase tracking-widest text-primary-foreground transition-all hover:bg-primary/90"
-          >
-            {t("bookNow")} →
-          </BookLink>
+      {/* ── Hero: words on the left, the Vitruvian Man in a glowing circle on the right ── */}
+      <section className="relative overflow-hidden">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 py-16 md:grid-cols-[1.1fr_1fr] md:py-24">
+          <ScrollReveal>
+            <p className="font-serif text-xs uppercase tracking-[0.3em] text-primary md:text-sm">{t("heroEyebrow")}</p>
+            <h1 className="mt-4 font-serif text-5xl leading-[1.05] tracking-wide text-foreground md:text-7xl">
+              {BRAND.fullSpiritActivation}
+            </h1>
+            <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted-foreground md:text-xl">{t("heroSubtitle")}</p>
+            <p className="mt-2 font-serif text-lg italic text-primary">{t("heroTagline")}</p>
+            <div className="mt-8 flex flex-wrap items-center gap-4">
+              {bookButton()}
+              <span className="inline-flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted-foreground">
+                <span className="font-semibold text-primary">{PRICE}</span>
+                <span className="inline-flex items-center gap-1.5">
+                  <Clock className="h-4 w-4" />
+                  {t("duration")}
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <MapPin className="h-4 w-4" />
+                  {t("inPerson")}
+                </span>
+              </span>
+            </div>
+          </ScrollReveal>
+          <ScrollReveal delay={0.1}>
+            <div className="relative mx-auto aspect-square w-full max-w-md">
+              <div aria-hidden className="absolute inset-0 rounded-full bg-[radial-gradient(circle,rgba(231,198,103,0.45),transparent_70%)] blur-2xl" />
+              <div className="relative h-full w-full overflow-hidden rounded-full border border-primary/30 shadow-[0_30px_80px_-30px_rgba(122,92,15,0.6)]">
+                <Image
+                  src="/images/art/vitruvian-man.jpg"
+                  alt="Vitruvian Man · Leonardo da Vinci, c. 1490"
+                  fill
+                  priority
+                  sizes="(max-width: 768px) 80vw, 28rem"
+                  className="object-cover object-[50%_30%]"
+                />
+              </div>
+            </div>
+          </ScrollReveal>
         </div>
-      </Panel>
+      </section>
 
-      <Panel>
-        <PanelHeading>{t("soulHeading")}</PanelHeading>
-        <Body>{t("soulBody1")}</Body>
-        <Body>{t("soulBody2")}</Body>
-      </Panel>
+      {/* ── Introduction: a big statement beside the explanation ── */}
+      <section className="relative py-12 md:py-16">
+        <div className="mx-auto grid max-w-6xl gap-8 px-6 md:grid-cols-[1fr_1.2fr] md:gap-16">
+          <ScrollReveal>
+            <p className="font-serif text-3xl leading-snug text-foreground md:text-4xl">
+              {t("introLead", { brand: BRAND.fullSpiritActivation })}
+            </p>
+          </ScrollReveal>
+          <ScrollReveal delay={0.08}>
+            <div className="space-y-5 border-l-2 border-primary/30 pl-6 text-lg leading-relaxed text-muted-foreground">
+              <p>{t("introBody1")}</p>
+              <p>{t("introBody2")}</p>
+            </div>
+          </ScrollReveal>
+        </div>
+      </section>
 
-      <QuoteBreaker
-        image="angels-bouguereau.jpg"
-        quote={
-          <>
-            &ldquo;{t("quote.text")} <em className="text-primary">{t("quote.emphasis")}</em>.&rdquo;
-          </>
-        }
-        attribution={t("quote.attribution")}
-        caption={t("quote.caption")}
-      />
+      {/* ── The soul: espresso and gold, with the quote ── */}
+      <section className="relative py-12 md:py-16">
+        <div className="mx-auto max-w-6xl px-6">
+          <ScrollReveal>
+            <div className="grid gap-10 overflow-hidden rounded-3xl bg-[#2b1e16] p-8 text-[#efe7d7] shadow-[0_30px_70px_-30px_rgba(43,30,22,0.9)] ring-1 ring-[#e7c667]/40 md:grid-cols-[1.3fr_1fr] md:p-12">
+              <div>
+                <h2 className="font-serif text-3xl leading-snug text-[#f4ecdb] md:text-4xl">{t("soulHeading")}</h2>
+                <div className="mt-6 space-y-5 text-lg leading-relaxed text-[#efe7d7]/85">
+                  <p>{t("soulBody1")}</p>
+                  <p>{t("soulBody2")}</p>
+                </div>
+              </div>
+              <figure className="flex flex-col items-center justify-center text-center">
+                <div className="relative h-40 w-40 overflow-hidden rounded-full border border-[#e7c667]/50 md:h-48 md:w-48">
+                  <Image src="/images/art/angels-bouguereau.jpg" alt={t("quote.caption")} fill sizes="12rem" className="object-cover" />
+                </div>
+                <blockquote className="mt-6 font-serif text-2xl leading-snug text-[#f4ecdb] md:text-3xl">
+                  &ldquo;{t("quote.text")} <em className="text-[#e7c667]">{t("quote.emphasis")}</em>.&rdquo;
+                </blockquote>
+                <figcaption className="mt-3 text-xs uppercase tracking-[0.25em] text-[#e7c667]">{t("quote.attribution")}</figcaption>
+              </figure>
+            </div>
+          </ScrollReveal>
+        </div>
+      </section>
 
-      <Panel>
-        <PanelHeading>{t("aspectsHeading")}</PanelHeading>
-        <BenefitList items={aspects} />
-      </Panel>
+      {/* ── Aspects: three numbered cards ── */}
+      <section className="relative py-12 md:py-16">
+        <div className="mx-auto max-w-6xl px-6">
+          <ScrollReveal>
+            <h2 className="mx-auto max-w-3xl text-center font-serif text-3xl leading-snug text-foreground md:text-4xl">
+              {t("aspectsHeading")}
+            </h2>
+          </ScrollReveal>
+          <div className="mt-10 grid gap-6 md:grid-cols-3">
+            {aspects.map((a, i) => (
+              <ScrollReveal key={a.label} delay={i * 0.08} className="h-full">
+                <div className="h-full rounded-3xl border border-primary/25 bg-card/90 p-8 shadow-sm backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-primary/60">
+                  <span className="font-serif text-5xl leading-none text-primary/40">{i + 1}</span>
+                  <h3 className="mt-4 font-serif text-2xl text-foreground">{strip(a.label)}</h3>
+                  <p className="mt-3 leading-relaxed text-muted-foreground">{a.text}</p>
+                </div>
+              </ScrollReveal>
+            ))}
+          </div>
+        </div>
+      </section>
 
-      <Panel>
-        <PanelHeading>{t("proceduresHeading")}</PanelHeading>
-        <BenefitList items={procedures} />
-        <Body>{t("proceduresClosing")}</Body>
-      </Panel>
+      {/* ── Procedures: what else the session includes ── */}
+      <section className="relative py-12 md:py-16">
+        <div className="mx-auto grid max-w-6xl gap-8 px-6 md:grid-cols-[1fr_1.2fr] md:gap-16">
+          <ScrollReveal>
+            <h2 className="font-serif text-3xl leading-snug text-foreground md:text-4xl">{t("proceduresHeading")}</h2>
+          </ScrollReveal>
+          <ScrollReveal delay={0.08}>
+            <ul className="space-y-5">
+              {procedures.map((p) => (
+                <li key={p.label} className="flex gap-4">
+                  <span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                    <Check className="h-3.5 w-3.5" />
+                  </span>
+                  <span className="text-lg leading-relaxed">
+                    <span className="font-serif text-xl text-foreground">{strip(p.label)}</span>
+                    <span className="block text-muted-foreground">{p.text}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-8 rounded-2xl bg-primary/10 p-5 leading-relaxed text-foreground">{t("proceduresClosing")}</p>
+          </ScrollReveal>
+        </div>
+      </section>
 
-      <BookingBlock
-        kind="healing"
-        title={t("bookingTitle")}
-        investment="8500 CZK"
-        duration={t("duration")}
-        inquiry={inquiry}
-        bookHref={BOOKING_URL}
-        bookCalEmbed={CAL_EMBED}
-      />
+      {/* ── Booking: an espresso card like the featured package ── */}
+      <section className="relative py-12 md:py-16">
+        <div className="mx-auto max-w-3xl px-6">
+          <ScrollReveal>
+            <div className="rounded-3xl bg-[#2b1e16] p-8 text-center text-[#f4ecdb] shadow-[0_30px_70px_-30px_rgba(43,30,22,0.9)] ring-1 ring-[#e7c667]/50 md:p-12">
+              <p className="text-xs uppercase tracking-[0.25em] text-[#e7c667]">{BRAND.fullSpiritActivation}</p>
+              <h2 className="mt-3 font-serif text-3xl leading-snug md:text-4xl">{t("bookingTitle")}</h2>
+              <p className="mt-6 font-serif text-5xl text-[#e7c667]">{PRICE}</p>
+              <p className="mt-3 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[#efe7d7]/75">
+                <span className="inline-flex items-center gap-1.5">
+                  <Clock className="h-4 w-4" />
+                  {t("duration")}
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <MapPin className="h-4 w-4" />
+                  {t("inPerson")}
+                </span>
+              </p>
+              <div className="mt-8 flex justify-center">{bookButton(true)}</div>
+              <p className="mt-6 text-sm text-[#efe7d7]/70">{tModality("defaultNote")}</p>
+            </div>
+          </ScrollReveal>
+          <div className="mt-8 flex flex-col items-center gap-3 text-center">
+            <p className="text-muted-foreground">{tModality("askQuestion")}</p>
+            <WhatsAppButton text={inquiry} />
+          </div>
+        </div>
+      </section>
 
       <ModalityFaq items={faqItems} />
-
     </ModalityShell>
   )
 }

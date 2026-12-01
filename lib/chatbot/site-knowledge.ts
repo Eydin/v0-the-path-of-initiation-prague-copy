@@ -895,7 +895,7 @@ Hello, I am interested in the Fire Soul Infusion.
 
 ## PAGE: /full-spirit-activation
 full-spirit-activation
-all/full-spirit-activation
+8.500 CZK
 The Modern Mystery School · Lineage of King Salomon
 Awaken and anchor the soul and spirit into the body
 Open your soul to miracles
@@ -926,6 +926,7 @@ A set of spagyric energy sprays, included with your session, to support the proc
 After such an intense session, it is recommended to allow yourself time to fully integrate the transformations. To maximise the benefits, complete the Life Activation first — at least six weeks and no more than three months beforehand.
 Discover Your Potential to Be a Divine Being
 2 Hours
+In person · Prague
 For prices and sign-up, please see the Modern Mystery School UK website.
 Prices & Sign-Up on MMS UK
 Email
