@@ -5,6 +5,7 @@ import { ArrowRight, Check } from "lucide-react"
 import { BRAND } from "@/lib/brand-names"
 import { waLink } from "@/lib/chatbot/config"
 import { BookLink } from "@/components/book-link"
+import { Link } from "@/i18n/navigation"
 import { ModalityShell, WhatsAppButton } from "@/components/modality"
 import { ScrollReveal } from "@/components/scroll-reveal"
 
@@ -15,7 +16,7 @@ import { ScrollReveal } from "@/components/scroll-reveal"
 // approximation at EUR_RATE, rounded to 5 €. Packages are booked through WhatsApp (the Cal.com events
 // charge the full session prices); the free 30-minute call is offered below the cards.
 
-type Item = { name: string; price: number }
+type Item = { name: string; price: number; href: string }
 
 const czk = (n: number) => `${n.toLocaleString("de-DE")} CZK`
 const EUR_RATE = 24.5
@@ -44,14 +45,14 @@ export default async function HealingPackages({ params }: { params: Promise<{ lo
   const title = async (ns: string, values?: Record<string, string>) =>
     (await getTranslations({ locale, namespace: ns }))("heroTitle", values)
 
-  const isis: Item = { name: await title("IsisHealing"), price: 6150 }
-  const crystal: Item = { name: await title("CrystalHealing"), price: 3669 }
-  const habits: Item = { name: await title("NegativeHabits"), price: 4900 }
-  const cord: Item = { name: await title("EmotionalCordCutting"), price: 3669 }
-  const shamanic: Item = { name: await title("ShamanicAuraClearing"), price: 3669 }
-  const soul: Item = { name: await title("SoulRetrieval"), price: 6150 }
-  const ensofic: Item = { name: await title("EnsoficReiki"), price: 4900 }
-  const aura: Item = { name: await title("AuraHealing", { brand: BRAND.sacredGeometry }), price: 4800 }
+  const isis: Item = { name: await title("IsisHealing"), price: 6150, href: "/isis-healing" }
+  const crystal: Item = { name: await title("CrystalHealing"), price: 3669, href: "/crystal-healing" }
+  const habits: Item = { name: await title("NegativeHabits"), price: 4900, href: "/treating-negative-habits" }
+  const cord: Item = { name: await title("EmotionalCordCutting"), price: 3669, href: "/emotional-cord-cutting" }
+  const shamanic: Item = { name: await title("ShamanicAuraClearing"), price: 3669, href: "/shamanic-aura-clearing" }
+  const soul: Item = { name: await title("SoulRetrieval"), price: 6150, href: "/soul-retrieval" }
+  const ensofic: Item = { name: await title("EnsoficReiki"), price: 4900, href: "/ensofic-reiki" }
+  const aura: Item = { name: await title("AuraHealing", { brand: BRAND.sacredGeometry }), price: 4800, href: "/aura-healing" }
 
   const packages: { key: string; price: number; items: Item[]; featured?: boolean }[] = [
     {
@@ -59,8 +60,8 @@ export default async function HealingPackages({ params }: { params: Promise<{ lo
       price: 13500,
       featured: true,
       items: [
-        { name: BRAND.lifeActivation, price: 8500 },
-        { name: BRAND.fullSpiritActivation, price: 8500 },
+        { name: BRAND.lifeActivation, price: 8500, href: "/life-activation" },
+        { name: BRAND.fullSpiritActivation, price: 8500, href: "/full-spirit-activation" },
       ],
     },
     { key: "emotional", price: 13200, items: [isis, crystal, habits] },
@@ -164,7 +165,9 @@ export default async function HealingPackages({ params }: { params: Promise<{ lo
                           <Check className="h-3 w-3" />
                         </span>
                         <span className={`leading-relaxed ${dark ? "text-[#f4ecdb]" : "text-foreground"}`}>
-                          {it.name}{" "}
+                          <Link href={it.href} className={`underline decoration-1 underline-offset-4 transition-opacity hover:opacity-80 ${dark ? "decoration-[#e7c667]/50" : "decoration-primary/40"}`}>
+                            {it.name}
+                          </Link>{" "}
                           <span className={`whitespace-nowrap ${dark ? "text-[#efe7d7]/65" : "text-muted-foreground"}`}>
                             ({czk(it.price)})
                           </span>
