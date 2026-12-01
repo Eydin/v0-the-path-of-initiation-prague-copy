@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import { getTranslations } from "next-intl/server"
 import { ArrowRight, Check } from "lucide-react"
-import { Link } from "@/i18n/navigation"
+import { BookLink } from "@/components/book-link"
 import { BRAND } from "@/lib/brand-names"
 import { ModalityShell, WhatsAppButton } from "@/components/modality"
 import { ScrollReveal } from "@/components/scroll-reveal"
@@ -169,8 +169,8 @@ export default async function Packages({ params }: { params: Promise<{ locale: s
                     ))}
                   </ul>
                   <div className="mt-auto pt-6 lg:pt-5">
-                    <Link
-                      href="/get-started"
+                    <BookLink
+                      slug="30min"
                       className={`flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 font-serif lg:py-2.5 text-sm uppercase tracking-widest transition-all ${
                         dark
                           ? "bg-[#e7c667] text-[#2b1e16] hover:bg-[#f0d483]"
@@ -179,7 +179,7 @@ export default async function Packages({ params }: { params: Promise<{ locale: s
                     >
                       {t("getStarted")}
                       <ArrowRight className="h-4 w-4" />
-                    </Link>
+                    </BookLink>
                   </div>
                 </div>
               </ScrollReveal>
