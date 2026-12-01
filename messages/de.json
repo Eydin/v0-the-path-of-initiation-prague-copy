@@ -24,7 +24,7 @@
       "meditationPrayer": "Meditation und Gebet",
       "workshops": "Kurse & Workshops",
       "healings": "Alle Heilmethoden",
-      "specialtyHealings": "Spezialheilungen (KSHM)",
+      "specialtyHealings": "Spezialheilungen (King Salomon Healing Modality)",
       "auraHealingLabel": "{brand} – Aura-Heilung",
       "astralTravel": "Astralreisen",
       "spiritualIntuition": "Spirituelle Intuition",
@@ -826,7 +826,7 @@
     "kshmSessions": [
       { "name": "Sternenkind-Heilung", "description": "Eine energetische Reinigung deines gesamten Systems mit Kristallen und Klang, die deinen Geist von Ballast befreit und dich mit allem Lebendigen verbindet." },
       { "name": "Vereinte Chakra-Heilung", "description": "Vereint und erweckt ein Chakrensystem aus 2.418 Punkten, weit über die sieben Hauptchakren hinaus." },
-      { "name": "KSHM — Aura-Region", "tag": "Spezial", "description": "Eine Serie aus zehn Sitzungen zur tiefen Reinigung und Wiederherstellung deiner Aura, deines energetischen Schutzschilds und des Ortes, an dem du der Welt begegnest." }
+      { "name": "King Salomon Healing Modality — Aura-Region", "tag": "Spezial", "description": "Eine Serie aus zehn Sitzungen zur tiefen Reinigung und Wiederherstellung deiner Aura, deines energetischen Schutzschilds und des Ortes, an dem du der Welt begegnest." }
     ],
     "specialtyGroupTitle": "Spezialsitzungen",
     "specialtyGroupBlurb": "Tiefere, spezialisierte Arbeit der Tradition — jede eins zu eins angeboten.",
@@ -3978,7 +3978,7 @@
   },
   "KshmAuricRegion": {
     "heroEyebrow": "King-Salomon-Heilmethode",
-    "heroTitle": "KSHM — Aura-Region",
+    "heroTitle": "King Salomon Healing Modality — Aura-Region",
     "heroSubtitle": "Eine Reise der Reinigung für deine Aura in zehn Sitzungen",
     "heroTagline": "Tiefe Reinigung und Wiederherstellung deiner Aura: deines energetischen Schutzschilds und des Ortes, an dem du der Welt begegnest",
     "introLead": "Deine Aura ist dein energetischer Schutzschild und der Ort, an dem du der Welt begegnest.",
@@ -4035,7 +4035,7 @@
     "bookingTitle": "Beginne die Reise",
     "duration": "10 × 2 Stunden",
     "bookingNote": "Dies bucht die erste deiner zehn zweistündigen Sitzungen, das Beratungsgespräch, persönlich in Prag (Vršovice), zum vollen Programmpreis. Die neun Heilsitzungen planen wir gemeinsam mit dir, wenn wir uns treffen.",
-    "inquiry": "Hallo, ich interessiere mich für die KSHM-Aura-Region."
+    "inquiry": "Hallo, ich interessiere mich für die King Salomon Healing Modality Aura-Region."
   },
   "PackagesPage": {
     "heroEyebrow": "Für alle, die bereit sind, sich ihrem Weg zu verpflichten",

@@ -1343,7 +1343,7 @@ center 40%
 /starseed-healing
 85.500 CZK
 King Salomon Healing Modality
-KSHM — Auric Region
+King Salomon Healing Modality — Auric Region
 A ten-session journey of purification for your aura
 Deep purification and restoration of your aura: your energetic shield and your meeting point with the world
 Your aura is your energetic shield, and the place where you meet the world.
@@ -1380,7 +1380,7 @@ Explore Starseed Healing
 Begin the Journey
 10 × 2 Hours
 This books the first of your ten 2-hour sessions, the consultation, in person in Prague (Vršovice), at the full programme price. We'll schedule the nine healing sessions together with you when you meet.
-Hello, I am interested in the KSHM Auric Region.
+Hello, I am interested in the King Salomon Healing Modality — Auric Region.
 
 ## PAGE: /laser-light-healing
 center 30%
@@ -2026,7 +2026,7 @@ Healing Packages
 Meditation and Prayer
 Classes & Workshops
 All Healing Modalities
-Specialty Healings (KSHM)
+Specialty Healings (King Salomon Healing Modality)
 Astral Travel
 Spiritual Intuition
 The 7 Mystery Schools
@@ -2640,7 +2640,7 @@ Starseed Healing
 An energetic cleanse of your whole system with crystals and sound, clearing the clutter of the mind and connecting you to all living things.
 Unified Chakra Healing
 Unifies and awakens a chakra system of 2,418 points, far beyond the seven main chakras.
-KSHM — Auric Region
+King Salomon Healing Modality — Auric Region
 Specialty
 A ten-session series of deep purification and restoration of your aura, your energetic shield and meeting point with the world.
 Specialty Sessions
@@ -3046,7 +3046,7 @@ Packages
 Healing Packages
 Meditation and Prayer
 All Healing Modalities
-Specialty Healings (KSHM)
+Specialty Healings (King Salomon Healing Modality)
 Astral Travel
 Spiritual Intuition
 The 7 Mystery Schools
@@ -3328,7 +3328,7 @@ Healing Packages
 Meditation and Prayer
 Classes & Workshops
 All Healing Modalities
-Specialty Healings (KSHM)
+Specialty Healings (King Salomon Healing Modality)
 Astral Travel
 Spiritual Intuition
 The 7 Mystery Schools
@@ -3426,7 +3426,7 @@ Healing Packages
 Meditation and Prayer
 Classes & Workshops
 All Healing Modalities
-Specialty Healings (KSHM)
+Specialty Healings (King Salomon Healing Modality)
 Astral Travel
 Spiritual Intuition
 The 7 Mystery Schools

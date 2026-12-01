@@ -26,7 +26,7 @@ const KEY_FACTS = `
 - Empower Thyself initiation (first level of initiation): 2 days in person, followed by
   weekly follow-up check-ins and support for many months.
 - Sessions given by Radu only: Isis Healing, Space Realignment, Baby Blessing, Chronos Reading,
-  Celestial Code Etheric Reconstruction, Hermetic Rebalancing and KSHM – Auric Region.
+  Celestial Code Etheric Reconstruction, Hermetic Rebalancing and King Salomon Healing Modality – Auric Region.
 - Life Activation: activates 22 of 24 DNA strands; ~2 hours; price 8,500 CZK.
 - The path: Life Activation → Empower Thyself → Healers Academy → Ritual Master, alongside
   healings, Sacred Geometry, Astral Travel, Spiritual Intuition and other workshops.
@@ -36,7 +36,7 @@ const KEY_FACTS = `
 Activations & Initiations: Life Activation, Full Spirit Activation, Empower Thyself,
 Healers Academy, Ritual Master.
 Healing & Workshops: All Healing Modalities, Specialty Healings (King Salomon Healing
-Modalities / KSHM), Sacred Geometry Aura Healing, Sacred Geometry, Astral Travel,
+Modalities), Sacred Geometry Aura Healing, Sacred Geometry, Astral Travel,
 Spiritual Intuition, The 7 Mystery Schools, Stress Rescue.
 Also: Calendar of classes, Your Guide (Radu), Lineage, Testimonials, Certifications.
 `.trim()

@@ -24,7 +24,7 @@
       "meditationPrayer": "Meditație și rugăciune",
       "workshops": "Cursuri și ateliere",
       "healings": "Toate modalitățile de vindecare",
-      "specialtyHealings": "Vindecări speciale (KSHM)",
+      "specialtyHealings": "Vindecări speciale (King Salomon Healing Modality)",
       "auraHealingLabel": "{brand} – Vindecare Aurică",
       "astralTravel": "Călătorie astrală",
       "spiritualIntuition": "Intuiție spirituală",
@@ -826,7 +826,7 @@
     "kshmSessions": [
       { "name": "Vindecarea Semințelor Stelare", "description": "O curățare energetică a întregului tău sistem, cu cristale și sunet, care limpezește aglomerația din minte și te conectează cu tot ce este viu." },
       { "name": "Vindecarea Unificată a Chakrelor", "description": "Unifică și trezește un sistem de chakre cu 2.418 puncte, mult dincolo de cele șapte chakre principale." },
-      { "name": "KSHM — Regiunea Aurică", "tag": "Specializată", "description": "O serie de zece ședințe de purificare și refacere profundă a aurei tale, scutul tău energetic și locul în care te întâlnești cu lumea." }
+      { "name": "King Salomon Healing Modality — Regiunea Aurică", "tag": "Specializată", "description": "O serie de zece ședințe de purificare și refacere profundă a aurei tale, scutul tău energetic și locul în care te întâlnești cu lumea." }
     ],
     "specialtyGroupTitle": "Ședințe speciale",
     "specialtyGroupBlurb": "Lucrare mai profundă, specializată a tradiției — fiecare oferită individual.",
@@ -3978,7 +3978,7 @@
   },
   "KshmAuricRegion": {
     "heroEyebrow": "Modalitatea de vindecare a regelui Solomon",
-    "heroTitle": "KSHM — Regiunea Aurică",
+    "heroTitle": "King Salomon Healing Modality — Regiunea Aurică",
     "heroSubtitle": "O călătorie de purificare a aurei tale, în zece ședințe",
     "heroTagline": "Purificarea și refacerea profundă a aurei tale: scutul tău energetic și locul în care te întâlnești cu lumea",
     "introLead": "Aura ta este scutul tău energetic și locul în care te întâlnești cu lumea.",
@@ -4035,7 +4035,7 @@
     "bookingTitle": "Începe călătoria",
     "duration": "10 × 2 ore",
     "bookingNote": "Aceasta rezervă prima dintre cele zece ședințe de 2 ore, consultația, în persoană la Praga (Vršovice), la prețul integral al programului. Cele nouă ședințe de vindecare le vom programa împreună cu tine când ne întâlnim.",
-    "inquiry": "Bună, sunt interesat(ă) de Regiunea Aurică KSHM."
+    "inquiry": "Bună, sunt interesat(ă) de Regiunea Aurică King Salomon Healing Modality."
   },
   "PackagesPage": {
     "heroEyebrow": "Pentru cei pregătiți să se dedice călătoriei lor",

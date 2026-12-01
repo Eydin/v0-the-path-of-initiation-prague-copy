@@ -24,7 +24,7 @@
       "meditationPrayer": "Meditace a modlitba",
       "workshops": "Kurzy a workshopy",
       "healings": "Všechny léčebné modality",
-      "specialtyHealings": "Speciální léčení (KSHM)",
+      "specialtyHealings": "Speciální léčení (King Salomon Healing Modality)",
       "auraHealingLabel": "{brand} – léčení aury",
       "astralTravel": "Astrální cestování",
       "spiritualIntuition": "Duchovní intuice",
@@ -826,7 +826,7 @@
     "kshmSessions": [
       { "name": "Léčení hvězdného semene", "description": "Energetická očista celého vašeho systému pomocí krystalů a zvuku, která vyčistí zahlcenou mysl a propojí vás se vším živým." },
       { "name": "Sjednocené léčení čaker", "description": "Sjednocuje a probouzí systém čaker o 2 418 bodech, daleko za hranicí sedmi hlavních čaker." },
-      { "name": "KSHM — aurická oblast", "tag": "Speciální", "description": "Série deseti sezení hluboké očisty a obnovy vaší aury, vašeho energetického štítu a místa, kde se setkáváte se světem." }
+      { "name": "King Salomon Healing Modality — aurická oblast", "tag": "Speciální", "description": "Série deseti sezení hluboké očisty a obnovy vaší aury, vašeho energetického štítu a místa, kde se setkáváte se světem." }
     ],
     "specialtyGroupTitle": "Speciální sezení",
     "specialtyGroupBlurb": "Hlubší, specializovaná práce tradice — každé nabízeno individuálně.",
@@ -3978,7 +3978,7 @@
   },
   "KshmAuricRegion": {
     "heroEyebrow": "Léčebná modalita krále Šalomouna",
-    "heroTitle": "KSHM — aurická oblast",
+    "heroTitle": "King Salomon Healing Modality — aurická oblast",
     "heroSubtitle": "Cesta očisty vaší aury v deseti sezeních",
     "heroTagline": "Hluboká očista a obnova vaší aury: vašeho energetického štítu a místa, kde se setkáváte se světem",
     "introLead": "Vaše aura je váš energetický štít a místo, kde se setkáváte se světem.",
@@ -4035,7 +4035,7 @@
     "bookingTitle": "Vydejte se na cestu",
     "duration": "10 × 2 hodiny",
     "bookingNote": "Tímto rezervujete první z deseti dvouhodinových sezení, konzultaci, osobně v Praze (Vršovice), za plnou cenu programu. Devět léčebných sezení naplánujeme společně s vámi při setkání.",
-    "inquiry": "Dobrý den, mám zájem o aurickou oblast KSHM."
+    "inquiry": "Dobrý den, mám zájem o aurickou oblast King Salomon Healing Modality."
   },
   "PackagesPage": {
     "heroEyebrow": "Pro ty, kdo jsou připraveni oddat se své cestě",

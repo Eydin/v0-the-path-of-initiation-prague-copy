@@ -281,7 +281,7 @@ export default async function LocaleLayout({
         "name": "Healing Modalities",
         "url": `${SITE}/healings`,
         "serviceType": "Spiritual Healing",
-        "description": "A range of authentic Modern Mystery School healing sessions offered in Prague, including Sacred Geometry Aura Healing and the King Salomon Healing Modalities (KSHM).",
+        "description": "A range of authentic Modern Mystery School healing sessions offered in Prague, including Sacred Geometry Aura Healing and the King Salomon Healing Modalities.",
         "provider": { "@id": `${SITE}/#organization` },
         "areaServed": "Prague, Czech Republic"
       },
