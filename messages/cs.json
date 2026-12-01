@@ -20,6 +20,7 @@
     "nav": {
       "mission": "Naše poslání",
       "packages": "Balíčky",
+      "healingPackages": "Léčebné balíčky",
       "meditationPrayer": "Meditace a modlitba",
       "workshops": "Kurzy a workshopy",
       "healings": "Všechny léčebné modality",
@@ -4069,6 +4070,42 @@
     "whyBody3": "S jakoukoli otázkou se na nás obraťte. Rádi si o tom s vámi promluvíme.",
     "seePackages": "Prohlédnout balíčky",
     "whyStatement": "Skutečná změna vyžaduje upřímné přání a vytrvalé odhodlání."
+  },
+  "HealingPackagesPage": {
+    "heroEyebrow": "Léčení, které jde hlouběji",
+    "heroTitle": "Léčebné balíčky",
+    "heroSubtitle": "Sezení, která se navzájem podporují, spojená podle toho, čím právě procházíte",
+    "seePackages": "Zobrazit balíčky",
+    "whyHeading": "Proč léčebný balíček?",
+    "whyStatement": "Některé věci se léčí ve vrstvách.",
+    "whyBody1": "Každé léčebné sezení je samo o sobě mocné. Některé vzorce však leží hlouběji: stará bolest, zvyk, který se stále vrací, únava, na kterou odpočinek nestačí. Naše léčebné balíčky spojují sezení, která se navzájem podporují, takže každé z nich připraví půdu pro to další.",
+    "whyBody2": "Společně najdeme správné pořadí a tempo vašich sezení, abyste měli čas každý krok integrovat a pocítit změnu ve svém každodenním životě.",
+    "whyBody3": "S jakoukoli otázkou se na nás obraťte. Rádi si o tom s vámi promluvíme.",
+    "save": "Ušetříte {amount} · {pct} %",
+    "getStarted": "Pojďme začít",
+    "start": "Dobrý den, rád/a bych začal/a s balíčkem {name}.",
+    "activation": {
+      "eyebrow": "Zde většina lidí začíná",
+      "name": "Cesta aktivace"
+    },
+    "emotional": {
+      "eyebrow": "Pro srdce",
+      "name": "Emoční léčení"
+    },
+    "clearing": {
+      "eyebrow": "Uvolnění a návrat k sobě",
+      "name": "Očištění"
+    },
+    "vitality": {
+      "eyebrow": "Pro vaši energii",
+      "name": "Vitalita"
+    },
+    "customHeading": "Balíček vytvořený pro vás",
+    "customBody": "Vytváříme také léčebné balíčky podle vašich potřeb. Řekněte nám, čím procházíte, a společně vytvoříme cestu pro vás.",
+    "inquiry": "Dobrý den, rád/a bych se zeptal/a na vaše léčebné balíčky.",
+    "approx": "≈ {amount}",
+    "notSure": "Nevíte, který balíček je pro vás ten pravý?",
+    "freeCall": "Zarezervujte si bezplatný 30minutový hovor"
   },
   "GetStartedPage": {
     "heroEyebrow": "Váš první krok",

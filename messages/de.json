@@ -20,6 +20,7 @@
     "nav": {
       "mission": "Unsere Mission",
       "packages": "Pakete",
+      "healingPackages": "Heilungspakete",
       "meditationPrayer": "Meditation und Gebet",
       "workshops": "Kurse & Workshops",
       "healings": "Alle Heilmethoden",
@@ -4069,6 +4070,42 @@
     "whyBody3": "Wende dich mit jeder Frage gern an uns. Wir sprechen gern mit dir darüber.",
     "seePackages": "Zu den Paketen",
     "whyStatement": "Echte Veränderung braucht einen aufrichtigen Wunsch und beständige Hingabe."
+  },
+  "HealingPackagesPage": {
+    "heroEyebrow": "Heilung, die tiefer geht",
+    "heroTitle": "Heilungspakete",
+    "heroSubtitle": "Sitzungen, die sich gegenseitig unterstützen, zusammengestellt für das, was du gerade durchlebst",
+    "seePackages": "Zu den Paketen",
+    "whyHeading": "Warum ein Heilungspaket?",
+    "whyStatement": "Manches heilt in Schichten.",
+    "whyBody1": "Jede Heilsitzung ist für sich schon kraftvoll. Manche Muster liegen jedoch tiefer: ein alter Schmerz, eine Gewohnheit, die immer wiederkehrt, eine Müdigkeit, die keine Ruhe erreicht. Unsere Heilungspakete verbinden Sitzungen, die sich gegenseitig unterstützen, sodass jede den Boden für die nächste bereitet.",
+    "whyBody2": "Gemeinsam finden wir die richtige Reihenfolge und das richtige Tempo für deine Sitzungen, damit du Zeit hast, jeden Schritt zu integrieren und die Veränderung in deinem Alltag zu spüren.",
+    "whyBody3": "Wende dich mit jeder Frage gern an uns. Wir sprechen gern mit dir darüber.",
+    "save": "Du sparst {amount} · {pct} %",
+    "getStarted": "Lass uns beginnen",
+    "start": "Hallo, ich möchte mit dem Paket {name} beginnen.",
+    "activation": {
+      "eyebrow": "Hier beginnen die meisten",
+      "name": "Aktivierungsweg"
+    },
+    "emotional": {
+      "eyebrow": "Für das Herz",
+      "name": "Emotionale Heilung"
+    },
+    "clearing": {
+      "eyebrow": "Loslassen und zu dir zurückkehren",
+      "name": "Klärung"
+    },
+    "vitality": {
+      "eyebrow": "Für deine Energie",
+      "name": "Vitalität"
+    },
+    "customHeading": "Ein Paket nur für dich",
+    "customBody": "Wir stellen auch Heilungspakete nach deinen eigenen Bedürfnissen zusammen. Erzähl uns, was du gerade durchlebst, und wir gestalten gemeinsam einen Weg für dich.",
+    "inquiry": "Hallo, ich möchte mich nach euren Heilungspaketen erkundigen.",
+    "approx": "≈ {amount}",
+    "notSure": "Du weißt nicht, welches Paket das richtige für dich ist?",
+    "freeCall": "Buche ein kostenloses 30-minütiges Gespräch"
   },
   "GetStartedPage": {
     "heroEyebrow": "Dein erster Schritt",

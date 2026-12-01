@@ -51,6 +51,7 @@ export function Header() {
   const healing = [
     { href: "/healings", label: t("nav.healings") },
     { href: "/specialty-healings", label: t("nav.specialtyHealings") },
+    { href: "/healing-packages", label: t("nav.healingPackages") },
   ]
 
   const workshops = [

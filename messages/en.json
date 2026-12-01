@@ -20,6 +20,7 @@
     "nav": {
       "mission": "Our Mission",
       "packages": "Packages",
+      "healingPackages": "Healing Packages",
       "meditationPrayer": "Meditation and Prayer",
       "workshops": "Classes & Workshops",
       "healings": "All Healing Modalities",
@@ -4069,6 +4070,42 @@
     "whyBody3": "Please reach out to us with any questions. We are happy to talk it through with you.",
     "seePackages": "See the Packages",
     "whyStatement": "Real change asks for a sincere wish and steady commitment."
+  },
+  "HealingPackagesPage": {
+    "heroEyebrow": "Healing That Goes Deeper",
+    "heroTitle": "Healing Packages",
+    "heroSubtitle": "Sessions that support one another, brought together for what you are going through",
+    "seePackages": "See the Packages",
+    "whyHeading": "Why a Healing Package?",
+    "whyStatement": "Some things heal in layers.",
+    "whyBody1": "Each healing session is powerful on its own. Some patterns sit deeper, though: an old hurt, a habit that keeps returning, a tiredness that rest does not reach. Our healing packages bring together sessions that support one another, so that each one prepares the ground for the next.",
+    "whyBody2": "Together we find the right order and pace for your sessions, so that you have time to integrate each step and feel the change in your daily life.",
+    "whyBody3": "Please reach out to us with any questions. We are happy to talk it through with you.",
+    "save": "Save {amount} · {pct}%",
+    "getStarted": "Let's Get Started",
+    "start": "Hello, I would like to begin the {name} package.",
+    "activation": {
+      "eyebrow": "Where most people begin",
+      "name": "Activation Path"
+    },
+    "emotional": {
+      "eyebrow": "For the heart",
+      "name": "Emotional Healing"
+    },
+    "clearing": {
+      "eyebrow": "Release and return to yourself",
+      "name": "Clearing"
+    },
+    "vitality": {
+      "eyebrow": "For your energy",
+      "name": "Vitality"
+    },
+    "customHeading": "A Package Made for You",
+    "customBody": "We also create healing packages around your own needs. Tell us what you are going through, and we will shape a path together.",
+    "inquiry": "Hello, I would like to ask about your healing packages.",
+    "approx": "≈ {amount}",
+    "notSure": "Not sure which package is right for you?",
+    "freeCall": "Book a free 30-minute call"
   },
   "GetStartedPage": {
     "heroEyebrow": "Your First Step",

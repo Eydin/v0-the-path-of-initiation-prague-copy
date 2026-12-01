@@ -20,6 +20,7 @@
     "nav": {
       "mission": "Misiunea noastră",
       "packages": "Pachete",
+      "healingPackages": "Pachete de vindecare",
       "meditationPrayer": "Meditație și rugăciune",
       "workshops": "Cursuri și ateliere",
       "healings": "Toate modalitățile de vindecare",
@@ -4069,6 +4070,42 @@
     "whyBody3": "Scrie-ne cu orice întrebare. Vorbim cu drag despre asta împreună.",
     "seePackages": "Vezi pachetele",
     "whyStatement": "Schimbarea reală cere o dorință sinceră și un angajament constant."
+  },
+  "HealingPackagesPage": {
+    "heroEyebrow": "Vindecare care merge mai adânc",
+    "heroTitle": "Pachete de vindecare",
+    "heroSubtitle": "Sesiuni care se susțin una pe alta, reunite pentru ceea ce traversezi acum",
+    "seePackages": "Vezi pachetele",
+    "whyHeading": "De ce un pachet de vindecare?",
+    "whyStatement": "Unele lucruri se vindecă în straturi.",
+    "whyBody1": "Fiecare sesiune de vindecare este puternică în sine. Unele tipare stau însă mai adânc: o rană veche, un obicei care tot revine, o oboseală pe care odihna nu o atinge. Pachetele noastre de vindecare reunesc sesiuni care se susțin una pe alta, astfel încât fiecare pregătește terenul pentru următoarea.",
+    "whyBody2": "Împreună găsim ordinea și ritmul potrivit pentru sesiunile tale, ca să ai timp să integrezi fiecare pas și să simți schimbarea în viața de zi cu zi.",
+    "whyBody3": "Scrie-ne cu orice întrebare. Vorbim cu drag despre asta împreună.",
+    "save": "Economisești {amount} · {pct}%",
+    "getStarted": "Să începem",
+    "start": "Bună, aș dori să încep pachetul {name}.",
+    "activation": {
+      "eyebrow": "Aici încep cei mai mulți",
+      "name": "Calea activării"
+    },
+    "emotional": {
+      "eyebrow": "Pentru inimă",
+      "name": "Vindecare emoțională"
+    },
+    "clearing": {
+      "eyebrow": "Eliberare și întoarcere la tine",
+      "name": "Curățare"
+    },
+    "vitality": {
+      "eyebrow": "Pentru energia ta",
+      "name": "Vitalitate"
+    },
+    "customHeading": "Un pachet creat pentru tine",
+    "customBody": "Creăm și pachete de vindecare după nevoile tale. Spune-ne prin ce treci și vom contura împreună un drum.",
+    "inquiry": "Bună, aș dori să întreb despre pachetele voastre de vindecare.",
+    "approx": "≈ {amount}",
+    "notSure": "Nu știi ce pachet ți se potrivește?",
+    "freeCall": "Programează o discuție gratuită de 30 de minute"
   },
   "GetStartedPage": {
     "heroEyebrow": "Primul tău pas",

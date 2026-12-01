@@ -12,6 +12,7 @@ const CORE_ROUTES = [
   "/lineage",
   "/community",
   "/packages",
+  "/healing-packages",
   "/get-started",
   "/calendar",
   "/testimonials",

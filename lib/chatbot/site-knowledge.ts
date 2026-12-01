@@ -1051,6 +1051,31 @@ Choose a time and pay securely online — your appointment is confirmed immediat
 Healing Session
 Reading Session
 
+## PAGE: /healing-packages
+Healing That Goes Deeper
+Healing Packages
+Sessions that support one another, brought together for what you are going through
+See the Packages
+Why a Healing Package?
+Some things heal in layers.
+Each healing session is powerful on its own. Some patterns sit deeper, though: an old hurt, a habit that keeps returning, a tiredness that rest does not reach. Our healing packages bring together sessions that support one another, so that each one prepares the ground for the next.
+Together we find the right order and pace for your sessions, so that you have time to integrate each step and feel the change in your daily life.
+Please reach out to us with any questions. We are happy to talk it through with you.
+Let's Get Started
+Where most people begin
+Activation Path
+For the heart
+Emotional Healing
+Release and return to yourself
+Clearing
+For your energy
+Vitality
+A Package Made for You
+We also create healing packages around your own needs. Tell us what you are going through, and we will shape a path together.
+Hello, I would like to ask about your healing packages.
+Not sure which package is right for you?
+Book a free 30-minute call
+
 ## PAGE: /healings
 In the Lineage of King Salomon
 Healing Modalities
@@ -1997,6 +2022,7 @@ Workshops
 About
 Begin Your Journey
 Packages
+Healing Packages
 Meditation and Prayer
 Classes & Workshops
 All Healing Modalities
@@ -3017,6 +3043,7 @@ About
 Begin Your Journey
 Our Mission
 Packages
+Healing Packages
 Meditation and Prayer
 All Healing Modalities
 Specialty Healings (KSHM)
@@ -3297,6 +3324,7 @@ About
 Begin Your Journey
 Our Mission
 Packages
+Healing Packages
 Meditation and Prayer
 Classes & Workshops
 All Healing Modalities
@@ -3394,6 +3422,7 @@ About
 Begin Your Journey
 Our Mission
 Packages
+Healing Packages
 Meditation and Prayer
 Classes & Workshops
 All Healing Modalities
