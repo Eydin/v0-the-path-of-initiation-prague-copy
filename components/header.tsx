@@ -2,12 +2,15 @@
 
 import { motion } from "framer-motion"
 import { Menu, ChevronDown } from "lucide-react"
-import { useState } from "react"
+import { useState, type ComponentPropsWithoutRef } from "react"
 import { useTranslations } from "next-intl"
 import { Link } from "@/i18n/navigation"
 import { BRAND } from "@/lib/brand-names"
 import { LocaleSwitcher } from "@/components/locale-switcher"
 
+function MenuLink({ href, ...props }: ComponentPropsWithoutRef<"a"> & { href: string }) {
+  return href.startsWith("https://") ? <a href={href} {...props} /> : <Link href={href} {...props} />
+}
 
 function DropdownLink({ label, items }: { label: string; items: { href: string; label: string }[] }) {
   return (
@@ -20,13 +23,13 @@ function DropdownLink({ label, items }: { label: string; items: { href: string; 
       <div className="invisible absolute left-1/2 top-full z-50 -translate-x-1/2 pt-4 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100">
         <div className="w-64 border border-border/60 bg-background/95 p-2 shadow-2xl backdrop-blur-md">
           {items.map((item) => (
-            <Link
+            <MenuLink
               key={item.href}
               href={item.href}
               className="block px-4 py-2.5 text-sm tracking-wide text-muted-foreground transition-colors hover:bg-primary/10 hover:text-primary"
             >
               {item.label}
-            </Link>
+            </MenuLink>
           ))}
         </div>
       </div>
@@ -61,7 +64,7 @@ export function Header() {
 
   const aboutLinks = [
     { href: "/our-mission", label: t("nav.mission") },
-    { href: "/#guide", label: t("nav.guide") },
+    { href: "https://thepathofinitiationprague.com/#guide", label: t("nav.guide") },
     { href: "/lineage", label: t("nav.lineage") },
     { href: "/testimonials", label: t("nav.testimonials") },
     { href: "/certifications", label: t("nav.certifications") },
@@ -187,14 +190,14 @@ export function Header() {
               <p className="mb-2 font-serif text-xs uppercase tracking-[0.3em] text-primary">{t("aboutGroup")}</p>
               <div className="flex flex-col gap-2.5 pl-1">
                 {aboutLinks.map((link) => (
-                  <Link
+                  <MenuLink
                     key={link.href}
                     href={link.href}
                     className="text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary"
                     onClick={() => setMobileMenuOpen(false)}
                   >
                     {link.label}
-                  </Link>
+                  </MenuLink>
                 ))}
               </div>
             </div>
