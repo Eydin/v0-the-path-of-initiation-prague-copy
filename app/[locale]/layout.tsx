@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import { notFound } from 'next/navigation'
 import { hasLocale, NextIntlClientProvider } from 'next-intl'
 import { getMessages, setRequestLocale } from 'next-intl/server'
@@ -31,6 +31,12 @@ const JSON_LD_LANGUAGE: Record<string, string> = {
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }))
+}
+
+// The site has its own colours (cream pages, espresso boxes). "only light" asks phone browsers not to
+// recolour it in their automatic dark mode, which turned the brown boxes muddy and washed out.
+export const viewport: Viewport = {
+  colorScheme: 'only light',
 }
 
 export async function generateMetadata({

@@ -130,7 +130,7 @@ export default async function FullSpiritActivation({
       <section className="relative py-12 md:py-16">
         <div className="mx-auto max-w-6xl px-6">
           <ScrollReveal>
-            <div className="grid gap-10 overflow-hidden rounded-3xl bg-[#2b1e16] p-8 text-[#efe7d7] shadow-[0_30px_70px_-30px_rgba(43,30,22,0.9)] ring-1 ring-[#e7c667]/40 md:grid-cols-[1.3fr_1fr] md:p-12">
+            <div className="grid gap-10 overflow-hidden rounded-3xl bg-espresso p-8 text-[#efe7d7] shadow-[0_30px_70px_-30px_rgba(43,30,22,0.9)] ring-1 ring-[#e7c667]/40 md:grid-cols-[1.3fr_1fr] md:p-12">
               <div>
                 <h2 className="font-serif text-3xl leading-snug text-[#f4ecdb] md:text-4xl">{t("soulHeading")}</h2>
                 <div className="mt-6 space-y-5 text-lg leading-relaxed text-[#efe7d7]/85">
@@ -203,7 +203,7 @@ export default async function FullSpiritActivation({
       <section className="relative py-12 md:py-16">
         <div className="mx-auto max-w-3xl px-6">
           <ScrollReveal>
-            <div className="rounded-3xl bg-[#2b1e16] p-8 text-center text-[#f4ecdb] shadow-[0_30px_70px_-30px_rgba(43,30,22,0.9)] ring-1 ring-[#e7c667]/50 md:p-12">
+            <div className="rounded-3xl bg-espresso p-8 text-center text-[#f4ecdb] shadow-[0_30px_70px_-30px_rgba(43,30,22,0.9)] ring-1 ring-[#e7c667]/50 md:p-12">
               <p className="text-xs uppercase tracking-[0.25em] text-[#e7c667]">{BRAND.fullSpiritActivation}</p>
               <h2 className="mt-3 font-serif text-3xl leading-snug md:text-4xl">{t("bookingTitle")}</h2>
               <p className="mt-6 font-serif text-5xl text-[#e7c667]">{PRICE}</p>

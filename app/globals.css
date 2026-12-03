@@ -636,3 +636,13 @@ html {
   }
   html { scroll-behavior: auto; }
 }
+
+/* Espresso cards on the modern pages (Packages, Healing Packages, Full Spirit Activation,
+   Sacred Geometry): a clear, warm chocolate with a soft golden glow in the upper-left corner,
+   instead of a flat dark brown, so the card reads clean on screens of every kind. */
+.bg-espresso {
+  background-color: #3a2314;
+  background-image:
+    radial-gradient(ellipse 80% 70% at 15% 0%, rgba(176, 118, 58, 0.45) 0%, rgba(176, 118, 58, 0) 70%),
+    linear-gradient(160deg, #4a2c18 0%, #33200f 60%, #2a190c 100%);
+}

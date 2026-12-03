@@ -128,7 +128,7 @@ export default async function HealingPackages({ params }: { params: Promise<{ lo
                 <div
                   className={`flex h-full flex-col rounded-3xl p-8 transition-all duration-300 hover:-translate-y-1 ${
                     dark
-                      ? "bg-[#2b1e16] text-[#f4ecdb] shadow-[0_30px_70px_-30px_rgba(43,30,22,0.9)] ring-1 ring-[#e7c667]/50"
+                      ? "bg-espresso text-[#f4ecdb] shadow-[0_30px_70px_-30px_rgba(43,30,22,0.9)] ring-1 ring-[#e7c667]/50"
                       : "border border-primary/25 bg-card/90 shadow-sm backdrop-blur-sm hover:border-primary/60"
                   }`}
                 >
