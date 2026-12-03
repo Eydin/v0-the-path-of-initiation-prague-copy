@@ -2191,7 +2191,7 @@ Hello, I would like to learn more about Sacred Geometry IV.
 
 ## PAGE: /sacred-geometry
 sacred-geometry-1-class
-all/sacred-geometry-1-class
+4.200 CZK
 A half-day workshop in Prague
 Learn the language of the universe, and how to protect the energy of your home
 The three keys to Heaven: the shapes everything is built from, and how to use them in daily life
@@ -2211,6 +2211,7 @@ How to combine the shapes with earth, water, air and fire to bring your intentio
 Seeing it everywhere:
 Noticing how sacred geometry already shapes your body, nature and daily life, and working with it consciously.
 Create Your Sacred Space
+In person · Prague
 4.5 Hours
 Small groups, in person in Vršovice, Prague. Choose one of the dates above, or write to us if none of them suits you.
 Why Create a Sacred Space?
@@ -2262,6 +2263,19 @@ Drew the Vitruvian Man, showing the sacred proportions of the human body in a ci
 Galileo Galilei
 17th century
 Wrote that the book of nature is written in the language of mathematics, its letters triangles, circles and other figures.
+For prices and sign-up, please see the Modern Mystery School UK website.
+Prices & Sign-Up on MMS UK
+Email
+Free 30-min call
+Price
+Duration
+Let's Get Started
+Book In Person
+Book Remote
+Do you have any questions?
+Choose a time and pay securely online — your appointment is confirmed immediately by email.
+Healing Session
+Reading Session
 
 ## PAGE: /sacred-rites-healing
 center 30%
@@ -3644,6 +3658,10 @@ The wish to understand yourself better and take your life into your own hands.
 A kind heart
 The joy of sharing what you grow into with the people around you.
 It is your journey, and you will never walk it alone: we are here to guide you, and the community is here to cheer you on.
+
+## PAGE: (component) upcoming-dates.tsx
+Next Dates in Prague
+See the full calendar
 
 ## PAGE: (component) welcome-strip.tsx
 Hi, we're Diana and Radu
