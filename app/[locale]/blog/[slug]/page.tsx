@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { getTranslations } from "next-intl/server"
-import { Link } from "@/i18n/navigation"
+import { Link, redirect } from "@/i18n/navigation"
 import { ArrowLeft, ArrowRight, MessageCircle } from "lucide-react"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
@@ -74,7 +74,12 @@ export default async function BlogPostPage({
 }) {
   const { locale, slug } = await params
   const post = getPostBySlug(slug, locale)
-  if (!post) notFound()
+  if (!post) {
+    // Keep old article links useful without exposing drafts or shadowing them once published.
+    if (slug === "what-is-life-activation") redirect({ href: "/life-activation", locale })
+    if (slug === "sacred-geometry-blueprint") redirect({ href: "/sacred-geometry", locale })
+    notFound()
+  }
 
   const t = await getTranslations("BlogPostPage")
 

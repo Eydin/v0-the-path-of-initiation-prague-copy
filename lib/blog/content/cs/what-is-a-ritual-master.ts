@@ -15,7 +15,7 @@ Našel jsem **Ritual Mastera**, i když jsem pro to tehdy ještě neměl slovo.
 
 Přirozeně jsem se pokusil zahájit rozhovor — chtěl jsem vědět všechno, hned. Řekla mi jemně, ale pevně, že ještě nejsem připraven. Přiznávám: zpočátku jsem byl trochu rozzuřený, ve své pošetilosti jsem si o sobě myslel víc, než jsem si zasloužil. Ale ona neustoupila. Tento druh poznání, vysvětlila mi, se nenese snadno. Než jsem se po něm mohl vydat, potřeboval jsem připravit toho, kdo ho ponese — sebe.
 
-Její pokyny byly konkrétní: přijmout [Life Activation](/blog/what-is-life-activation) a stát se iniciovaným. Poté navštívit [Healers Academy](/healers-academy). Teprve poté bych byl připraven začít trénovat po boku samotných Ritual Masterů.
+Její pokyny byly konkrétní: přijmout [Life Activation](/cs/life-activation) a stát se iniciovaným. Poté navštívit [Healers Academy](/healers-academy). Teprve poté bych byl připraven začít trénovat po boku samotných Ritual Masterů.
 
 Tehdy jsem plně nechápal tu logiku. Přesto jsem se po té cestě vydal, hlavně proto, že jsem neviděl jinou možnost. A věřte mi, měla ve všem pravdu.
 
@@ -33,7 +33,7 @@ Teprve když se toto vnitřní očištění skutečně ujalo, byl jsem připrave
 
 Pokud vám na tomto příběhu něco připadá povědomé — pokud už cítíte, že o Bohu a Magicku existuje ještě víc, co je třeba poznat, a jste ochotni se na to řádně připravit dřív, než se za tím vydáte — existuje skutečné místo, kde začít. Nazývá se [Modern Mystery School](https://modernmysteryschoolint.com/), prastará škola Boha a Magicku stojící v linii krále Šalomouna Moudrého. Je to místo, kde jsem potkal svou vlastní učitelku, a kam se dodnes vracím trénovat.
 
-Cesta probíhá stejně jako u mě: nejprve [Life Activation](/blog/what-is-life-activation), poté [Healers Academy](/healers-academy), a odtud samotný výcvik [Ritual Master](/ritual-master). Každý krok je náročný a každý jednotlivý z nich stojí za to.
+Cesta probíhá stejně jako u mě: nejprve [Life Activation](/cs/life-activation), poté [Healers Academy](/healers-academy), a odtud samotný výcvik [Ritual Master](/ritual-master). Každý krok je náročný a každý jednotlivý z nich stojí za to.
 
 Pokud chcete tato tajemství odhalit i vy sami, neváhejte se ozvat. Rád vás provedu, přesně tak, jak jsem byl kdysi provázen já.
 `,

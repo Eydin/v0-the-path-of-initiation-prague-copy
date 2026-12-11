@@ -13,7 +13,7 @@ Stellen Sie es sich so vor: [Life Activation](/life-activation) schaltet Ihren u
 
 ### Tiefe und energetischer Fokus
 
-- **Life Activation** wirkt auf physischer Ebene, aktiviert 22 der 24 in dieser Tradition anerkannten DNA-Stränge (11 physische und 11 spirituelle) und öffnet eine tiefere Verbindung zu Ihrem Göttlichen Selbst und Höheren Selbst. Ihr Zweck ist es, Sie mit Ihrem eigenen ursprünglichen Bauplan wiederzuverbinden — den Talenten, Ressourcen und dem Potenzial, das bereits in Ihnen codiert ist. Mehr dazu in unserem Beitrag darüber, [was eine Life Activation eigentlich ist](/blog/what-is-life-activation).
+- **Life Activation** wirkt auf physischer Ebene, aktiviert 22 der 24 in dieser Tradition anerkannten DNA-Stränge (11 physische und 11 spirituelle) und öffnet eine tiefere Verbindung zu Ihrem Göttlichen Selbst und Höheren Selbst. Ihr Zweck ist es, Sie mit Ihrem eigenen ursprünglichen Bauplan wiederzuverbinden — den Talenten, Ressourcen und dem Potenzial, das bereits in Ihnen codiert ist. Die Seite zur [Life Activation](/de/life-activation) beschreibt den Ablauf einer Sitzung.
 - **Full Spirit Activation** wirkt auf der Ebene der Seele und geht tiefer in die Verstandesregion, das Willenszentrum sowie Ihre Intuition, Erinnerung und Zugangspunkte. Statt Ihren Bauplan einzuschalten, verankert sie Ihre Seele und Ihren Geist *in* dem physischen Körper, den Sie bereits aktiviert haben, und verstärkt den Fluss spiritueller Energie durch Ihr gesamtes System.
 
 ### Dauer und Preis

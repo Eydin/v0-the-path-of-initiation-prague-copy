@@ -13,7 +13,7 @@ This is precisely why energetic hygiene is treated as seriously within this trad
 
 ## Sacred Geometry and the Aura
 
-Within the [Modern Mystery School](https://modernmysteryschooluk.com/sacred-geometry-series/ "Sacred Geometry Series"), aura healing is taught as an application of [sacred geometry](/blog/sacred-geometry-blueprint) — using precise geometric forms to clear, strengthen, and re-pattern the energy field, restoring its natural structure rather than simply adding energy to it. It is one of the clearest illustrations of how this tradition's teachings connect: the same geometric principles that shape a temple or a snail's shell are understood to shape the field of light surrounding every human being.
+Within the [Modern Mystery School](https://modernmysteryschooluk.com/sacred-geometry-series/ "Sacred Geometry Series"), aura healing is taught as an application of [sacred geometry](/sacred-geometry) — using precise geometric forms to clear, strengthen, and re-pattern the energy field, restoring its natural structure rather than simply adding energy to it. It is one of the clearest illustrations of how this tradition's teachings connect: the same geometric principles that shape a temple or a snail's shell are understood to shape the field of light surrounding every human being.
 
 ## Everyday Ways to Support Your Field
 

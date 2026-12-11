@@ -15,7 +15,7 @@ Găsisem un **Ritual Master**, deși încă nu aveam cuvântul pentru asta.
 
 Firesc, am încercat să deschid o conversație — voiam să știu totul, imediat. Mi-a spus, blând dar ferm, că nu eram pregătit. Recunosc: am fost puțin furios la început, gândind, în naivitatea mea, prea mult despre mine însumi. Dar ea nu a cedat. Acest tip de cunoaștere, mi-a explicat, nu este ușor de purtat. Înainte să pot să-l caut, trebuia să pregătesc persoana care avea să-l poarte — pe mine însumi.
 
-Instrucțiunile ei au fost precise: să primesc o [Life Activation](/blog/what-is-life-activation) și să devin inițiat. Apoi să merg la [Healers Academy](/healers-academy). Abia după aceea aveam să fiu pregătit să încep antrenamentul alături de Ritual Masters înșiși.
+Instrucțiunile ei au fost precise: să primesc o [Life Activation](/ro/life-activation) și să devin inițiat. Apoi să merg la [Healers Academy](/healers-academy). Abia după aceea aveam să fiu pregătit să încep antrenamentul alături de Ritual Masters înșiși.
 
 Nu am înțeles pe deplin motivul la momentul respectiv. Am urmat totuși calea, în principal pentru că nu vedeam altă variantă. Și, iată, avea dreptate în tot ce spusese.
 
@@ -33,7 +33,7 @@ Un **Ritual Master** nu este un costum sau un titlu revendicat peste noapte. În
 
 Dacă vreo parte din această poveste sună cunoscut — dacă simți deja că mai este ceva de știut despre Dumnezeu și Magick și ești dispus să te pregătești corespunzător înainte de a-l căuta — există un loc real de unde poți începe. Se numește [Modern Mystery School](https://modernmysteryschoolint.com/), o școală străveche a lui Dumnezeu și a Magick-ului, aflată în linia regelui Solomon cel Înțelept. Acolo mi-am întâlnit propria învățătoare și acolo mă întorc și astăzi să mă antrenez.
 
-Drumul urmează același traseu ca la mine: mai întâi [Life Activation](/blog/what-is-life-activation), apoi [Healers Academy](/healers-academy), iar de acolo, chiar antrenamentul [Ritual Master](/ritual-master). Fiecare pas este solicitant, iar fiecare dintre ei merită efortul.
+Drumul urmează același traseu ca la mine: mai întâi [Life Activation](/ro/life-activation), apoi [Healers Academy](/healers-academy), iar de acolo, chiar antrenamentul [Ritual Master](/ritual-master). Fiecare pas este solicitant, iar fiecare dintre ei merită efortul.
 
 Dacă vrei să descoperi aceste mistere pentru tine însuți, nu ezita să mă contactezi. Sunt mai mult decât bucuros să te ghidez, exact așa cum am fost și eu ghidat cândva.
 `,

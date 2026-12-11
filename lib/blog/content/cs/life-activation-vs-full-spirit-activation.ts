@@ -13,7 +13,7 @@ Představte si to takto: [Life Activation](/life-activation) zapíná váš pův
 
 ### Hloubka a energetické zaměření
 
-- **Life Activation** pracuje na fyzické úrovni, aktivuje 22 z 24 vláken DNA uznávaných v této tradici (11 fyzických a 11 duchovních) a otevírá hlubší spojení s vaším Božským Já a Vyšším Já. Jejím účelem je znovu vás propojit s vaším původním plánem — talenty, zdroji a potenciálem, který je ve vás už zakódován. Více se dočtete v našem článku o tom, [co Life Activation vlastně je](/blog/what-is-life-activation).
+- **Life Activation** pracuje na fyzické úrovni, aktivuje 22 z 24 vláken DNA uznávaných v této tradici (11 fyzických a 11 duchovních) a otevírá hlubší spojení s vaším Božským Já a Vyšším Já. Jejím účelem je znovu vás propojit s vaším původním plánem — talenty, zdroji a potenciálem, který je ve vás už zakódován. Na stránce [Life Activation](/cs/life-activation) se dozvíte, jak sezení probíhá.
 - **Full Spirit Activation** pracuje na úrovni duše a jde hlouběji do Oblasti mysli, Centra vůle a vaší intuice, paměti a přístupových bodů. Namísto zapnutí vašeho plánu zakotvuje vaši duši a ducha *do* fyzického těla, které jste již aktivovali, a zesiluje proudění duchovní energie celým vaším systémem.
 
 ### Délka a cena

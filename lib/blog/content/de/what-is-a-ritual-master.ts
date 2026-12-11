@@ -15,7 +15,7 @@ Ich hatte einen **Ritual Master** gefunden, auch wenn ich damals noch kein Wort 
 
 Natürlich versuchte ich, ein Gespräch zu beginnen — ich wollte alles wissen, sofort. Sie sagte mir sanft, aber bestimmt, dass ich noch nicht bereit sei. Ich gebe zu: Ich war zunächst etwas wütend, hielt in meiner eigenen Torheit ziemlich viel von mir selbst. Aber sie ließ sich nicht erweichen. Diese Art von Wissen, erklärte sie, lässt sich nicht leicht tragen. Bevor ich danach suchen konnte, musste ich erst die Person vorbereiten, die es tragen würde — mich selbst.
 
-Ihre Anweisungen waren konkret: eine [Life Activation](/blog/what-is-life-activation) empfangen und Initiierter werden. Dann die [Healers Academy](/healers-academy) besuchen. Erst danach würde ich bereit sein, an der Seite der Ritual Masters selbst zu trainieren.
+Ihre Anweisungen waren konkret: eine [Life Activation](/de/life-activation) empfangen und Initiierter werden. Dann die [Healers Academy](/healers-academy) besuchen. Erst danach würde ich bereit sein, an der Seite der Ritual Masters selbst zu trainieren.
 
 Ich verstand die Begründung damals nicht vollständig. Ich folgte dem Weg trotzdem, hauptsächlich weil ich keinen anderen sah. Und sie hatte in allem recht.
 
@@ -33,7 +33,7 @@ Ein **Ritual Master** ist kein Kostüm und kein über Nacht beanspruchter Titel.
 
 Wenn Ihnen an dieser Geschichte etwas bekannt vorkommt — wenn Sie bereits spüren, dass es noch mehr über Gott und Magick zu wissen gibt, und Sie bereit sind, sich richtig vorzubereiten, bevor Sie danach suchen — gibt es einen echten Ort, um zu beginnen. Er heißt [Modern Mystery School](https://modernmysteryschoolint.com/), eine uralte Schule Gottes und des Magick in der Linie von König Salomon dem Weisen. Dort habe ich meine eigene Lehrerin getroffen, und dort kehre ich bis heute zum Training zurück.
 
-Der Weg verläuft genauso wie bei mir: zuerst [Life Activation](/blog/what-is-life-activation), dann die [Healers Academy](/healers-academy), und von dort aus das [Ritual Master](/ritual-master)-Training selbst. Jeder Schritt ist anspruchsvoll, und jeder einzelne davon ist es wert.
+Der Weg verläuft genauso wie bei mir: zuerst [Life Activation](/de/life-activation), dann die [Healers Academy](/healers-academy), und von dort aus das [Ritual Master](/ritual-master)-Training selbst. Jeder Schritt ist anspruchsvoll, und jeder einzelne davon ist es wert.
 
 Wenn Sie diese Mysterien selbst entschlüsseln möchten, zögern Sie nicht, sich zu melden. Ich begleite Sie gerne — genau so, wie ich einst selbst begleitet wurde.
 `,

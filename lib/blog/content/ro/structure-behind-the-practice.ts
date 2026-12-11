@@ -23,7 +23,7 @@ Iată ce m-au învățat anii pe această cale: munca energetică fără structu
 
 **Sacred Geometry** este structura.
 
-Nu este o idee nouă. Pitagora a studiat-o. La fel și Da Vinci. La fel și Tesla. Este o învățătură veche de 3000 de ani, transmisă printr-o linie neîntreruptă, care cartografiază tiparele ascunse din spatele a tot ce poți vedea și a tot ce nu poți vedea. Am scris mai multe despre aceste tipare — spirala, cercul, secțiunea de aur, și despre motivul pentru care apar peste tot, de la scoici la catedrale — în articolul nostru despre [Sacred Geometry ca plan din spatele a tot ce există](/blog/sacred-geometry-blueprint).
+Nu este o idee nouă. Pitagora a studiat-o. La fel și Da Vinci. La fel și Tesla. Este o învățătură veche de 3000 de ani, transmisă printr-o linie neîntreruptă, care cartografiază tiparele ascunse din spatele a tot ce poți vedea și a tot ce nu poți vedea. Pe pagina cursului [Sacred Geometry](/ro/sacred-geometry) poți afla cum lucrăm cu aceste tipare.
 
 Odată ce înveți să lucrezi conștient cu aceste tipare, ai instrumente, nu doar momente: instrumente pentru a-ți proteja casa, instrumente pentru a curăța o cameră înainte ca ea să te „curețe" pe tine, instrumente ca să împiedici energia pe care o construiești în meditație să se scurgă în clipa în care sună telefonul.
 

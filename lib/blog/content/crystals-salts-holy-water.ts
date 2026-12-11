@@ -5,7 +5,7 @@ Walk into almost any spiritual tradition on earth, ancient or modern, and you wi
 
 The use of crystals in ritual and healing work is nothing new. Ancient Sumerian magic formulas referenced them; ancient Egyptian and Nubian traditions used lapis lazuli, turquoise, carnelian, and clear quartz both in daily protection and in preparation for the afterlife. The instinct spans cultures far beyond the ancient Mediterranean world: many Native American traditions incorporate turquoise, obsidian, and clear quartz into ceremony and healing, while stones like black tourmaline and obsidian are widely associated, across many traditions independently, with grounding and protection.
 
-Within the [Modern Mystery School](https://modernmysteryschooluk.com/crystal-magick/ "Crystal Magick"), crystal work is taught as a genuinely serious therapeutic practice rather than a decorative one — students in the Sacred Geometry curriculum work directly with clear quartz in structured "Crystal Rites," partnered rituals addressing themes like releasing old wounds and welcoming good fortune. You can read more about the geometric principles behind this work in our post on [sacred geometry](/blog/sacred-geometry-blueprint).
+Within the [Modern Mystery School](https://modernmysteryschooluk.com/crystal-magick/ "Crystal Magick"), crystal work is taught as a genuinely serious therapeutic practice rather than a decorative one — students in the Sacred Geometry curriculum work directly with clear quartz in structured "Crystal Rites," partnered rituals addressing themes like releasing old wounds and welcoming good fortune. The [Sacred Geometry class page](/sacred-geometry) introduces the geometric principles behind this work.
 
 ## Salt: The Oldest Purifier
 

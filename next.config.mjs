@@ -19,11 +19,19 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  // Localized URLs for the static Samhain page: /cs|de|ro/samhain-weekend.html serve the same
-  // file; the page picks its language from the URL prefix (same scheme as the rest of the site).
+  async redirects() {
+    return [
+      { source: "/contact", destination: "/#contact", permanent: true },
+      { source: "/:locale(cs|de|ro)/contact", destination: "/:locale#contact", permanent: true },
+    ]
+  },
   async rewrites() {
     return {
       beforeFiles: [
+        { source: "/logo.png", destination: "/images/path-of-initiation-og.png" },
+        { source: "/apple-touch-icon.png", destination: "/apple-icon.png" },
+        { source: "/apple-touch-icon-precomposed.png", destination: "/apple-icon.png" },
+        // The static Samhain page picks its language from the URL prefix.
         { source: "/:locale(cs|de|ro)/samhain-weekend.html", destination: "/samhain-weekend.html" },
       ],
     }

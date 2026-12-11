@@ -23,7 +23,7 @@ Tohle mě roky na této cestě naučily: energetická práce bez struktury je sv
 
 **Sacred Geometry** je ta struktura.
 
-Není to nový nápad. Studoval ji Pythagoras. Studoval ji Da Vinci. Studoval ji Tesla. Je to 3000 let staré učení, předávané nepřerušenou linií, které mapuje skryté vzorce pod vším, co vidíte, i pod vším, co nevidíte. Více o těchto vzorcích — spirále, kruhu, zlatém řezu, a o tom, proč se objevují všude od mušlí po katedrály — jsme psali v článku o [sacred geometry jako plánu za vším](/blog/sacred-geometry-blueprint).
+Není to nový nápad. Studoval ji Pythagoras. Studoval ji Da Vinci. Studoval ji Tesla. Je to 3000 let staré učení, předávané nepřerušenou linií, které mapuje skryté vzorce pod vším, co vidíte, i pod vším, co nevidíte. Více o tom, jak s těmito vzorci pracujeme, najdete na stránce kurzu [Sacred Geometry](/cs/sacred-geometry).
 
 Jakmile se naučíte s těmito vzorci vědomě pracovat, máte nástroje, ne jen okamžiky: nástroje k ochraně vašeho domova, nástroje k vyčištění místnosti dřív, než vyčistí ona vás, nástroje, jak zabránit tomu, aby energie, kterou budujete při meditaci, unikla ve chvíli, kdy zazvoní telefon.
 

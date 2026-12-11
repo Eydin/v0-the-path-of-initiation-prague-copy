@@ -23,7 +23,7 @@ Das haben mich die Jahre auf diesem Weg gelehrt: Energiearbeit ohne Struktur ist
 
 **Sacred Geometry** ist die Struktur.
 
-Es ist keine neue Idee. Pythagoras studierte sie. Da Vinci auch. Tesla auch. Es ist eine 3000 Jahre alte Lehre, weitergetragen durch eine ungebrochene Linie, die die verborgenen Muster unter allem kartiert, was Sie sehen können, und allem, was Sie nicht sehen können. Mehr über diese Muster — die Spirale, den Kreis, den goldenen Schnitt, und warum sie überall auftauchen, von Muscheln bis zu Kathedralen — haben wir in unserem Beitrag über [Sacred Geometry als Bauplan hinter allem](/blog/sacred-geometry-blueprint) geschrieben.
+Es ist keine neue Idee. Pythagoras studierte sie. Da Vinci auch. Tesla auch. Es ist eine 3000 Jahre alte Lehre, weitergetragen durch eine ungebrochene Linie, die die verborgenen Muster unter allem kartiert, was Sie sehen können, und allem, was Sie nicht sehen können. Im Kurs [Sacred Geometry](/de/sacred-geometry) geht es darum, wie wir mit diesen Mustern arbeiten.
 
 Sobald Sie lernen, bewusst mit diesen Mustern zu arbeiten, haben Sie Werkzeuge, nicht nur Momente: Werkzeuge, um Ihr Zuhause zu schützen, Werkzeuge, um einen Raum zu klären, bevor er Sie klärt, Werkzeuge, damit die Energie, die Sie in der Meditation aufbauen, nicht in dem Moment verpufft, in dem Ihr Telefon klingelt.
 

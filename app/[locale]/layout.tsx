@@ -14,6 +14,7 @@ const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfa
 const saira = Saira_Condensed({ subsets: ["latin", "latin-ext"], weight: ["400", "700"], variable: "--font-display" });
 
 const SITE = "https://www.thepathofinitiationprague.com"
+const WORDMARK = "/images/path-of-initiation-og.png"
 
 const OPEN_GRAPH_LOCALE: Record<string, string> = {
   en: "en_US",
@@ -81,7 +82,7 @@ export async function generateMetadata({
           // standard 1200x630-ish OG size via Lanczos3 (preserves the gold
           // gradient much better than re-rendering the traced icon.svg,
           // which flattens it to solid color).
-          url: '/images/path-of-initiation-og.png',
+          url: WORDMARK,
           width: 1200,
           height: 672,
           alt: 'The Path of Initiation',
@@ -105,7 +106,7 @@ export async function generateMetadata({
           type: 'image/svg+xml',
         },
       ],
-      apple: '/apple-icon.png',
+      apple: { url: '/apple-icon.png', sizes: '180x180', type: 'image/png' },
     },
   }
 }
@@ -190,8 +191,8 @@ export default async function LocaleLayout({
         "@id": `${SITE}/#organization`,
         "name": "The Path of Initiation Prague",
         "url": SITE,
-        "logo": `${SITE}/logo.png`,
-        "image": `${SITE}/logo.png`,
+        "logo": `${SITE}${WORDMARK}`,
+        "image": `${SITE}${WORDMARK}`,
         "description": "A dedicated training program and mystery school path in Prague focused on spiritual knowledge, divine purpose, healing and practical magic — part of the Modern Mystery School lineage. All workshops and classes are taught in English.",
         "address": {
           "@type": "PostalAddress",

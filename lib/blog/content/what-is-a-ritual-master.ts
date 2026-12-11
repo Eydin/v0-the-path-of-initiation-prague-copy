@@ -11,7 +11,7 @@ I had found a **Ritual Master**, though I didn't yet have the word for it.
 
 Naturally, I tried to open a conversation — I wanted to know everything, right away. She told me, gently but firmly, that I wasn't ready. I'll admit it: I was a little furious at first, thinking rather too highly of myself in my own foolishness. But she didn't budge. This kind of knowledge, she explained, is not easy to carry. Before I could go looking for it, I needed to prepare the person who would be carrying it — me.
 
-Her instructions were specific: receive a [Life Activation](/blog/what-is-life-activation) and become an initiate. Then attend [Healers Academy](/healers-academy). Only after that would I be ready to begin training alongside the Ritual Masters themselves.
+Her instructions were specific: receive a [Life Activation](/life-activation) and become an initiate. Then attend [Healers Academy](/healers-academy). Only after that would I be ready to begin training alongside the Ritual Masters themselves.
 
 I didn't fully understand the reasoning at the time. I followed the path anyway, mostly because I couldn't see another way forward. And boy, was she right.
 

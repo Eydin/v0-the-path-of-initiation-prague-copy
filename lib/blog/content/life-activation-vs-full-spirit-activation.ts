@@ -9,7 +9,7 @@ Think of it this way: [Life Activation](/life-activation) switches on your origi
 
 ### Depth & Energetic Focus
 
-- **Life Activation** works at the physical level, activating 22 of the 24 DNA strands recognized in this tradition (11 physical and 11 spiritual) and opening a deeper connection to your Divine Self and Higher Self. Its purpose is to reconnect you with your own original blueprint — the talents, resources, and potential already coded within you. Read more in our post on [what a Life Activation actually is](/blog/what-is-life-activation).
+- **Life Activation** works at the physical level, activating 22 of the 24 DNA strands recognized in this tradition (11 physical and 11 spiritual) and opening a deeper connection to your Divine Self and Higher Self. Its purpose is to reconnect you with your own original blueprint — the talents, resources, and potential already coded within you. See [what happens in a Life Activation session](/life-activation).
 - **Full Spirit Activation** works at the level of the soul, going deeper into the Mind Region, the Will Center, and your intuition, memory, and access points. Rather than switching on your blueprint, it anchors your soul and spirit *into* the physical body you have already activated, amplifying the flow of spiritual energy through your entire system.
 
 ### Duration & Price

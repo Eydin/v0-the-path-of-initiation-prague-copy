@@ -193,7 +193,7 @@ export default async function Certifications({
                     <a href="https://modernmysteryschoolint.com/certified-professionals/" target="_blank" rel="noopener noreferrer" className="group">
                       <div className="relative w-full h-96 rounded-lg overflow-hidden border border-primary/20 hover:border-primary/40 transition cursor-pointer">
                         <img
-                          src="images/radu-guide.jpg"
+                          src="/images/radu-guide.jpg"
                           alt="Guide Certification - Radu"
                           className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                         />
@@ -203,7 +203,7 @@ export default async function Certifications({
                     <a href="https://modernmysteryschoolint.com/certified-professionals/" target="_blank" rel="noopener noreferrer" className="group">
                       <div className="relative w-full h-96 rounded-lg overflow-hidden border border-primary/20 hover:border-primary/40 transition cursor-pointer">
                         <img
-                          src="images/radu-teacher.webp"
+                          src="/images/radu-teacher.webp"
                           alt="Teacher Certification - Radu"
                           className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                         />
@@ -213,7 +213,7 @@ export default async function Certifications({
                     <a href="https://modernmysteryschoolint.com/certified-professionals/" target="_blank" rel="noopener noreferrer" className="group">
                       <div className="relative w-full h-96 rounded-lg overflow-hidden border border-primary/20 hover:border-primary/40 transition cursor-pointer">
                         <img
-                          src="images/radu-healer-old.jpg"
+                          src="/images/radu-healer-old.jpg"
                           alt="Life Activation Practitioner - Radu"
                           className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                         />
@@ -223,7 +223,7 @@ export default async function Certifications({
                     <a href="https://modernmysteryschoolint.com/certified-professionals/" target="_blank" rel="noopener noreferrer" className="group">
                       <div className="relative w-full h-96 rounded-lg overflow-hidden border border-primary/20 hover:border-primary/40 transition cursor-pointer">
                         <img
-                          src="images/radu-healer.jpg"
+                          src="/images/radu-healer.jpg"
                           alt="Life Activation Practitioner - Radu"
                           className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                         />
@@ -233,7 +233,7 @@ export default async function Certifications({
                     <a href="https://modernmysteryschoolint.com/certified-professionals/" target="_blank" rel="noopener noreferrer" className="group">
                       <div className="relative w-full h-96 rounded-lg overflow-hidden border border-primary/20 hover:border-primary/40 transition cursor-pointer">
                         <img
-                          src="images/radu-ensofic.webp"
+                          src="/images/radu-ensofic.webp"
                           alt="Ensofic Ray - Radu"
                           className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                         />
@@ -243,7 +243,7 @@ export default async function Certifications({
                     <a href="https://modernmysteryschoolint.com/certified-professionals/" target="_blank" rel="noopener noreferrer" className="group">
                       <div className="relative w-full h-96 rounded-lg overflow-hidden border border-primary/20 hover:border-primary/40 transition cursor-pointer">
                         <img
-                          src="images/diana-lap.jpg"
+                          src="/images/diana-lap.jpg"
                           alt="Life Activation Practitioner - Diana"
                           className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                         />
@@ -253,7 +253,7 @@ export default async function Certifications({
                     <a href="https://modernmysteryschoolint.com/certified-professionals/" target="_blank" rel="noopener noreferrer" className="group">
                       <div className="relative w-full h-96 rounded-lg overflow-hidden border border-primary/20 hover:border-primary/40 transition cursor-pointer">
                         <img
-                          src="images/diana-healer.jpg"
+                          src="/images/diana-healer.jpg"
                           alt="Healer Certification - Diana"
                           className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                         />
@@ -263,7 +263,7 @@ export default async function Certifications({
                     <a href="https://modernmysteryschoolint.com/certified-professionals/" target="_blank" rel="noopener noreferrer" className="group">
                       <div className="relative w-full h-96 rounded-lg overflow-hidden border border-primary/20 hover:border-primary/40 transition cursor-pointer">
                         <img
-                          src="images/diana-teacher.jpg"
+                          src="/images/diana-teacher.jpg"
                           alt="Certified Teacher - Diana"
                           className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                         />
@@ -273,7 +273,7 @@ export default async function Certifications({
                     <a href="https://modernmysteryschoolint.com/certified-professionals/" target="_blank" rel="noopener noreferrer" className="group">
                       <div className="relative w-full h-96 rounded-lg overflow-hidden border border-primary/20 hover:border-primary/40 transition cursor-pointer">
                         <img
-                          src="images/diana-ensofic.webp"
+                          src="/images/diana-ensofic.webp"
                           alt="Ensofic Ray - Diana"
                           className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                         />

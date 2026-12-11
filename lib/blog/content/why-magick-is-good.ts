@@ -21,7 +21,7 @@ Old Norse **seiðr** was a form of magic used for prophecy, guidance, healing, a
 
 ## Mantra and Yantra: Sound and Form as Living Devotion
 
-In Hindu spiritual practice — a living tradition followed by well over a billion people today — sacred sound (**mantra**) and sacred geometric form (**yantra**) are used together as tools for protection, healing, blessing, and spiritual attainment, tradition holding that "a yantra that is not energized with a mantra is lifeless." These are not relics; they remain part of ordinary devotional life in temples and homes worldwide, every single day. Readers of our post on [sacred geometry](/blog/sacred-geometry-blueprint) will recognize the resonance immediately — the same instinct to work consciously with sound and form as living carriers of intention appears here on the other side of the world.
+In Hindu spiritual practice — a living tradition followed by well over a billion people today — sacred sound (**mantra**) and sacred geometric form (**yantra**) are used together as tools for protection, healing, blessing, and spiritual attainment, tradition holding that "a yantra that is not energized with a mantra is lifeless." These are not relics; they remain part of ordinary devotional life in temples and homes worldwide, every single day. If you're familiar with [Sacred Geometry](/sacred-geometry), you may recognize the same instinct to work consciously with sound and form as living carriers of intention on the other side of the world.
 
 ## Fu and Qi: Harmony as the Point of the Practice
 

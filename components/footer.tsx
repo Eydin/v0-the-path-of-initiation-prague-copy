@@ -77,7 +77,7 @@ export function Footer() {
           </div>
 
           {/* Contact */}
-          <div>
+          <div id="contact" className="scroll-mt-24">
             <p className="mb-4 font-serif text-xs uppercase tracking-[0.3em] text-primary">{t("contact")}</p>
             <div className="flex flex-col gap-2.5">
               <a

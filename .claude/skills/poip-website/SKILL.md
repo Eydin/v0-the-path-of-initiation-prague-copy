@@ -15,7 +15,10 @@ scratch every time — read it fully before starting non-trivial work here.
 - **Routing**: every page lives at `app/[locale]/<route>/page.tsx`. Locales:
   `en` (default, **unprefixed** — `/life-activation`), `cs`/`de`/`ro`
   (prefixed — `/cs/life-activation`). Config in `i18n/routing.ts`
-  (`localePrefix: "as-needed"`).
+  (`localePrefix: "as-needed"`). Use root-relative URLs for public assets
+  (`/images/...`, not `images/...`) so they work on localized and nested pages.
+  `/contact` and its localized equivalents redirect to the homepage footer's
+  `#contact` section in the same language.
 - **Copy lives in `messages/{en,cs,de,ro}.json`**, not in the `.tsx` files.
   Each page/component has one root-level namespace key (e.g.
   `"SacredGeometryPage"`, `"Header"`, `"Guide"`). Pages call
@@ -63,7 +66,10 @@ scratch every time — read it fully before starting non-trivial work here.
   content }`). A post is only live once **both** `releaseDate` has passed
   **and** `readyToPost: true` (set `BLOG_PREVIEW=true` locally to bypass both
   for review). Cover images come from `/public/images/art/*` — freely reused
-  across posts/pages, no need for a unique image per post.
+  across posts/pages, no need for a unique image per post. Link readers to a
+  live session or class page rather than an unpublished article. The legacy
+  `what-is-life-activation` and `sacred-geometry-blueprint` article URLs
+  temporarily redirect to those pages while their drafts are unpublished.
 - **Chatbot knowledge base**: `scripts/build-knowledge.mjs` regenerates
   `lib/chatbot/site-knowledge.ts` (auto-generated — never hand-edit it, it
   gets overwritten). It walks every `app/**/page.tsx`, auto-discovers every

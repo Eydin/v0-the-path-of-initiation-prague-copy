@@ -13,7 +13,7 @@ Gândește-te astfel: [Life Activation](/life-activation) activează planul tău
 
 ### Profunzime și focus energetic
 
-- **Life Activation** lucrează la nivel fizic, activând 22 din cele 24 de fire de ADN recunoscute în această tradiție (11 fizice și 11 spirituale) și deschizând o conexiune mai profundă cu Sinele tău Divin și cu Sinele Superior. Scopul ei este să te reconecteze cu propriul tău plan originar — talentele, resursele și potențialul deja codificate în tine. Poți citi mai multe în articolul nostru despre [ce este de fapt o Life Activation](/blog/what-is-life-activation).
+- **Life Activation** lucrează la nivel fizic, activând 22 din cele 24 de fire de ADN recunoscute în această tradiție (11 fizice și 11 spirituale) și deschizând o conexiune mai profundă cu Sinele tău Divin și cu Sinele Superior. Scopul ei este să te reconecteze cu propriul tău plan originar — talentele, resursele și potențialul deja codificate în tine. Pe pagina [Life Activation](/ro/life-activation) poți afla cum decurge o sesiune.
 - **Full Spirit Activation** lucrează la nivelul sufletului, mergând mai adânc în Regiunea Minții, Centrul Voinței și în intuiția, memoria și punctele tale de acces. În loc să activeze planul originar, ea ancorează sufletul și spiritul tău *în* corpul fizic pe care l-ai activat deja, amplificând fluxul de energie spirituală prin întregul tău sistem.
 
 ### Durată și preț
