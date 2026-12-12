@@ -48,7 +48,7 @@ export default async function Workshops({
     { slug: "sacred-geometry-3", ns: "SacredGeometry3Page", name: `${BRAND.sacredGeometry} III`, price: t("priceTbd") },
     { slug: "sacred-geometry-4", ns: "SacredGeometry4Page", name: `${BRAND.sacredGeometry} IV`, price: t("priceTbd") },
     { slug: "astral-travel", ns: "AstralTravelPage", name: tNav("nav.astralTravel"), price: "4.200 CZK" },
-    { slug: "spiritual-intuition", ns: "SpiritualIntuitionPage", name: tNav("nav.spiritualIntuition"), price: "1.333 CZK" },
+    { slug: "spiritual-intuition", ns: "SpiritualIntuitionPage", name: tNav("nav.spiritualIntuition"), price: "1.250 CZK" },
     { slug: "sanctuary-meditation", ns: "SanctuaryMeditationPage", name: "Sanctuary Meditation Class", price: "1.333 CZK" },
     { slug: "seven-mystery-schools", ns: "SevenMysterySchoolsPage", name: tNav("nav.sevenMysterySchools"), price: "1.333 CZK" },
     { slug: "stress-management", ns: "StressManagementPage", name: tNav("nav.stressManagement"), price: "3.500 CZK" },

@@ -3018,9 +3018,10 @@ astral-travel
 nav.astralTravel
 spiritual-intuition
 nav.spiritualIntuition
-1.333 CZK
+1.250 CZK
 sanctuary-meditation
 Sanctuary Meditation Class
+1.333 CZK
 seven-mystery-schools
 nav.sevenMysterySchools
 stress-management

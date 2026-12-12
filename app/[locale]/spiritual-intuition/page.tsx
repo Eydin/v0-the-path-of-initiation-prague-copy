@@ -68,7 +68,7 @@ export default async function SpiritualIntuition({
       <BookingBlock
         slug="spiritual-intuition"
         title={t("bookingTitle")}
-        investment="1.333 CZK"
+        investment="1.250 CZK"
         duration={t("duration")}
         inquiry={inquiry}
         note={t("bookingNote")}
