@@ -58,6 +58,9 @@ scratch every time — read it fully before starting non-trivial work here.
   `UpcomingDates`, but the page can still show a hand-written "coming soon"
   `note` via `BookingBlock`. `ClassCategory` = `"Activation" | "Initiation" |
   "Workshop" | "Community"`.
+  - For every added or rescheduled local class or community date (including
+    repeats), follow [mms-uk-calendar](../mms-uk-calendar/SKILL.md) and include
+    the form reminder and deadline in your reply, in addition to Cal.com sync.
 - **Blog**: `lib/blog/posts.ts` → `BLOG_POSTS` array (slug, title, excerpt,
   category, coverImage, releaseDate, `readyToPost`, keywords, readTime,
   `content`, optional `translations: { cs, de, ro }`). English body markdown
