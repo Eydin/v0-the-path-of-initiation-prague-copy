@@ -2440,7 +2440,7 @@ See where your own path fits within this vast, living current of wisdom.
 A deeper context:
 Ground your practice in the history and roots of the work you are doing.
 Walk Through the Seven Gates
-3 Hours
+2.5 Hours
 Workshops run in small groups. Reach out for the next scheduled date in Prague.
 Hello, I would like to learn more about the 7 Mystery Schools workshop.
 

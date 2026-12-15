@@ -151,7 +151,7 @@ export const SCHEDULE: ScheduledClass[] = [
       "2027-02-27",
       "2027-04-17",
     ],
-    timeOverrides: { "2027-01-16": "15:00 – 20:00" },
+    timeOverrides: { "2027-01-16": "15:00 – 19:30" },
   },
   {
     slug: "spiritual-intuition",
