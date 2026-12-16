@@ -108,12 +108,15 @@ export function NewsletterSection() {
             {t("intro")}
           </p>
 
-          <form className="mx-auto flex max-w-md flex-col gap-3 sm:flex-row" onSubmit={handleSubmit}>
+          <form className="mx-auto flex max-w-md flex-col gap-3 sm:flex-row" onSubmit={handleSubmit} aria-label={t("heading")} aria-busy={status === "loading"}>
             <div className="relative flex-1">
               <Mail className="pointer-events-none absolute left-4 top-1/2 z-10 h-4 w-4 -translate-y-1/2 text-[#e3c36e]/80" />
               <input
                 type="email"
                 inputMode="email"
+                autoComplete="email"
+                required
+                aria-describedby={message ? "newsletter-feedback" : undefined}
                 value={email}
                 onChange={(event) => setEmail(event.target.value)}
                 placeholder={t("placeholder")}
@@ -134,6 +137,8 @@ export function NewsletterSection() {
 
           {message ? (
             <div
+              id="newsletter-feedback"
+              role={status === "error" ? "alert" : "status"}
               className={`mt-4 flex items-center justify-center gap-2 text-sm ${
                 status === "error" ? "text-destructive" : "text-primary"
               }`}

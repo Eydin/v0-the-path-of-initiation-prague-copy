@@ -2,8 +2,9 @@
 
 import { useEffect, useState } from "react"
 import { useTranslations } from "next-intl"
-import { ChevronLeft, ChevronRight } from "lucide-react"
+import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react"
 import { ScrollReveal } from "@/components/scroll-reveal"
+import { useAutoplay } from "@/hooks/use-autoplay"
 
 const CAROUSEL_IMAGES = [
   "/images/community/2.jpg",
@@ -27,28 +28,41 @@ const CAROUSEL_IMAGES = [
 // genuinely needs client-side state.
 export function CommunityCarousel() {
   const t = useTranslations("CommunityPage")
+  const a11y = useTranslations("Accessibility")
   const [currentSlide, setCurrentSlide] = useState(0)
+  const [playing, setPlaying] = useAutoplay()
+  const [hovered, setHovered] = useState(false)
 
   useEffect(() => {
+    if (!playing || hovered) return
     const timer = setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % CAROUSEL_IMAGES.length)
     }, 5000)
     return () => clearInterval(timer)
-  }, [])
+  }, [playing, hovered])
 
-  const nextSlide = () => {
-    setCurrentSlide((prev) => (prev + 1) % CAROUSEL_IMAGES.length)
-  }
-
-  const prevSlide = () => {
-    setCurrentSlide((prev) => (prev - 1 + CAROUSEL_IMAGES.length) % CAROUSEL_IMAGES.length)
+  const changeSlide = (step: number) => {
+    setPlaying(false)
+    setCurrentSlide((prev) => (prev + step + CAROUSEL_IMAGES.length) % CAROUSEL_IMAGES.length)
   }
 
   return (
-    <section className="relative py-12 overflow-hidden bg-background/60">
+    <section aria-label={a11y("gallery")} className="relative py-12 overflow-hidden bg-background/60">
       <div className="mx-auto max-w-6xl px-6">
         <ScrollReveal>
-          <div className="relative h-[500px] w-full overflow-hidden rounded-xl border border-border/60 bg-muted shadow-lg">
+          <div
+            className="relative h-[500px] w-full overflow-hidden rounded-xl border border-border/60 bg-muted shadow-lg"
+            onPointerEnter={(event) => { if (event.pointerType === "mouse") setHovered(true) }}
+            onPointerLeave={() => setHovered(false)}
+          >
+            <button
+              type="button"
+              aria-label={a11y(playing ? "pauseSlideshow" : "playSlideshow")}
+              onClick={() => setPlaying(!playing)}
+              className="absolute top-4 right-4 z-20 flex size-11 items-center justify-center rounded-full bg-background/95 text-foreground"
+            >
+              {playing ? <Pause className="size-5" /> : <Play className="size-5" />}
+            </button>
             {CAROUSEL_IMAGES.map((src, index) => {
               const isActive = index === currentSlide
               // Virtualization window check: Only mount image tag if it is current, next, or previous slide
@@ -61,6 +75,7 @@ export function CommunityCarousel() {
               return (
                 <div
                   key={src}
+                  aria-hidden={!isActive}
                   className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
                     isActive ? "opacity-100 z-10 visible" : "opacity-0 z-0 invisible"
                   }`}
@@ -80,22 +95,26 @@ export function CommunityCarousel() {
 
             {/* Navigation Arrows */}
             <button
-              onClick={prevSlide}
-              className="absolute left-4 top-1/2 z-20 -translate-y-1/2 rounded-full bg-background/40 p-2 text-foreground backdrop-blur-md transition-colors hover:bg-background/70"
+              type="button"
+              onFocus={() => setPlaying(false)}
+              onClick={() => changeSlide(-1)}
+              className="absolute left-4 top-1/2 z-20 -translate-y-1/2 rounded-full bg-background/95 p-2.5 text-foreground hover:bg-background"
               aria-label={t("prevSlide")}
             >
               <ChevronLeft className="h-6 w-6" />
             </button>
             <button
-              onClick={nextSlide}
-              className="absolute right-4 top-1/2 z-20 -translate-y-1/2 rounded-full bg-background/40 p-2 text-foreground backdrop-blur-md transition-colors hover:bg-background/70"
+              type="button"
+              onFocus={() => setPlaying(false)}
+              onClick={() => changeSlide(1)}
+              className="absolute right-4 top-1/2 z-20 -translate-y-1/2 rounded-full bg-background/95 p-2.5 text-foreground hover:bg-background"
               aria-label={t("nextSlide")}
             >
               <ChevronRight className="h-6 w-6" />
             </button>
 
             {/* Numeric Slide Counter */}
-            <div className="absolute bottom-4 left-1/2 z-20 flex -translate-x-1/2 items-center justify-center rounded-full bg-background/60 px-4 py-1.5 font-serif text-xs uppercase tracking-widest text-foreground backdrop-blur-md border border-border/40">
+            <div aria-live={playing ? "off" : "polite"} aria-atomic="true" className="absolute bottom-4 left-1/2 z-20 flex -translate-x-1/2 items-center justify-center rounded-full bg-background/95 px-4 py-1.5 font-serif text-xs uppercase tracking-widest text-foreground border border-border/40">
               {currentSlide + 1} / {CAROUSEL_IMAGES.length}
             </div>
           </div>

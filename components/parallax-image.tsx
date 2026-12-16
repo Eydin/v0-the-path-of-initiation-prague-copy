@@ -43,7 +43,7 @@ export function ParallaxImage({
   return (
     <div ref={ref} className={`absolute inset-0 overflow-hidden ${className}`}>
       {/* oversized so the parallax drift never reveals an edge */}
-      <motion.div style={{ y }} className={`absolute ${keepSides ? "inset-x-0 inset-y-[-12%]" : "inset-[-12%]"}`}>
+      <motion.div style={{ y }} className={`parallax-layer absolute ${keepSides ? "inset-x-0 inset-y-[-12%]" : "inset-[-12%]"}`}>
         <Image
           src={src}
           alt={alt}

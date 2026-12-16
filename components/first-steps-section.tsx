@@ -103,6 +103,7 @@ export async function FirstStepsSection() {
                           the booking button sits above it (z-10) and keeps its own destination */}
                       <Link
                         href={step.href}
+                        aria-label={`${step.link}: ${step.title}`}
                         className="inline-flex w-fit items-center gap-1.5 text-sm tracking-wider text-primary uppercase transition-colors after:absolute after:inset-0 after:rounded-lg after:content-[''] group-hover:text-gold-light"
                       >
                         {step.link}

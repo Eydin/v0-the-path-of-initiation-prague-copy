@@ -1,6 +1,6 @@
 "use client"
 
-import { useLocale } from "next-intl"
+import { useLocale, useTranslations } from "next-intl"
 import { usePathname, useRouter } from "@/i18n/navigation"
 import { routing } from "@/i18n/routing"
 import { FLAG_ICONS } from "@/components/flag-icons"
@@ -20,6 +20,7 @@ const LOCALE_LABELS: Record<string, string> = {
 
 export function LocaleSwitcher() {
   const locale = useLocale()
+  const t = useTranslations("Accessibility")
   const pathname = usePathname()
   const router = useRouter()
   const CurrentFlag = FLAG_ICONS[locale]
@@ -27,8 +28,8 @@ export function LocaleSwitcher() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger
-        aria-label="Change language"
-        className="flex items-center gap-1.5 text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary focus:outline-none"
+        aria-label={t("changeLanguage", { code: locale.toUpperCase(), language: LOCALE_LABELS[locale] })}
+        className="flex min-h-11 items-center gap-1.5 text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary"
       >
         <CurrentFlag className="h-3.5 w-5 flex-shrink-0 rounded-[2px] object-cover ring-1 ring-white/15" />
         {locale.toUpperCase()}
@@ -39,6 +40,8 @@ export function LocaleSwitcher() {
           return (
             <DropdownMenuItem
               key={loc}
+              lang={loc}
+              aria-current={loc === locale ? "true" : undefined}
               disabled={loc === locale}
               onSelect={() => router.replace(pathname, { locale: loc })}
               className="gap-2"

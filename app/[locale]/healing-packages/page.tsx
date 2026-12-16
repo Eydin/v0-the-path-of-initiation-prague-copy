@@ -178,6 +178,7 @@ export default async function HealingPackages({ params }: { params: Promise<{ lo
                   <div className="mt-auto pt-7">
                     <a
                       href={waLink(t("start", { name }))}
+                      aria-label={`${t("getStarted")}: ${name} – WhatsApp`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className={`flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 font-serif text-sm uppercase tracking-widest transition-all ${

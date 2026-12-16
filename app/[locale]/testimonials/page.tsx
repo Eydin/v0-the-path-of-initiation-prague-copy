@@ -43,20 +43,20 @@ export default async function Testimonials({
   return (
     <div className="home-cream isolate overflow-x-hidden">
       <Header />
-      <main className="pt-20 bg-[linear-gradient(rgba(245,239,224,0.86),rgba(245,239,224,0.93)),url('/images/life-activation-bg.jpg')] bg-fixed bg-cover">
+      <main id="main-content" tabIndex={-1} className="pt-20 bg-[linear-gradient(rgba(245,239,224,0.86),rgba(245,239,224,0.93)),url('/images/life-activation-bg.jpg')] bg-fixed bg-cover">
         <div className="relative mx-auto max-w-7xl px-6 py-16">
           {/* Featured Testimonial: Maria */}
           <ScrollReveal>
             <div className="mb-24">
-              <h2 className="font-serif text-3xl tracking-wide text-foreground md:text-4xl text-balance mb-12 text-center">
+              <h1 className="font-serif text-3xl tracking-wide text-foreground md:text-4xl text-balance mb-12 text-center">
                 {t("heading")}
-              </h2>
+              </h1>
               <div id="maria-testimonial" className="border border-border bg-card p-8 md:p-12">
                 <div className="grid gap-12 md:grid-cols-2">
                   <div>
-                    <h3 className="font-serif text-2xl tracking-wide text-foreground mb-6">
+                    <h2 className="font-serif text-2xl tracking-wide text-foreground mb-6">
                       {t("maria.name")}
-                    </h3>
+                    </h2>
                     <p className="text-sm text-muted-foreground mb-4 uppercase tracking-wider">
                       {t("maria.role")}
                     </p>
@@ -74,7 +74,7 @@ export default async function Testimonials({
                     <div className="aspect-square border border-border bg-muted rounded-lg overflow-hidden">
                       <Image
                         src="/images/maria.webp"
-                        alt="Maria - Healers Academy Student at The Path of Initiation Prague"
+                        alt={t("maria.name")}
                         width={400}
                         height={400}
                         className="w-full h-full object-cover"
@@ -89,12 +89,12 @@ export default async function Testimonials({
           {/* Featured Testimonial: Ana */}
           <ScrollReveal>
             <div className="mb-24">
-              <div className="border border-border bg-card p-8 md:p-12">
+              <div id="ana-testimonial" className="border border-border bg-card p-8 md:p-12">
                 <div className="grid gap-12 md:grid-cols-2">
                   <div>
-                    <h3 className="font-serif text-2xl tracking-wide text-foreground mb-6">
+                    <h2 className="font-serif text-2xl tracking-wide text-foreground mb-6">
                       {t("ana.name")}
-                    </h3>
+                    </h2>
                     <p className="text-sm text-muted-foreground mb-4 uppercase tracking-wider">
                       {t("ana.role")}
                     </p>
@@ -112,7 +112,7 @@ export default async function Testimonials({
                     <div className="aspect-square border border-border bg-muted rounded-lg overflow-hidden">
                       <Image
                         src="/images/ana.jpg"
-                        alt="Ana - Testimonial at The Path of Initiation Prague"
+                        alt={t("ana.name")}
                         width={400}
                         height={400}
                         className="w-full h-full object-cover"
@@ -142,7 +142,7 @@ export default async function Testimonials({
               <div className="aspect-video border border-border bg-card overflow-hidden">
                 <iframe
                   src="https://www.youtube-nocookie.com/embed/hgx3oG2Mkl0"
-                  title="Healing insede the Modern Mystery School"
+                  title="Healing inside the Modern Mystery School"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-full-screen"
                   allowFullScreen
                   className="w-full h-full"

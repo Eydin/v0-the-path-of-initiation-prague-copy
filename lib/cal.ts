@@ -17,10 +17,18 @@ export type CalEmbed = {
 export function calEmbedAttrs(calEmbed?: CalEmbed) {
   if (!calEmbed) return {}
   return {
-    // Cal's own click listener (bound on document) opens the modal but never
-    // calls preventDefault, so a plain click would also navigate/open a new
-    // tab via href unless we stop that ourselves.
-    onClick: (e: MouseEvent) => e.preventDefault(),
+    "aria-haspopup": "dialog" as const,
+    onClickCapture: (e: MouseEvent<HTMLAnchorElement>) => {
+      // Stop before Cal's document listener for native links. Its loader stub can
+      // report `loaded` even when the script was blocked and no instance exists.
+      if (!window.Cal?.ns?.[calEmbed.namespace]?.instance || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) {
+        e.stopPropagation()
+        return
+      }
+      // Cal listens on document and opens the popup without cancelling navigation.
+      e.preventDefault()
+      e.currentTarget.focus({ preventScroll: true })
+    },
     "data-cal-link": calEmbed.link,
     "data-cal-namespace": calEmbed.namespace,
     "data-cal-origin": CAL_ORIGIN,

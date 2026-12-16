@@ -136,7 +136,7 @@ export default async function BlogPostPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <main className={`relative min-h-screen pt-20 ${showBanner ? "mt-9" : ""}`}>
+      <main id="main-content" tabIndex={-1} className={`relative min-h-screen pt-20 ${showBanner ? "mt-9" : ""}`}>
         {/* ── Hero ──────────────────────────────────────────────── */}
         <section className="relative flex min-h-[60vh] items-end overflow-hidden">
           <ParallaxImage src={`/images/art/${post.coverImage}`} alt="" position="center 30%" priority />

@@ -26,6 +26,7 @@ function hrefFor(ev: ClassEvent): string {
 // moves on by itself (the homepage sets `revalidate`).
 export async function CalendarWidgetSection() {
   const t = await getTranslations("CalendarWidget")
+  const a11y = await getTranslations("Accessibility")
   const tCategories = await getTranslations("CalendarPage")
   const format = await getFormatter()
 
@@ -59,6 +60,7 @@ export async function CalendarWidgetSection() {
                 return (
                   <li
                     key={d}
+                    aria-current={i === 0 ? "date" : undefined}
                     className={`flex flex-col items-center rounded-md border py-2 ${
                       i === 0 ? "border-[#e3c36e]/70 bg-[#6e1426] shadow-[0_0_14px_rgba(133,25,47,0.7)]" : "border-primary/20 bg-background/30"
                     }`}
@@ -73,6 +75,7 @@ export async function CalendarWidgetSection() {
                       aria-hidden
                       className={`mt-1 h-1.5 w-1.5 rounded-full ${busy ? "bg-primary shadow-[0_0_8px_2px_rgba(227,195,110,0.7)]" : "bg-transparent"}`}
                     />
+                    {busy && <span className="sr-only">{a11y("eventDay")}</span>}
                   </li>
                 )
               })}
@@ -85,13 +88,13 @@ export async function CalendarWidgetSection() {
                   const date = parseLocalDate(ev.date)
                   const isToday = ev.date === days[0]
                   return (
-                    <li key={`${ev.slug}-${ev.date}`} className="w-[17rem] shrink-0 snap-start sm:w-72">
+                    <li key={`${ev.slug}-${ev.date}`} className="w-[min(17rem,100%)] shrink-0 snap-start sm:w-72">
                       <Link
                         href={hrefFor(ev)}
                         className="home-mini-card group flex h-full flex-col gap-2 rounded-lg border border-primary/20 p-5 transition-all hover:-translate-y-0.5 hover:border-primary/60"
                       >
                         <div className="flex items-center justify-between gap-2">
-                          <span className="font-serif text-[0.7rem] uppercase tracking-[0.25em] text-primary/80">
+                          <span className="font-serif text-xs uppercase tracking-widest text-primary">
                             {tCategories(`categories.${ev.category}`)}
                           </span>
                           <span

@@ -65,7 +65,7 @@ function HealingCard({ healing }: { healing: Healing }) {
         }`}
       >
         {healing.tag && (
-          <span className="mb-3 inline-block w-fit rounded-full border border-primary/25 px-2.5 py-0.5 text-[0.6rem] uppercase tracking-[0.2em] text-primary/80">
+          <span className="mb-3 inline-block w-fit rounded-full border border-primary/25 px-2.5 py-0.5 text-xs uppercase tracking-widest text-primary">
             {healing.tag}
           </span>
         )}
@@ -86,12 +86,13 @@ function HealingCard({ healing }: { healing: Healing }) {
                 slug={b.slug}
                 className={`${main === "book" && i === 0 ? stretch : raised} inline-flex items-center justify-center rounded border border-primary bg-primary px-4 py-2 text-xs uppercase tracking-wider text-primary-foreground transition-all hover:bg-primary/90`}
               >
-                {b.label}
+                {b.label}<span className="sr-only">: {healing.name}</span>
               </BookLink>
             ))}
             {healing.externalHref && (
               <a
                 href={healing.externalHref}
+                aria-label={`${t("mmsUkButton")}: ${healing.name}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={`${main === "external" ? stretch : raised} inline-flex items-center justify-center gap-1 rounded border border-primary bg-primary px-4 py-2 text-xs uppercase tracking-wider text-primary-foreground transition-all hover:bg-primary/90`}
@@ -103,6 +104,7 @@ function HealingCard({ healing }: { healing: Healing }) {
             {healing.detailsHref && (
               <Link
                 href={healing.detailsHref}
+                aria-label={`${t("details")}: ${healing.name}`}
                 className={`${stretch} inline-flex items-center justify-center gap-1 rounded border border-primary/40 px-4 py-2 text-xs uppercase tracking-wider text-primary transition-all hover:border-primary hover:bg-primary/10`}
               >
                 {t("details")}
@@ -123,14 +125,14 @@ function HealingCard({ healing }: { healing: Healing }) {
       className="group flex h-full flex-col rounded-lg border border-primary/15 bg-card/50 p-6 backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/45 hover:bg-card/75 hover:shadow-[0_10px_30px_-14px_rgba(212,175,55,0.4)]"
     >
       {healing.tag && (
-        <span className="mb-3 inline-block w-fit rounded-full border border-primary/25 px-2.5 py-0.5 text-[0.6rem] uppercase tracking-[0.2em] text-primary/80">
+        <span className="mb-3 inline-block w-fit rounded-full border border-primary/25 px-2.5 py-0.5 text-xs uppercase tracking-widest text-primary">
           {healing.tag}
         </span>
       )}
       <h3 className="font-serif text-lg leading-tight tracking-wide text-primary">{healing.name}</h3>
         <FormatBadge format={healing.format} />
       <p className="mt-2.5 flex-1 text-sm leading-relaxed text-muted-foreground">{healing.description}</p>
-      <span className="mt-4 inline-flex items-center gap-1.5 text-sm tracking-wide text-primary/80 transition-colors group-hover:text-gold-light">
+      <span className="mt-4 inline-flex items-center gap-1.5 text-sm tracking-wide text-primary transition-colors group-hover:text-gold-light">
         {t("inquire")}
         <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
       </span>

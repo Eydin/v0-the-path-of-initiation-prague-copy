@@ -52,7 +52,7 @@ export function ModalityShell({
       // isolate: the fixed painting (-z-10) stays above this wrapper's cream background
       <div className="home-cream boxes-espresso isolate overflow-x-hidden">
         <Header />
-        <main className="relative min-h-screen pt-20">
+        <main id="main-content" tabIndex={-1} className="relative min-h-screen pt-20">
           <div className="fixed inset-0 -z-10 overflow-hidden">
             <Image
               src={`/images/art/${bg}`}
@@ -78,7 +78,7 @@ export function ModalityShell({
   return (
     <>
       <Header />
-      <main className="relative min-h-screen pt-20">
+      <main id="main-content" tabIndex={-1} className="relative min-h-screen pt-20">
         {/* Fixed cinematic painting with a slow Ken Burns drift.
             Uses position:fixed + transform instead of background-attachment:fixed,
             which is broken on iOS Safari. */}
@@ -149,7 +149,6 @@ export function ModalityHero({
         title={title}
         subtitle={subtitle}
         tagline={tagline}
-        accent="gold"
         cta={
           calEmbed
             ? { href: `${CAL_ORIGIN}/${calEmbed.link}`, label: bookLabel ?? t("bookNow"), external: true, calEmbed }
@@ -186,10 +185,6 @@ export function ModalityHero({
   )
 }
 
-// Tight dark halo for the small lines of the class/session headers (accent "gold"), whose
-// paintings are often busy (engravings, starry skies) — the title is large enough without it.
-const haloOnBusyArt = "[text-shadow:0_1px_3px_rgba(20,6,10,0.9),0_2px_14px_rgba(20,6,10,0.65)]"
-
 // ── Painting hero: full-width artwork under a burgundy wash that fades into the cream page,
 // with a left-aligned title block (gold label, tall condensed capitals, serif lines, button)
 // and the painting's credit running down the right edge. Same layout as Diana's Hestia site.
@@ -203,7 +198,6 @@ export function ImageHero({
   tagline,
   cta,
   secondary,
-  accent = "deep-gold",
 }: {
   /** file in /public/images/art */
   image: string
@@ -215,16 +209,12 @@ export function ImageHero({
   title: string
   subtitle?: string
   tagline?: string
-  /** colour of the small label above the title (and of the tagline, for "cream"):
-   *  "deep-gold" reads on pale artwork (Life Activation's ceiling), "gold" (Hestia's bright gold)
-   *  on darker paintings, "cream" on golden artwork (Vitruvian Man) where gold vanishes */
-  accent?: "deep-gold" | "gold" | "cream"
   cta?: { href: string; label: string; external?: boolean; calEmbed?: CalEmbed }
   /** quiet text link beside the button, e.g. "ask a question first" */
   secondary?: { href: string; label: string; external?: boolean }
 }) {
   return (
-    <section className="relative flex min-h-[560px] items-end overflow-hidden md:h-[82vh] md:max-h-[700px]">
+    <section className="relative flex min-h-[560px] items-end overflow-hidden md:min-h-[clamp(560px,82vh,700px)]">
       <Image
         src={`/images/art/${image}`}
         alt=""
@@ -244,46 +234,29 @@ export function ImageHero({
       />
       {caption && (
         <p
-          className="absolute top-1/2 right-4 hidden -translate-y-1/2 font-[family-name:var(--font-display)] text-[11px] uppercase tracking-[0.26em] text-[#efe7d7]/60 [writing-mode:vertical-rl] sm:block"
+          className="absolute top-1/2 right-4 z-10 hidden max-h-[85%] -translate-y-1/2 bg-[#16060c]/80 px-1 py-2 font-[family-name:var(--font-display)] text-xs uppercase tracking-[0.2em] text-[#f4ecdb] [writing-mode:vertical-rl] md:block"
         >
           {caption}
         </p>
       )}
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pt-24 pb-20 md:px-12 md:pb-24 [text-shadow:0_2px_18px_rgba(30,8,14,0.55)]">
+      <div className="painting-copy relative z-10 mx-auto w-full max-w-7xl px-6 pt-24 pb-20 md:px-12 md:pb-24 [text-shadow:0_1px_3px_rgba(20,6,10,0.85)]">
         <ScrollReveal>
           <div className="max-w-4xl">
             {eyebrow && (
-              <p
-                className={`mb-4 font-[family-name:var(--font-display)] text-sm font-bold uppercase tracking-[0.3em] ${
-                  accent === "cream"
-                    ? "text-[#f4ecdb]"
-                    : accent === "gold"
-                      ? `text-[#e7c667] ${haloOnBusyArt}`
-                      : // the site's deeper gold (cream-page headings): stays gold yet reads on pale artwork
-                        "text-[#7a5c0f] [text-shadow:0_0_14px_rgba(255,250,240,0.7)]"
-                }`}
-              >
+              <p className="mb-4 font-[family-name:var(--font-display)] text-sm font-bold uppercase tracking-[0.3em] text-[#f2d883] [&_a]:text-inherit">
                 {eyebrow}
               </p>
             )}
-            <h1 className="font-[family-name:var(--font-display)] text-6xl leading-[0.95] font-bold uppercase tracking-wide text-[#f4ecdb] md:text-7xl lg:text-[5.25rem]">
+            <h1 className="font-[family-name:var(--font-display)] text-[clamp(2.5rem,12vw,3.75rem)] leading-[0.95] font-bold uppercase tracking-wide text-[#f4ecdb] md:text-7xl lg:text-[5.25rem]">
               {title}
             </h1>
             {subtitle && (
-              <p
-                className={`mt-6 max-w-2xl font-serif text-lg font-light text-[#efe7d7]/90 md:text-xl ${
-                  accent === "gold" ? haloOnBusyArt : ""
-                }`}
-              >
+              <p className="mt-6 max-w-2xl font-serif text-lg text-[#f4ecdb] md:text-xl">
                 {subtitle}
               </p>
             )}
             {tagline && (
-              <p
-                className={`mt-3 max-w-xl font-serif text-base leading-relaxed italic md:text-lg ${
-                  accent === "cream" ? "text-[#f4ecdb]" : "text-[#e7c667]"
-                } ${accent === "gold" ? haloOnBusyArt : ""}`}
-              >
+              <p className="mt-3 max-w-xl font-serif text-base leading-relaxed italic text-[#f2d883] md:text-lg">
                 {tagline}
               </p>
             )}
@@ -292,6 +265,7 @@ export function ImageHero({
                 {cta && (
                   <a
                     href={cta.href}
+                    aria-label={`${cta.label}: ${title}`}
                     {...(cta.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                     {...calEmbedAttrs(cta.calEmbed)}
                     className="inline-flex items-center gap-2 rounded-sm bg-[#6e1426] px-7 py-3.5 font-[family-name:var(--font-display)] text-sm uppercase tracking-[0.16em] text-[#fbf6ec] transition-colors [text-shadow:none] hover:bg-[#85192f]"
@@ -492,7 +466,7 @@ export function BookingBlock({
   const sectionId =
     id || (slug?.includes("#") ? slug.split("#")[1] : "inscriere-eveniment")
   return (
-    <section id={sectionId} className="relative py-20 lg:py-28">
+    <section id={sectionId} tabIndex={-1} aria-labelledby={title ? `${sectionId}-title` : undefined} className="relative py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-6">
         <ScrollReveal>
           <div className="mx-auto max-w-4xl">
@@ -505,7 +479,7 @@ export function BookingBlock({
                     </p>
                   )}
                   {title && (
-                    <h2 className="mb-8 font-serif text-3xl tracking-wide text-primary md:text-4xl">{title}</h2>
+                    <h2 id={`${sectionId}-title`} className="mb-8 font-serif text-3xl tracking-wide text-primary md:text-4xl">{title}</h2>
                   )}
                   <div className="mx-auto h-px w-16 bg-border" />
                 </div>

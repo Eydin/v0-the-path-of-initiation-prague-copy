@@ -5,7 +5,7 @@ import { Link } from "@/i18n/navigation"
 import type { LegalDocument } from "@/lib/legal/types"
 
 function ClauseNumber({ number }: { number: string }) {
-  return <span className="mr-3 inline-block font-serif text-primary/80">{number}.</span>
+  return <span className="mr-3 inline-block font-serif text-primary">{number}.</span>
 }
 
 export function LegalDocumentView({
@@ -18,10 +18,11 @@ export function LegalDocumentView({
   /** Extra UI (e.g. a CTA link) rendered right after the clause with this number. Not part of the legal text itself. */
   annotations?: Record<string, ReactNode>
 }) {
+  const Heading = doc.blocks.some((block) => block.type === "article") ? "h3" : "h2"
   return (
     <div className="home-cream isolate overflow-x-hidden">
       <Header />
-      <main className="relative min-h-screen bg-background pt-20">
+      <main id="main-content" tabIndex={-1} className="relative min-h-screen bg-background pt-20">
         <div className="mx-auto max-w-3xl px-6 py-20">
           <Link
             href="/"
@@ -72,9 +73,9 @@ export function LegalDocumentView({
                 }
                 case "heading":
                   return (
-                    <h3 key={i} className="!mt-10 mb-1 font-serif text-lg tracking-wide text-primary">
+                    <Heading key={i} className="!mt-10 mb-1 font-serif text-lg tracking-wide text-primary">
                       {block.text}
-                    </h3>
+                    </Heading>
                   )
                 case "paragraph":
                   return (

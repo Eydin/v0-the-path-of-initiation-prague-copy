@@ -1,4 +1,19 @@
 {
+  "Accessibility": {
+    "skipToContent": "Skip to main content",
+    "mainNavigation": "Main navigation",
+    "menu": "Menu",
+    "changeLanguage": "{code} – Change language ({language})",
+    "pauseVideo": "Pause background video",
+    "playVideo": "Play background video",
+    "gallery": "Community photos",
+    "pauseSlideshow": "Pause slideshow",
+    "playSlideshow": "Start slideshow",
+    "eventDay": "Event scheduled",
+    "bookingCalendar": "Booking calendar",
+    "closeBooking": "Close booking calendar",
+    "chatMessages": "Chat messages"
+  },
   "Hero": {
     "location": "Prague, Czech Republic",
     "titleLine1": "The Path of Initiation:",
@@ -4039,6 +4054,7 @@
     "inquiry": "Hello, I am interested in the King Salomon Healing Modality — Auric Region."
   },
   "PackagesPage": {
+    "callAboutPackage": "Book a free 30-minute call about {name}",
     "heroEyebrow": "For Those Ready to Commit to Their Journey",
     "heroTitle": "Packages",
     "heroSubtitle": "A clear path of healing and self-mastery, walked as one journey",

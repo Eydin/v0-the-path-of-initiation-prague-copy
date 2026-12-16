@@ -29,7 +29,7 @@ function WhatsAppHandoff({ prominent = false }: { prominent?: boolean }) {
       rel="noopener noreferrer"
       className={
         prominent
-          ? "inline-flex items-center justify-center gap-2 rounded border border-[#25D366] bg-[#25D366] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#1ebe5b]"
+          ? "inline-flex items-center justify-center gap-2 rounded border border-[#25D366] bg-[#25D366] px-4 py-2.5 text-sm font-medium text-black transition-colors hover:bg-[#1ebe5b]"
           : "inline-flex items-center gap-1.5 text-xs tracking-wide text-muted-foreground transition-colors hover:text-[#25D366]"
       }
     >
@@ -43,6 +43,7 @@ function WhatsAppHandoff({ prominent = false }: { prominent?: boolean }) {
 export function ChatWidget() {
   const locale = useLocale()
   const t = useTranslations("Chat")
+  const a11y = useTranslations("Accessibility")
   const [open, setOpen] = useState(false)
   const [messages, setMessages] = useState<Msg[]>([])
   const [input, setInput] = useState("")
@@ -52,6 +53,7 @@ export function ChatWidget() {
 
   const scrollRef = useRef<HTMLDivElement>(null)
   const inputRef = useRef<HTMLTextAreaElement>(null)
+  const launcherRef = useRef<HTMLButtonElement>(null)
   const sessionIdRef = useRef<string>("")
   if (!sessionIdRef.current) {
     sessionIdRef.current = crypto.randomUUID()
@@ -73,19 +75,21 @@ export function ChatWidget() {
     }
     if (lastUserIndex !== -1 && lastUserIndex !== lastScrolledIndexRef.current) {
       lastScrolledIndexRef.current = lastUserIndex
-      messageRefs.current[lastUserIndex]?.scrollIntoView({ behavior: "smooth", block: "start" })
+      messageRefs.current[lastUserIndex]?.scrollIntoView({ block: "start" })
     }
   }, [messages])
 
   useEffect(() => {
     if (open) {
       scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight })
+      inputRef.current?.focus({ preventScroll: true })
     }
   }, [open])
 
-  useEffect(() => {
-    if (open) setTimeout(() => inputRef.current?.focus(), 200)
-  }, [open])
+  function closeChat() {
+    setOpen(false)
+    requestAnimationFrame(() => launcherRef.current?.focus({ preventScroll: true }))
+  }
 
   // Nudge the visitor toward the assistant 3:33 after they land on the site —
   // skipped if they've already opened the chat by then.
@@ -169,7 +173,7 @@ export function ChatWidget() {
   }
 
   function onKeyDown(e: React.KeyboardEvent<HTMLTextAreaElement>) {
-    if (e.key === "Enter" && !e.shiftKey) {
+    if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {
       e.preventDefault()
       send()
     }
@@ -184,13 +188,14 @@ export function ChatWidget() {
           style={{ bottom: "calc(1.5rem + env(safe-area-inset-bottom, 0px))" }}
         >
           {showNudge && (
-            <div className="mr-3 flex items-center gap-1.5 rounded-full border border-primary/30 bg-background/95 py-2 pl-4 pr-1.5 font-serif text-sm tracking-wide text-foreground shadow-lg backdrop-blur-sm animate-in fade-in slide-in-from-right-2">
+            <div className="mr-3 flex max-w-[calc(100vw-7rem)] items-center gap-1.5 rounded-full border border-primary/30 bg-background/95 py-2 pl-4 pr-1.5 font-serif text-sm tracking-wide text-foreground shadow-lg backdrop-blur-sm animate-in fade-in slide-in-from-right-2">
               <button
+                aria-haspopup="dialog"
                 onClick={() => {
                   setShowNudge(false)
                   setOpen(true)
                 }}
-                className="whitespace-nowrap"
+                className="text-left"
               >
                 {t("nudgeQuestion")}
               </button>
@@ -200,19 +205,21 @@ export function ChatWidget() {
                   setShowNudge(false)
                 }}
                 aria-label={t("dismissNudgeAriaLabel")}
-                className="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-primary/10 hover:text-primary"
+                className="flex size-8 flex-shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-primary/10 hover:text-primary"
               >
                 <X className="h-3.5 w-3.5" />
               </button>
             </div>
           )}
           <button
+            ref={launcherRef}
             onClick={() => setOpen(true)}
-            aria-label={t("launcherAriaLabel")}
-            className="group chat-launcher-nudge flex items-center"
+            aria-haspopup="dialog"
+            aria-label={`${t("askAQuestion")} – ${t("launcherAriaLabel")}`}
+            className="group chat-launcher-nudge relative flex items-center rounded-full"
           >
             {!showNudge && (
-              <span className="pointer-events-none mr-3 hidden translate-x-2 whitespace-nowrap rounded-full border border-primary/30 bg-background/90 px-4 py-2 font-serif text-sm tracking-wide text-foreground opacity-0 shadow-lg backdrop-blur-sm transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100 sm:inline-block">
+              <span className="pointer-events-none absolute right-full mr-3 hidden translate-x-2 whitespace-nowrap rounded-full border border-primary/30 bg-background/90 px-4 py-2 font-serif text-sm tracking-wide text-foreground opacity-0 shadow-lg backdrop-blur-sm transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100 group-focus-visible:translate-x-0 group-focus-visible:opacity-100 sm:inline-block">
                 {t("askAQuestion")}
               </span>
             )}
@@ -228,7 +235,10 @@ export function ChatWidget() {
         <div
           role="dialog"
           aria-label={t("dialogAriaLabel")}
-          className="fixed inset-x-0 bottom-0 z-[60] flex h-[85dvh] flex-col border-t border-primary/30 bg-background shadow-2xl sm:inset-x-auto sm:bottom-6 sm:right-6 sm:h-[34rem] sm:w-[24rem] sm:rounded-2xl sm:border"
+          onKeyDown={(event) => {
+            if (event.key === "Escape" && !event.nativeEvent.isComposing) closeChat()
+          }}
+          className="fixed inset-x-0 bottom-0 z-[60] flex h-[85dvh] flex-col border-t border-primary/30 bg-background shadow-2xl sm:inset-x-auto sm:bottom-6 sm:right-6 sm:h-[34rem] sm:max-h-[calc(100dvh-3rem)] sm:w-[24rem] sm:rounded-2xl sm:border"
           style={{ paddingBottom: "env(safe-area-inset-bottom, 0px)" }}
         >
           {/* Header */}
@@ -243,7 +253,7 @@ export function ChatWidget() {
               </div>
             </div>
             <button
-              onClick={() => setOpen(false)}
+              onClick={closeChat}
               aria-label={t("closeChatAriaLabel")}
               className="flex h-8 w-8 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-primary/10 hover:text-primary"
             >
@@ -252,7 +262,15 @@ export function ChatWidget() {
           </div>
 
           {/* Messages */}
-          <div ref={scrollRef} className="flex-1 space-y-4 overflow-y-auto px-4 py-4">
+          <div
+            ref={scrollRef}
+            role="log"
+            aria-label={a11y("chatMessages")}
+            aria-busy={streaming}
+            aria-live="polite"
+            tabIndex={0}
+            className="flex-1 space-y-4 overflow-y-auto scroll-smooth px-4 py-4 [overflow-wrap:anywhere]"
+          >
             {/* Greeting */}
             <div className="flex">
               <div className="max-w-[85%] rounded-2xl rounded-tl-sm border border-primary/15 bg-muted/50 px-3.5 py-2.5 text-sm leading-relaxed text-foreground">
@@ -264,13 +282,13 @@ export function ChatWidget() {
               m.role === "user" ? (
                 <div key={i} ref={(el) => { messageRefs.current[i] = el }} className="flex justify-end scroll-mt-4">
                   <div className="max-w-[85%] whitespace-pre-wrap rounded-2xl rounded-tr-sm bg-primary px-3.5 py-2.5 text-sm leading-relaxed text-primary-foreground">
-                    <div className="[&_p]:m-0 [&_p:not(:last-child)]:mb-2 [&_ul]:my-1 [&_ol]:my-1 [&_li]:m-0 [&_strong]:font-semibold [&_em]:italic [&_a]:underline [&_a]:text-primary hover:[&_a]:opacity-80">
+                    <div className="[&_p]:m-0 [&_p:not(:last-child)]:mb-2 [&_ul]:my-1 [&_ol]:my-1 [&_li]:m-0 [&_strong]:font-semibold [&_em]:italic [&_a]:underline hover:[&_a]:opacity-80">
                       <ReactMarkdown
                         components={{
                           p: ({ node, ...props }) => <p {...props} />,
                           strong: ({ node, ...props }) => <strong className="font-semibold" {...props} />,
                           em: ({ node, ...props }) => <em className="italic" {...props} />,
-                          a: ({ node, ...props }) => <a className="text-primary underline hover:opacity-80" target="_blank" rel="noopener noreferrer" {...props} />,
+                          a: ({ node, ...props }) => <a className="underline hover:opacity-80" target="_blank" rel="noopener noreferrer" {...props} />,
                           ul: ({ node, ...props }) => <ul className="list-disc list-inside my-1 space-y-0.5" {...props} />,
                           ol: ({ node, ...props }) => <ol className="list-decimal list-inside my-1 space-y-0.5" {...props} />,
                           li: ({ node, ...props }) => <li className="m-0" {...props} />,
@@ -327,8 +345,9 @@ export function ChatWidget() {
                 onKeyDown={onKeyDown}
                 maxLength={MAX_QUESTION_CHARS}
                 rows={1}
+                aria-label={t("inputPlaceholder")}
                 placeholder={t("inputPlaceholder")}
-                className="max-h-28 min-h-[44px] flex-1 resize-none rounded-xl border border-primary/20 bg-background px-3.5 py-3 text-base leading-snug text-foreground outline-none placeholder:text-muted-foreground/70 focus:border-primary/50"
+                className="max-h-28 min-h-[44px] min-w-0 flex-1 resize-none rounded-xl border border-muted-foreground bg-background px-3.5 py-3 text-base leading-snug text-foreground placeholder:text-muted-foreground focus:border-primary"
               />
               <button
                 onClick={send}

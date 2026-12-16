@@ -29,7 +29,7 @@ export default async function WithdrawFromContractPage({
   return (
     <div className="home-cream isolate overflow-x-hidden">
       <Header />
-      <main className="relative min-h-screen bg-background pt-20">
+      <main id="main-content" tabIndex={-1} className="relative min-h-screen bg-background pt-20">
         <div className="mx-auto max-w-2xl px-6 py-20">
           <Link
             href="/"

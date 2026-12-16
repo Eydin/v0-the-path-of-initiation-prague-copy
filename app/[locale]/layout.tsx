@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from 'next'
 import { notFound } from 'next/navigation'
 import { hasLocale, NextIntlClientProvider } from 'next-intl'
-import { getMessages, setRequestLocale } from 'next-intl/server'
+import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server'
 import { Inter, Playfair_Display, Saira_Condensed } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
+import { BookingDialogBoundary } from '@/components/calcom-popup-loader'
 import { ChatWidget } from '@/components/chat-widget'
 import { routing } from '@/i18n/routing'
 import '../globals.css'
@@ -124,6 +125,7 @@ export default async function LocaleLayout({
   }
   setRequestLocale(locale)
   const messages = await getMessages()
+  const t = await getTranslations("Accessibility")
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -375,8 +377,11 @@ export default async function LocaleLayout({
       </head>
       <body className="overflow-x-hidden font-sans antialiased bg-background text-foreground">
         <NextIntlClientProvider messages={messages}>
-          {children}
-          <ChatWidget />
+          <BookingDialogBoundary>
+            <a href="#main-content" className="skip-link">{t("skipToContent")}</a>
+            {children}
+            <ChatWidget />
+          </BookingDialogBoundary>
         </NextIntlClientProvider>
         <Analytics />
       </body>

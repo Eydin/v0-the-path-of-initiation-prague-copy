@@ -36,12 +36,12 @@ export function FAQSection() {
               <AccordionItem
                 key={i}
                 value={`item-${i}`}
-                className="rounded-2xl border-0 bg-[#2a6e50] px-6 transition-colors hover:bg-[#318059] data-[state=open]:bg-[#318059]"
+                className="rounded-2xl border-0 bg-[#225c43] px-6 transition-colors hover:bg-[#286b4d] data-[state=open]:bg-[#286b4d]"
               >
                 <AccordionTrigger className="font-serif text-lg tracking-wide text-foreground hover:no-underline [&[data-state=open]>svg]:rotate-180">
                   {item.q}
                 </AccordionTrigger>
-                <AccordionContent className="text-base leading-relaxed text-muted-foreground">
+                <AccordionContent className="text-base leading-relaxed text-foreground">
                   {item.a}
                 </AccordionContent>
               </AccordionItem>

@@ -142,7 +142,7 @@ export default async function CommunityPage({
   return (
     <div className="home-cream isolate overflow-x-hidden">
       <Header />
-      <main className="pt-20">
+      <main id="main-content" tabIndex={-1} className="pt-20">
         {/* ── Hero: daylight, the hosts smiling, what this is in one sentence ── */}
         <section className="relative py-14 lg:py-20">
           <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 md:grid-cols-[1.15fr_0.85fr]">
@@ -237,6 +237,7 @@ export default async function CommunityPage({
                   className="inline-flex shrink-0 items-center justify-center gap-2 rounded border border-primary bg-primary px-7 py-3.5 font-serif text-sm uppercase tracking-widest text-primary-foreground transition-all hover:bg-primary/90"
                 >
                   {next ? t("nextCta") : t("askButton")}
+                  {nextTitle && <span className="sr-only">: {nextTitle}</span>}
                   <ArrowRight className="h-4 w-4" />
                 </BookOrLink>
               </div>
@@ -368,10 +369,12 @@ export default async function CommunityPage({
                               className="inline-flex items-center gap-2 rounded border border-primary bg-primary px-4 py-2.5 text-sm text-primary-foreground transition-all hover:bg-primary/90"
                             >
                               {t("payButton")}
+                              <span className="sr-only">: {t(`${ev.ns}.title`)}</span>
                             </BookOrLink>
                           )}
                           <a
                             href={inquiryHref}
+                            aria-label={`${t("askButton")}: ${t(`${ev.ns}.title`)} – WhatsApp`}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 rounded border border-primary/50 px-4 py-2.5 text-sm text-primary transition-all hover:bg-primary/5"

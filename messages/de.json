@@ -1,4 +1,19 @@
 {
+  "Accessibility": {
+    "skipToContent": "Zum Hauptinhalt springen",
+    "mainNavigation": "Hauptnavigation",
+    "menu": "Menü",
+    "changeLanguage": "{code} – Sprache wechseln ({language})",
+    "pauseVideo": "Hintergrundvideo pausieren",
+    "playVideo": "Hintergrundvideo abspielen",
+    "gallery": "Fotos unserer Gemeinschaft",
+    "pauseSlideshow": "Diashow pausieren",
+    "playSlideshow": "Diashow starten",
+    "eventDay": "Veranstaltung geplant",
+    "bookingCalendar": "Buchungskalender",
+    "closeBooking": "Buchungskalender schließen",
+    "chatMessages": "Chatnachrichten"
+  },
   "Hero": {
     "location": "Prag, Tschechische Republik",
     "titleLine1": "Der Pfad der Initiation:",
@@ -4039,6 +4054,7 @@
     "inquiry": "Hallo, ich interessiere mich für die King Salomon Healing Modality Aura-Region."
   },
   "PackagesPage": {
+    "callAboutPackage": "Buche ein kostenloses 30-minütiges Gespräch zum Paket {name}",
     "heroEyebrow": "Für alle, die bereit sind, sich ihrem Weg zu verpflichten",
     "heroTitle": "Pakete",
     "heroSubtitle": "Ein klarer Weg der Heilung und Selbstmeisterung, gegangen als eine Reise",

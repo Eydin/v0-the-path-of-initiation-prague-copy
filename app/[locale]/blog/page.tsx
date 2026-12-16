@@ -58,7 +58,7 @@ export default async function BlogIndexPage({
           {t("previewBanner")}
         </div>
       )}
-      <main className={`relative min-h-screen bg-[url('/images/art/starry-rhone-gogh.jpg')] bg-cover bg-fixed bg-center pt-20 ${preview ? "mt-9" : ""}`}>
+      <main id="main-content" tabIndex={-1} className={`relative min-h-screen bg-[url('/images/art/starry-rhone-gogh.jpg')] bg-cover bg-fixed bg-center pt-20 ${preview ? "mt-9" : ""}`}>
         <div className="absolute inset-0 -z-0 bg-gradient-to-b from-background/[0.86] via-background/[0.9] to-background/[0.94]" />
 
         <div className="relative z-10">
@@ -115,7 +115,7 @@ export default async function BlogIndexPage({
                       />
                       <div className="flex flex-1 flex-col gap-3 p-6">
                         <div className="flex items-center justify-between gap-3">
-                          <span className="font-serif text-[0.7rem] uppercase tracking-[0.25em] text-primary/80">
+                          <span className="font-serif text-xs uppercase tracking-widest text-primary">
                             {post.category}
                           </span>
                           <span className="text-xs text-muted-foreground">{post.readTime}</span>
