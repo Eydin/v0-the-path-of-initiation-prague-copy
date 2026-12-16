@@ -30,6 +30,8 @@ scratch every time — read it fully before starting non-trivial work here.
     not as a separately-declared `const` — pulling it out breaks TS's
     contextual typing of `chunks` and forces an explicit (and usually wrong)
     type annotation.
+- The shared skip link targets `<main id="main-content" tabIndex={-1}>`.
+  Keep exactly one such landmark per page. `ModalityShell` already supplies it.
 - **Brand/program names are proper nouns and are NEVER translated**: Life
   Activation, Full Spirit Activation, Empower Thyself, Healers Academy,
   Ritual Master, Sacred Geometry (+ II/III/IV), Modern Mystery School, King
@@ -178,13 +180,18 @@ click listener for any element carrying `data-cal-link` that opens the
 popup — but it **never calls `event.preventDefault()`**. Left alone, a
 normal `<a href>` with these attributes both opens the popup *and* follows
 the link (same tab, or a stray new tab if `target="_blank"` is set). The
-`calEmbedAttrs()` helper in `lib/cal.ts` already attaches its
-own `onClick={(e) => e.preventDefault()}` to cancel that. For a simple
-bespoke link, use `components/book-link.tsx` (`<BookLink slug="...">`), which
-wraps the helper and mounts its own loader. If you ever wire
-up a **new, bespoke** trigger element without those helpers, you must replicate this yourself or clicking
-will misbehave exactly this way (confirmed by reading Cal's actual bundled
-source, not assumed from docs — the official docs don't mention it).
+`calEmbedAttrs()` helper in `lib/cal.ts` uses `onClickCapture` to cancel
+navigation only when the namespace has an initialized Cal instance. For
+modified clicks or a blocked embed script it leaves the real link alone
+and stops the event before Cal sees it. `Cal.loaded` alone is not enough.
+Use `components/book-link.tsx` (`<BookLink slug="...">`) for a bespoke
+link. Keep SVG icons inside the link pointer-transparent: Cal's listener
+only accepts HTML click targets.
+
+`BookingDialogBoundary` in the locale layout keeps the page inert while
+Cal's popup is visible and restores focus on close. When updating the
+embed, check opening via Enter and the link's icon, tabbing from Close
+into the calendar, and returning to the same link after dismissal.
 
 ### Maintaining an existing booking
 

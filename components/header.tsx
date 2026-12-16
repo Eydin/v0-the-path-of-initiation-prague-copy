@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion"
 import { Menu, ChevronDown } from "lucide-react"
-import { useState, type ComponentPropsWithoutRef } from "react"
+import { useEffect, useId, useRef, useState, type ComponentPropsWithoutRef } from "react"
 import { useTranslations } from "next-intl"
 import { Link } from "@/i18n/navigation"
 import { BRAND } from "@/lib/brand-names"
@@ -12,20 +12,84 @@ function MenuLink({ href, ...props }: ComponentPropsWithoutRef<"a"> & { href: st
   return href.startsWith("https://") ? <a href={href} {...props} /> : <Link href={href} {...props} />
 }
 
-function DropdownLink({ label, items }: { label: string; items: { href: string; label: string }[] }) {
+function useMenuDismissal<T extends HTMLElement>(open: boolean, dismiss: () => void) {
+  const container = useRef<T>(null)
+  const trigger = useRef<HTMLButtonElement>(null)
+
+  useEffect(() => {
+    if (!open) return
+
+    function dismissOutside(event: Event) {
+      if (event.target instanceof Node && !container.current?.contains(event.target)) dismiss()
+    }
+
+    function dismissOnEscape(event: KeyboardEvent) {
+      if (event.key !== "Escape") return
+      if (container.current?.contains(document.activeElement)) trigger.current?.focus()
+      dismiss()
+    }
+
+    document.addEventListener("pointerdown", dismissOutside)
+    document.addEventListener("focusin", dismissOutside)
+    document.addEventListener("keydown", dismissOnEscape)
+    return () => {
+      document.removeEventListener("pointerdown", dismissOutside)
+      document.removeEventListener("focusin", dismissOutside)
+      document.removeEventListener("keydown", dismissOnEscape)
+    }
+  }, [open, dismiss])
+
+  return { container, trigger }
+}
+
+type OpenMenu = { id: string; pinned: boolean } | null
+
+function DropdownLink({ label, items, openMenu, setOpenMenu }: {
+  label: string
+  items: { href: string; label: string }[]
+  openMenu: OpenMenu
+  setOpenMenu: (menu: OpenMenu) => void
+}) {
+  const id = useId()
+  const open = openMenu?.id === id
+  const { container, trigger } = useMenuDismissal<HTMLDivElement>(open, () => setOpenMenu(null))
+  // A mouse enters before it clicks. The first click should pin the preview, not close it.
+  const pinned = open && openMenu.pinned
+
   return (
-    <div className="group relative">
-      <button className="flex items-center gap-1 text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary">
+    <div
+      ref={container}
+      className="relative"
+      onPointerEnter={(event) => {
+        if (event.pointerType === "mouse" && !open) setOpenMenu({ id, pinned: false })
+      }}
+      onPointerLeave={(event) => {
+        if (event.pointerType === "mouse" && open && !pinned) setOpenMenu(null)
+      }}
+    >
+      <button
+        ref={trigger}
+        type="button"
+        aria-expanded={open}
+        aria-controls={id}
+        onClick={() => setOpenMenu(pinned ? null : { id, pinned: true })}
+        className="group peer flex min-h-10 cursor-pointer items-center gap-1 text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary aria-expanded:text-primary"
+      >
         {label}
-        <ChevronDown className="h-3.5 w-3.5 transition-transform group-hover:rotate-180" />
+        <ChevronDown className="h-3.5 w-3.5 transition-transform group-aria-expanded:rotate-180" />
       </button>
       {/* hover bridge + panel */}
-      <div className="invisible absolute left-1/2 top-full z-50 -translate-x-1/2 pt-4 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100">
-        <div className="w-64 border border-border/60 bg-background/95 p-2 shadow-2xl backdrop-blur-md">
+      <div
+        id={id}
+        inert={!open}
+        className="invisible absolute left-1/2 top-full z-50 -translate-x-1/2 pt-4 opacity-0 transition-opacity duration-200 peer-aria-expanded:visible peer-aria-expanded:opacity-100"
+      >
+        <div className="max-h-[calc(100dvh-6rem)] w-64 overflow-y-auto border border-border/60 bg-background/95 p-2 shadow-2xl backdrop-blur-md">
           {items.map((item) => (
             <MenuLink
               key={item.href}
               href={item.href}
+              onClick={() => setOpenMenu(null)}
               className="block px-4 py-2.5 text-sm tracking-wide text-muted-foreground transition-colors hover:bg-primary/10 hover:text-primary"
             >
               {item.label}
@@ -39,7 +103,11 @@ function DropdownLink({ label, items }: { label: string; items: { href: string; 
 
 export function Header() {
   const t = useTranslations("Header")
+  const a11y = useTranslations("Accessibility")
+  const [openMenu, setOpenMenu] = useState<OpenMenu>(null)
+  const dropdownProps = { openMenu, setOpenMenu }
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const mobileMenu = useMenuDismissal<HTMLElement>(mobileMenuOpen, () => setMobileMenuOpen(false))
 
   const activations = [
     { href: "/life-activation", label: BRAND.lifeActivation },
@@ -78,6 +146,7 @@ export function Header() {
 
   return (
     <motion.header
+      ref={mobileMenu.container}
       initial={{ opacity: 0, y: -20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, ease: [0.25, 0.4, 0.25, 1] }}
@@ -91,14 +160,14 @@ export function Header() {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden items-center gap-7 lg:flex">
-          <DropdownLink label={t("activationsGroup")} items={activations} />
+        <nav aria-label={a11y("mainNavigation")} className="hidden items-center gap-4 lg:flex xl:gap-7">
+          <DropdownLink {...dropdownProps} label={t("activationsGroup")} items={activations} />
           <Link href="/packages" className="text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary">
             {t("nav.packages")}
           </Link>
-          <DropdownLink label={t("healingGroup")} items={healing} />
-          <DropdownLink label={t("workshopsGroup")} items={workshops} />
-          <DropdownLink label={t("aboutGroup")} items={aboutLinks} />
+          <DropdownLink {...dropdownProps} label={t("healingGroup")} items={healing} />
+          <DropdownLink {...dropdownProps} label={t("workshopsGroup")} items={workshops} />
+          <DropdownLink {...dropdownProps} label={t("aboutGroup")} items={aboutLinks} />
           {simpleLinks.map((link) => (
             <Link
               key={link.href}
@@ -120,7 +189,15 @@ export function Header() {
         {/* Mobile Header Controls */}
         <div className="flex shrink-0 items-center gap-4 lg:hidden">
           <LocaleSwitcher />
-          <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} aria-label="Menu">
+          <button
+            ref={mobileMenu.trigger}
+            type="button"
+            aria-label={a11y("menu")}
+            aria-expanded={mobileMenuOpen}
+            aria-controls={mobileMenuOpen ? "mobile-navigation" : undefined}
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            className="flex size-11 items-center justify-center"
+          >
             <Menu className="h-6 w-6 text-primary" />
           </button>
         </div>
@@ -129,9 +206,11 @@ export function Header() {
       {/* Mobile Navigation */}
       {mobileMenuOpen && (
         <motion.nav
+          id="mobile-navigation"
+          aria-label={a11y("mainNavigation")}
           initial={{ opacity: 0, height: 0 }}
           animate={{ opacity: 1, height: "auto" }}
-          className="max-h-[80vh] overflow-y-auto border-t border-border/40 bg-background/95 px-6 py-5 lg:hidden"
+          className="max-h-[calc(100dvh-5.5rem)] overflow-y-auto border-t border-border/40 bg-background/95 px-6 py-5 lg:hidden [&_a]:min-h-6"
         >
           <div className="flex flex-col gap-5">
             <div>

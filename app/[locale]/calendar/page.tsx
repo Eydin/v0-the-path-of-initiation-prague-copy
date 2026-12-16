@@ -48,7 +48,7 @@ export default async function CalendarPage({
   return (
     <div className="home-cream isolate overflow-x-hidden">
       <Header />
-      <main className="relative min-h-screen bg-[url('/images/art/starry-rhone-gogh.jpg')] bg-cover bg-fixed bg-center pt-20">
+      <main id="main-content" tabIndex={-1} className="relative min-h-screen bg-[url('/images/art/starry-rhone-gogh.jpg')] bg-cover bg-fixed bg-center pt-20">
         <div className="relative z-10">
           {/* ── Hero ──────────────────────────────────────────────── */}
           <section className="on-image relative py-20 lg:py-28">
@@ -141,7 +141,7 @@ export default async function CalendarPage({
 
                               <Link
                                 href={`/${ev.slug}`}
-                                className="group flex items-stretch gap-4 rounded-lg border border-primary/15 bg-card/95 p-4 backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/50 hover:bg-card hover:shadow-[0_8px_30px_-12px_rgba(212,175,55,0.35)] sm:gap-5 sm:p-5"
+                                className="group flex items-stretch gap-3 rounded-lg border border-primary/15 bg-card/95 p-3 backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/50 hover:bg-card hover:shadow-[0_8px_30px_-12px_rgba(212,175,55,0.35)] sm:gap-5 sm:p-5"
                               >
                                 {/* illuminated date seal */}
                                 <div className="relative flex w-16 flex-shrink-0 flex-col items-center justify-center rounded-md border border-primary/30 bg-background/50 py-2.5 transition-colors group-hover:border-primary/60">
@@ -155,8 +155,8 @@ export default async function CalendarPage({
                                 </div>
 
                                 {/* details */}
-                                <div className="flex flex-1 flex-col justify-center gap-2">
-                                  <p className="font-serif text-[0.7rem] uppercase tracking-[0.25em] text-primary/70">
+                                <div className="flex min-w-0 flex-1 flex-col justify-center gap-2">
+                                  <p className="font-serif text-xs uppercase tracking-widest text-primary">
                                     {categoryLabel}
                                   </p>
                                   <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
@@ -164,7 +164,7 @@ export default async function CalendarPage({
                                       {ev.title}
                                     </h3>
                                     {ev.duration && (
-                                      <span className="rounded-full border border-primary/25 px-2.5 py-0.5 text-[0.65rem] uppercase tracking-wider text-primary/80">
+                                      <span className="rounded-full border border-primary/25 px-2.5 py-0.5 text-xs uppercase tracking-wider text-primary">
                                         {ev.duration}
                                       </span>
                                     )}
@@ -182,7 +182,7 @@ export default async function CalendarPage({
                                 </div>
 
                                 {/* affordance */}
-                                <div className="flex items-center pr-1">
+                                <div className="hidden items-center pr-1 sm:flex">
                                   <ArrowUpRight className="h-4 w-4 text-primary/40 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary" />
                                 </div>
                               </Link>

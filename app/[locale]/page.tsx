@@ -29,7 +29,7 @@ export default function Home() {
   return (
     <div className="home-cream overflow-x-hidden">
       <Header />
-      <main className="relative">
+      <main id="main-content" tabIndex={-1} className="relative">
         <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 magnum-opus-gradient" />
         <HeroSection />
         <CalendarWidgetSection />

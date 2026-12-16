@@ -1,4 +1,19 @@
 {
+  "Accessibility": {
+    "skipToContent": "Sari la conținutul principal",
+    "mainNavigation": "Navigare principală",
+    "menu": "Meniu",
+    "changeLanguage": "{code} – Schimbă limba ({language})",
+    "pauseVideo": "Pune pe pauză videoclipul de fundal",
+    "playVideo": "Redă videoclipul de fundal",
+    "gallery": "Fotografii din comunitate",
+    "pauseSlideshow": "Pune prezentarea pe pauză",
+    "playSlideshow": "Pornește prezentarea",
+    "eventDay": "Eveniment programat",
+    "bookingCalendar": "Calendar de rezervări",
+    "closeBooking": "Închide calendarul de rezervări",
+    "chatMessages": "Mesaje în chat"
+  },
   "Hero": {
     "location": "Praga, Republica Cehă",
     "titleLine1": "Calea Inițierii:",
@@ -4039,6 +4054,7 @@
     "inquiry": "Bună, sunt interesat(ă) de Regiunea Aurică King Salomon Healing Modality."
   },
   "PackagesPage": {
+    "callAboutPackage": "Programează o discuție gratuită de 30 de minute despre pachetul {name}",
     "heroEyebrow": "Pentru cei pregătiți să se dedice călătoriei lor",
     "heroTitle": "Pachete",
     "heroSubtitle": "Un drum clar de vindecare și stăpânire de sine, parcurs ca o singură călătorie",

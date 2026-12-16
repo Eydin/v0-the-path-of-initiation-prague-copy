@@ -15,7 +15,7 @@ import {
 import { HoneypotField, useFormGuard } from "@/components/form-guard"
 
 const fieldClass =
-  "w-full rounded-sm border border-border bg-background/60 px-4 py-3 text-base text-foreground placeholder:text-muted-foreground backdrop-blur-sm transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+  "w-full rounded-sm border border-muted-foreground bg-background/60 px-4 py-3 text-base text-foreground placeholder:text-muted-foreground backdrop-blur-sm transition-colors focus:border-primary focus:ring-1 focus:ring-primary"
 const labelClass = "mb-2 block text-sm font-semibold uppercase tracking-wide text-foreground"
 
 /**
@@ -74,8 +74,8 @@ export function EmailContactButton({
           {children}
         </button>
       </DialogTrigger>
-      <DialogContent className="bg-card border-primary/20 sm:max-w-md">
-        <DialogHeader>
+      <DialogContent closeLabel={t("close")} className="max-h-[calc(100dvh-2rem)] overflow-y-auto border-primary/20 bg-card sm:max-w-md">
+        <DialogHeader className="pr-6">
           <DialogTitle className="font-serif text-xl text-primary">
             {status === "success" ? t("successTitle") : t("title")}
           </DialogTitle>
@@ -86,7 +86,7 @@ export function EmailContactButton({
 
         {status === "success" ? (
           <div className="space-y-4">
-            <div className="flex items-center gap-3 rounded-lg border border-primary/30 bg-muted/40 p-6 text-foreground">
+            <div role="status" className="flex items-center gap-3 rounded-lg border border-primary/30 bg-muted/40 p-6 text-foreground">
               <CheckCircle2 className="h-6 w-6 flex-shrink-0 text-primary" />
               <div className="space-y-2">
                 <p>{t("success")}</p>
@@ -103,13 +103,14 @@ export function EmailContactButton({
             </DialogClose>
           </div>
         ) : (
-          <form onSubmit={handleSubmit} className="space-y-4">
+          <form onSubmit={handleSubmit} aria-busy={status === "loading"} className="space-y-4">
             <div>
               <label className={labelClass} htmlFor="contact-name">
                 {t("nameLabel")}
               </label>
               <input
                 id="contact-name"
+                autoComplete="name"
                 type="text"
                 required
                 value={fields.name}
@@ -123,6 +124,7 @@ export function EmailContactButton({
               </label>
               <input
                 id="contact-email"
+                autoComplete="email"
                 type="email"
                 required
                 value={fields.email}
@@ -155,7 +157,7 @@ export function EmailContactButton({
             </button>
 
             {status === "error" && (
-              <div className="flex items-center gap-2 text-sm text-destructive">
+              <div role="alert" className="flex items-center gap-2 text-sm text-destructive">
                 <AlertCircle className="h-4 w-4 flex-shrink-0" />
                 <span>{t("errorGeneric")}</span>
               </div>

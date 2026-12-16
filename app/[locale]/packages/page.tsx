@@ -178,6 +178,7 @@ export default async function Packages({ params }: { params: Promise<{ locale: s
                       }`}
                     >
                       {t("getStarted")}
+                      <span className="sr-only">: {t("callAboutPackage", { name: t(`${p.key}.name`) })}</span>
                       <ArrowRight className="h-4 w-4" />
                     </BookLink>
                   </div>

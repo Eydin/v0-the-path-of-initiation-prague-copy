@@ -46,7 +46,7 @@ export function HallOfInitiates() {
         <ScrollReveal>
           <div className="max-w-3xl">
             <p className="mb-4 font-serif text-sm uppercase tracking-[0.4em] text-primary">{t("eyebrow")}</p>
-            <h2 className="text-balance font-serif text-3xl tracking-wide text-foreground md:text-4xl lg:text-5xl">
+            <h2 id="initiates-heading" className="text-balance font-serif text-3xl tracking-wide text-foreground md:text-4xl lg:text-5xl">
               {t.rich("heading", { emphasis: (chunks) => <span className="text-primary">{chunks}</span> })}
             </h2>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
@@ -57,7 +57,12 @@ export function HallOfInitiates() {
       </div>
 
       <ScrollReveal>
-        <div className="flex snap-x gap-6 overflow-x-auto px-6 pb-4 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <div
+          role="region"
+          aria-labelledby="initiates-heading"
+          tabIndex={0}
+          className="mx-2 flex snap-x gap-6 overflow-x-auto px-4 pb-4 [scrollbar-width:thin]"
+        >
           {initiates.map((p, i) => {
             const name = t.has(`initiates.${i}.name`) ? t(`initiates.${i}.name`) : p.name
             return (
@@ -66,7 +71,7 @@ export function HallOfInitiates() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={`/images/initiates/${p.file}`}
-                  alt={name}
+                  alt=""
                   loading="lazy"
                   className="h-full w-full object-cover object-[center_12%] grayscale-[0.35] sepia-[0.2] transition duration-700 group-hover:grayscale-0 group-hover:sepia-0"
                 />

@@ -80,7 +80,7 @@ export default async function MissionPage({
   return (
     <div className="home-cream isolate overflow-x-hidden">
       <Header />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         {/* ── Hero ── */}
         <section className="relative flex min-h-[90vh] items-center justify-center overflow-hidden">
           <ParallaxImage src="/images/art/path-into-sunrise.jpg" alt="" position="center 45%" strength={90} priority />
@@ -199,8 +199,8 @@ export default async function MissionPage({
             </ScrollReveal>
             <ol className="flex flex-col gap-10">
               {[0, 1, 2, 3, 4].map((i) => (
-                <ScrollReveal key={i} delay={i * 0.06}>
-                  <li className="flex gap-6">
+                <li key={i}>
+                  <ScrollReveal className="flex gap-6" delay={i * 0.06}>
                     <span className="w-10 flex-shrink-0 font-serif text-4xl leading-none text-primary/70" aria-hidden>
                       {i + 1}
                     </span>
@@ -212,8 +212,8 @@ export default async function MissionPage({
                         {t(`approach.principles.${i}.body`)}
                       </p>
                     </div>
-                  </li>
-                </ScrollReveal>
+                  </ScrollReveal>
+                </li>
               ))}
             </ol>
           </div>

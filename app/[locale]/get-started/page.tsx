@@ -65,6 +65,7 @@ export default async function GetStarted({ params }: { params: Promise<{ locale:
                   {s.href && (
                     <Link
                       href={s.href}
+                      aria-label={`${t("learnMore")}: ${s.name}`}
                       className="mt-2 inline-block text-sm text-primary underline underline-offset-4 hover:opacity-80"
                     >
                       {t("learnMore")}
@@ -76,6 +77,7 @@ export default async function GetStarted({ params }: { params: Promise<{ locale:
                   className="inline-flex shrink-0 items-center justify-center rounded border border-primary bg-primary px-7 py-3 font-serif text-sm uppercase tracking-widest text-primary-foreground transition-all hover:bg-primary/90"
                 >
                   {s.key === "call" ? t("bookCall") : t("book")}
+                  <span className="sr-only">: {s.name}</span>
                 </BookLink>
               </div>
             </ScrollReveal>

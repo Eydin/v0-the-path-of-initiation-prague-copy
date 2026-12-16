@@ -6,7 +6,7 @@ import { AlertCircle, ArrowRight, CheckCircle2 } from "lucide-react"
 import { HoneypotField, useFormGuard } from "@/components/form-guard"
 
 const fieldClass =
-  "w-full rounded-sm border border-border bg-background/60 px-4 py-3 text-base text-foreground placeholder:text-muted-foreground backdrop-blur-sm transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+  "w-full rounded-sm border border-muted-foreground bg-background/60 px-4 py-3 text-base text-foreground placeholder:text-muted-foreground backdrop-blur-sm transition-colors focus:border-primary focus:ring-1 focus:ring-primary"
 const labelClass = "mb-2 block text-sm font-semibold uppercase tracking-wide text-foreground"
 
 export function WithdrawalForm() {
@@ -49,7 +49,7 @@ export function WithdrawalForm() {
 
   if (status === "success") {
     return (
-      <div className="flex items-center gap-3 rounded-lg border border-primary/30 bg-muted/40 p-8 text-foreground">
+      <div role="status" className="flex items-center gap-3 rounded-lg border border-primary/30 bg-muted/40 p-8 text-foreground">
         <CheckCircle2 className="h-6 w-6 flex-shrink-0 text-primary" />
         <p className="text-lg">{t("success")}</p>
       </div>
@@ -57,7 +57,7 @@ export function WithdrawalForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-6">
+    <form onSubmit={handleSubmit} aria-busy={status === "loading"} className="space-y-6">
       <div>
         <label className={labelClass} htmlFor="services">
           {t("servicesLabel")}
@@ -105,7 +105,7 @@ export function WithdrawalForm() {
         <label className={labelClass} htmlFor="name">
           {t("nameLabel")}
         </label>
-        <input id="name" type="text" required value={fields.name} onChange={update("name")} className={fieldClass} />
+        <input id="name" type="text" autoComplete="name" required value={fields.name} onChange={update("name")} className={fieldClass} />
       </div>
 
       <div>
@@ -114,6 +114,7 @@ export function WithdrawalForm() {
         </label>
         <input
           id="address"
+          autoComplete="street-address"
           type="text"
           required
           value={fields.address}
@@ -142,13 +143,15 @@ export function WithdrawalForm() {
         </label>
         <input
           id="email"
+          autoComplete="email"
+          aria-describedby="email-hint"
           type="email"
           required
           value={fields.email}
           onChange={update("email")}
           className={fieldClass}
         />
-        <p className="mt-1.5 text-xs text-muted-foreground">{t("emailHint")}</p>
+        <p id="email-hint" className="mt-1.5 text-xs text-muted-foreground">{t("emailHint")}</p>
         <HoneypotField />
       </div>
 
@@ -164,7 +167,7 @@ export function WithdrawalForm() {
       </button>
 
       {status === "error" && (
-        <div className="flex items-center gap-2 text-sm text-destructive">
+        <div role="alert" className="flex items-center gap-2 text-sm text-destructive">
           <AlertCircle className="h-4 w-4" />
           <span>{t("errorGeneric")}</span>
         </div>

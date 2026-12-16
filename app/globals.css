@@ -18,7 +18,7 @@
   --muted-foreground: #9e958a;
   --accent: #3E2723;
   --accent-foreground: #D4AF37;
-  --destructive: oklch(0.577 0.245 27.325);
+  --destructive: #ff9688;
   --destructive-foreground: oklch(0.577 0.245 27.325);
   --border: #2a2118;
   --input: #2a2118;
@@ -32,7 +32,7 @@
   --gold: #D4AF37;
   --gold-light: #e8c84a;
   --brown: #3E2723;
-  --brown-light: #5D4037;
+  --brown-light: #cdbb9d;
 }
 
 @theme inline {
@@ -80,10 +80,48 @@
   body {
     @apply bg-background text-foreground;
   }
+  main, footer {
+    overflow-wrap: anywhere;
+  }
+  :where(main, footer) :where([id], a, button, input, select, textarea, [tabindex]) {
+    scroll-margin-block: 6rem;
+  }
 }
 
 html {
   scroll-behavior: smooth;
+}
+
+.skip-link {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  background: #0c1226;
+  transform: translateY(calc(-100% - 2rem));
+}
+.skip-link:focus {
+  transform: none;
+}
+
+/* Cal only handles HTML click targets, not the SVG paths inside booking links. */
+a[data-cal-link] svg {
+  pointer-events: none;
+}
+
+/* Two contrasting edges keep keyboard focus visible on light pages and dark artwork. */
+:where(a, button, input, select, textarea, summary, [tabindex="0"]):focus-visible {
+  outline: 3px solid #ffe292;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px #171122;
+}
+
+.scroll-reveal:focus-within,
+.hero-copy:focus-within > *,
+header:focus-within {
+  opacity: 1 !important;
 }
 
 ::selection {
@@ -180,13 +218,14 @@ html {
   --secondary-foreground: #2a2118;
   --muted: #ece3cf;
   --muted-foreground: #6b5f50;
+  --destructive: #991c35;
   --accent: #e9dfc8;
   --accent-foreground: #7a5c0f;
   --border: #d9ccb0;
   --input: #d9ccb0;
   --ring: #7a5c0f;
   --gold: #7a5c0f;
-  --gold-light: #96721a;
+  --gold-light: #75550c;
   background-color: var(--background);
   color: var(--foreground);
 }
@@ -554,6 +593,16 @@ html {
   text-shadow: none;
 }
 
+/* Shade only the text area, keeping the top and far side of the painting clear. */
+.painting-copy::before {
+  content: "";
+  position: absolute;
+  inset: 0 calc(50% - 50vw);
+  z-index: -1;
+  background: linear-gradient(to right, rgba(22, 6, 12, 0.74), rgba(22, 6, 12, 0.68) max(44rem, 52%), transparent 96%);
+  mask-image: linear-gradient(transparent, black 6rem, black calc(100% - 5rem), transparent);
+}
+
 /* Small cards sitting inside a burgundy box stay cream, with the normal dark-on-cream text. */
 .home-cream .home-box .home-mini-card {
   background-color: #fbf7ec;
@@ -626,15 +675,30 @@ html {
   text-shadow: 0 2px 22px rgba(255, 250, 240, 0.85) !important;
 }
 
-/* Respect users who prefer no motion */
+/* Motion's entrance animations also set inline opacity and transforms. */
 @media (prefers-reduced-motion: reduce) {
-  .animate-kenburns,
-  .animate-kenburns-pan,
-  .chat-launcher-glow,
-  .chat-launcher-nudge {
-    animation: none;
+  *, *::before, *::after {
+    animation: none !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
   }
-  html { scroll-behavior: auto; }
+  .parallax-layer {
+    transform: none !important;
+  }
+  .hero-chevron {
+    display: none;
+  }
+  #mobile-navigation {
+    height: auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce), (scripting: none) {
+  header, #mobile-navigation, .scroll-reveal, .hero-copy > * {
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
 
 /* Espresso cards on the modern pages (Packages, Healing Packages, Full Spirit Activation,

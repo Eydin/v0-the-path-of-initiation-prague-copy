@@ -3232,8 +3232,6 @@ The door is open, but only you can choose to step through it. If you feel the ca
 Book a Life Activation
 
 ## PAGE: (component) email-contact-button.tsx
-w-full rounded-sm border border-border bg-background/60 px-4 py-3 text-base text-foreground placeholder:text-muted-foreground backdrop-blur-sm transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary
-mb-2 block text-sm font-semibold uppercase tracking-wide text-foreground
 application/json
 request failed
 description
@@ -3555,9 +3553,6 @@ Community evenings
 Still not sure?
 Book a free 30-minute call and we'll help you choose.
 
-## PAGE: (component) mms-link.tsx
-text-primary underline underline-offset-4 hover:opacity-80
-
 ## PAGE: (component) modality-faq.tsx
 ./ui/accordion
 disclaimer
@@ -3670,8 +3665,6 @@ We'll welcome you in person in Prague, take the time to listen, and guide you th
 Get to know us
 
 ## PAGE: (component) withdrawal-form.tsx
-w-full rounded-sm border border-border bg-background/60 px-4 py-3 text-base text-foreground placeholder:text-muted-foreground backdrop-blur-sm transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary
-mb-2 block text-sm font-semibold uppercase tracking-wide text-foreground
 application/json
 request failed
 submitting

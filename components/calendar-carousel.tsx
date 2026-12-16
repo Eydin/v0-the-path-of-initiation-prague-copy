@@ -41,7 +41,7 @@ export function CalendarCarousel({
   const scrollByPage = (dir: 1 | -1) => {
     const el = scroller.current
     if (!el) return
-    el.scrollBy({ left: dir * el.clientWidth * 0.85, behavior: "smooth" })
+    el.scrollBy({ left: dir * el.clientWidth * 0.85 })
   }
 
   const arrow =
@@ -54,7 +54,7 @@ export function CalendarCarousel({
       </button>
       <ul
         ref={scroller}
-        className="-mx-1 flex snap-x snap-mandatory gap-4 overflow-x-auto px-1 pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="-mx-2 flex snap-x snap-mandatory scroll-px-2 gap-4 overflow-x-auto scroll-smooth p-2 [scrollbar-width:thin]"
       >
         {children}
       </ul>

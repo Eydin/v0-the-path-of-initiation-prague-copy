@@ -47,7 +47,7 @@ export function ScrollReveal({
       whileInView="visible"
       viewport={{ once: true, margin: "-80px" }}
       variants={variants}
-      className={className}
+      className={`scroll-reveal ${className}`}
     >
       {children}
     </motion.div>

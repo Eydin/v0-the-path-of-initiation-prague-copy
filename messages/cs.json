@@ -1,4 +1,19 @@
 {
+  "Accessibility": {
+    "skipToContent": "Přejít na hlavní obsah",
+    "mainNavigation": "Hlavní navigace",
+    "menu": "Menu",
+    "changeLanguage": "{code} – Změnit jazyk ({language})",
+    "pauseVideo": "Pozastavit video na pozadí",
+    "playVideo": "Přehrát video na pozadí",
+    "gallery": "Fotografie z komunitních setkání",
+    "pauseSlideshow": "Pozastavit prezentaci",
+    "playSlideshow": "Spustit prezentaci",
+    "eventDay": "Naplánovaná akce",
+    "bookingCalendar": "Rezervační kalendář",
+    "closeBooking": "Zavřít rezervační kalendář",
+    "chatMessages": "Zprávy v chatu"
+  },
   "Hero": {
     "location": "Praha, Česká republika",
     "titleLine1": "Cesta iniciace:",
@@ -4039,6 +4054,7 @@
     "inquiry": "Dobrý den, mám zájem o aurickou oblast King Salomon Healing Modality."
   },
   "PackagesPage": {
+    "callAboutPackage": "Rezervujte si bezplatný 30minutový hovor o balíčku {name}",
     "heroEyebrow": "Pro ty, kdo jsou připraveni oddat se své cestě",
     "heroTitle": "Balíčky",
     "heroSubtitle": "Jasná cesta uzdravení a sebeovládání, prožitá jako jedna pouť",
