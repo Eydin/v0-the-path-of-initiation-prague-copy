@@ -50,6 +50,7 @@ export default async function SacredGeometryThree({
       />
 
       <BookingBlock
+        hosts="both"
         slug="sacred-geometry-3"
         title={t("bookingTitle")}
         duration={t("duration")}

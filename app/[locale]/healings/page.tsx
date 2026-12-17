@@ -5,8 +5,7 @@ import { getHealingGroups } from "@/lib/healings"
 import {
   ModalityShell,
   ModalityHero,
-  Panel,
-  Lead,
+  GuideIntro,
   Body,
   WhatsAppButton,
   EmailButton,
@@ -53,8 +52,7 @@ export default async function Healings({
         tagline={t("heroTagline")}
       />
 
-      <Panel>
-        <Lead>{t("introLead")}</Lead>
+      <GuideIntro lead={t("introLead")}>
         <Body>{t("introBody")}</Body>
         <Body>
           {t("specialtyLead")}{" "}
@@ -62,7 +60,7 @@ export default async function Healings({
             {t("specialtyLinkLabel")}
           </Link>
         </Body>
-      </Panel>
+      </GuideIntro>
 
       <HealingGroup
         title={t("groups.activations.title")}

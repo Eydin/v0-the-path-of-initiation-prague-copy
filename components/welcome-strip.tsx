@@ -1,26 +1,24 @@
 "use client"
 
-import Image from "next/image"
 import { useState, type ReactNode } from "react"
 import { useTranslations } from "next-intl"
+import { GuidePortrait } from "./guide-portrait"
 
 export function GuidePortraits({ hero = false }: { hero?: boolean }) {
   const t = useTranslations("Welcome")
 
   return (
     <>
-      {["Diana", "Radu"].map((name) => (
+      {(["Diana", "Radu"] as const).map((name) => (
         <figure key={name} className="min-w-0 flex-1 text-center">
           <div className={`relative aspect-square overflow-hidden rounded-full ${
             hero ? "ring-[5px] ring-[#28160e]/90 outline outline-offset-[5px] outline-gold" : "outline-[1.5px] outline-offset-[7px] outline-[#c9a24a]"
           }`}>
-            <Image
-              src={`/images/prague-home/${name.toLowerCase()}.jpg`}
+            <GuidePortrait
+              name={name}
               alt={hero ? "" : t(name === "Diana" ? "dianaAlt" : "raduAlt")}
-              fill
-              loading={hero ? "eager" : "lazy"}
+              eager={hero}
               sizes={hero ? "(min-width: 1024px) min(13.4vw, 206px), 110px" : "(min-width: 1088px) 25vw, 45vw"}
-              className={`object-cover ${name === "Diana" ? "scale-120 object-[center_41%]" : "object-top"}`}
             />
           </div>
           <figcaption className={`font-serif text-xl font-semibold ${hero ? "mt-3 leading-[1.1] lg:mt-4 lg:text-[min(2.3vw,28px)]" : "mt-5 sm:text-[26px]"}`}>

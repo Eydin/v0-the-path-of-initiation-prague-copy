@@ -4,8 +4,7 @@ import { Link } from "@/i18n/navigation"
 import {
   ModalityShell,
   ModalityHero,
-  Panel,
-  Lead,
+  GuideIntro,
   Body,
   WhatsAppButton,
   EmailButton,
@@ -96,11 +95,10 @@ export default async function SpecialtyHealings({
         tagline={t("heroTagline")}
       />
 
-      <Panel>
-        <Lead>{t("introLead")}</Lead>
+      <GuideIntro lead={t("introLead")}>
         <Body>{t("introBody1")}</Body>
         <Body>{t("introBody2")}</Body>
-      </Panel>
+      </GuideIntro>
 
       <HealingGroup
         title={t("kshmGroupTitle")}

@@ -69,6 +69,7 @@ export default async function EmpowerThyself({
 
       {/* Booking card first, straight under the header */}
       <BookingBlock
+        hosts="radu"
         slug="empower-thyself"
         title={t("bookingTitle")}
         investment="36.500 CZK"

@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { getFormatter, getTranslations } from "next-intl/server"
 import { SCHEDULE, getUpcomingDates, parseLocalDate } from "@/lib/schedule"
-import { ModalityShell, ModalityHero, Panel, Lead, Body, WhatsAppButton, EmailButton } from "@/components/modality"
+import { ModalityShell, ModalityHero, GuideIntro, Body, WhatsAppButton, EmailButton } from "@/components/modality"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import { ClassCard } from "@/components/class-card"
 
@@ -57,10 +57,9 @@ export default async function MeditationAndPrayer({
         tagline={t("heroTagline")}
       />
 
-      <Panel>
-        <Lead>{t("introLead")}</Lead>
+      <GuideIntro lead={t("introLead")}>
         <Body>{t("introBody")}</Body>
-      </Panel>
+      </GuideIntro>
 
       <section className="relative py-10 lg:py-14">
         <div className="mx-auto max-w-7xl px-6">

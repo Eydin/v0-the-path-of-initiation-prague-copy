@@ -5,6 +5,7 @@ import { ArrowRight, Check } from "lucide-react"
 import { BRAND } from "@/lib/brand-names"
 import { waLink } from "@/lib/chatbot/config"
 import { BookLink } from "@/components/book-link"
+import { HostPortraits } from "@/components/guide-portrait"
 import { Link } from "@/i18n/navigation"
 import { ModalityShell, WhatsAppButton } from "@/components/modality"
 import { ScrollReveal } from "@/components/scroll-reveal"
@@ -101,10 +102,13 @@ export default async function HealingPackages({ params }: { params: Promise<{ lo
 
       {/* ── Why a healing package: a big statement beside the explanation ── */}
       <section className="relative py-12 md:py-16">
-        <div className="mx-auto grid max-w-6xl gap-8 px-6 md:grid-cols-[1fr_1.2fr] md:gap-16">
+        <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 px-6 md:grid-cols-[1fr_1.2fr] lg:gap-16">
           <ScrollReveal>
             <p className="font-serif text-xs uppercase tracking-[0.3em] text-primary">{t("whyHeading")}</p>
             <p className="mt-4 font-serif text-3xl leading-snug text-foreground md:text-4xl">{t("whyStatement")}</p>
+            <div className="mx-auto mt-8 max-w-xs md:ml-0">
+              <HostPortraits />
+            </div>
           </ScrollReveal>
           <ScrollReveal delay={0.08}>
             <div className="space-y-5 border-l-2 border-primary/30 pl-6 text-lg leading-relaxed text-muted-foreground">

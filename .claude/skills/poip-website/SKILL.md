@@ -227,6 +227,12 @@ into the calendar, and returning to the same link after dismissal.
   the closing dragon CTA (`components/cta-section.tsx`), `BookingBlock`'s
   `FreeCallButton`, a link under the chat input, and the chatbot prompt
   (`lib/chatbot/knowledge.ts`), which suggests it to undecided visitors.
+- Large local booking panels and the listing-page introductions share `HostPortraits`
+  from `components/guide-portrait.tsx`. `GuideIntro` pairs them with introductory copy.
+  `BookingBlock` shows both portraits for direct Cal.com bookings. Set `hosts="radu"`
+  for Radu-only classes or `hosts="both"` for local enquiry-only panels.
+  `HealingSessionPage` passes through its existing `hosts` setting. Leave external
+  referrals without portraits.
 
 ## Key file map
 

@@ -17,6 +17,7 @@ import { MedicalDisclaimer, ModalityFaq, type FaqItem } from "@/components/modal
 import { Link } from "@/i18n/navigation"
 import { LinkedText } from "@/components/linked-text"
 import { CalcomPopupLoader } from "@/components/calcom-popup-loader"
+import type { BookingHosts } from "@/components/guide-portrait"
 
 type SessionConfig = {
   /** Root namespace in messages/*.json */
@@ -39,7 +40,7 @@ type SessionConfig = {
   /** Single Cal.com booking option — opens the popup directly from both the hero and the booking box. Omit for pages using `bookOptions` instead. */
   calEmbed?: CalEmbed
   /** Who gives the session. Default "both" (Diana and Radu); "radu" for sessions only Radu performs (e.g. Isis Healing). */
-  hosts?: "both" | "radu"
+  hosts?: BookingHosts
 }
 
 export async function healingSessionMetadata(
@@ -97,6 +98,7 @@ export async function HealingSessionPage({ locale, config }: { locale: string; c
       />
 
       <BookingBlock
+        hosts={config.hosts ?? "both"}
         kind={config.kind === "none" ? undefined : (config.kind ?? "healing")}
         title={has("bookingTitle") ? t("bookingTitle") : undefined}
         investment={config.investment}

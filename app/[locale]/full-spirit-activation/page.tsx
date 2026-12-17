@@ -3,7 +3,8 @@ import Image from "next/image"
 import { getTranslations } from "next-intl/server"
 import { ArrowRight, Check, Clock, MapPin } from "lucide-react"
 import { BRAND } from "@/lib/brand-names"
-import { ModalityShell, WhatsAppButton } from "@/components/modality"
+import { BookingBlock, ModalityShell } from "@/components/modality"
+import { CAL_ORIGIN } from "@/lib/cal"
 import { ModalityFaq, type FaqItem } from "@/components/modality-faq"
 import { CalcomPopupLoader } from "@/components/calcom-popup-loader"
 import { BookLink } from "@/components/book-link"
@@ -42,25 +43,10 @@ export default async function FullSpiritActivation({
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: "FullSpiritActivation" })
   const inquiry = t("inquiry", { brand: BRAND.fullSpiritActivation })
-  const tModality = await getTranslations({ locale, namespace: "Modality" })
   const tFaq = await getTranslations({ locale, namespace: "FullSpiritFaq" })
   const faqItems = tFaq.raw("items") as FaqItem[]
   const aspects = t.raw("aspects") as { label: string; text: string }[]
   const procedures = t.raw("procedures") as { label: string; text: string }[]
-
-  const bookButton = (light = false) => (
-    <BookLink
-      slug={SLUG}
-      className={`inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 font-serif text-sm uppercase tracking-widest transition-all ${
-        light
-          ? "bg-[#e7c667] text-[#2b1e16] hover:bg-[#f0d483]"
-          : "border border-primary bg-primary text-primary-foreground hover:bg-primary/90"
-      }`}
-    >
-      {t("bookNow")}
-      <ArrowRight className="h-4 w-4" />
-    </BookLink>
-  )
 
   return (
     <ModalityShell bg="plains-of-heaven.jpg" position="center 30%">
@@ -77,7 +63,10 @@ export default async function FullSpiritActivation({
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted-foreground md:text-xl">{t("heroSubtitle")}</p>
             <p className="mt-2 font-serif text-lg italic text-primary">{t("heroTagline")}</p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
-              {bookButton()}
+              <BookLink slug={SLUG} className="inline-flex items-center justify-center gap-2 rounded-full border border-primary bg-primary px-7 py-3.5 font-serif text-sm uppercase tracking-widest text-primary-foreground transition-all hover:bg-primary/90">
+                {t("bookNow")}
+                <ArrowRight className="h-4 w-4" />
+              </BookLink>
               <span className="inline-flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted-foreground">
                 <span className="font-semibold text-primary">{PRICE}</span>
                 <span className="inline-flex items-center gap-1.5">
@@ -199,34 +188,17 @@ export default async function FullSpiritActivation({
         </div>
       </section>
 
-      {/* ── Booking: an espresso card like the featured package ── */}
-      <section className="relative py-12 md:py-16">
-        <div className="mx-auto max-w-3xl px-6">
-          <ScrollReveal>
-            <div className="rounded-3xl bg-espresso p-8 text-center text-[#f4ecdb] shadow-[0_30px_70px_-30px_rgba(43,30,22,0.9)] ring-1 ring-[#e7c667]/50 md:p-12">
-              <p className="text-xs uppercase tracking-[0.25em] text-[#e7c667]">{BRAND.fullSpiritActivation}</p>
-              <h2 className="mt-3 font-serif text-3xl leading-snug md:text-4xl">{t("bookingTitle")}</h2>
-              <p className="mt-6 font-serif text-5xl text-[#e7c667]">{PRICE}</p>
-              <p className="mt-3 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[#efe7d7]/75">
-                <span className="inline-flex items-center gap-1.5">
-                  <Clock className="h-4 w-4" />
-                  {t("duration")}
-                </span>
-                <span className="inline-flex items-center gap-1.5">
-                  <MapPin className="h-4 w-4" />
-                  {t("inPerson")}
-                </span>
-              </p>
-              <div className="mt-8 flex justify-center">{bookButton(true)}</div>
-              <p className="mt-6 text-sm text-[#efe7d7]/70">{tModality("defaultNote")}</p>
-            </div>
-          </ScrollReveal>
-          <div className="mt-8 flex flex-col items-center gap-3 text-center">
-            <p className="text-muted-foreground">{tModality("askQuestion")}</p>
-            <WhatsAppButton text={inquiry} />
-          </div>
-        </div>
-      </section>
+      <BookingBlock
+        eyebrow={BRAND.fullSpiritActivation}
+        title={t("bookingTitle")}
+        investment={PRICE}
+        duration={t("duration")}
+        location={t("inPerson")}
+        inquiry={inquiry}
+        bookHref={`${CAL_ORIGIN}/all/${SLUG}`}
+        bookCalEmbed={{ link: `all/${SLUG}`, namespace: SLUG }}
+        bookLabel={t("bookNow")}
+      />
 
       <ModalityFaq items={faqItems} />
     </ModalityShell>

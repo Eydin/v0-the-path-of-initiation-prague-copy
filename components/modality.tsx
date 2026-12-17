@@ -5,12 +5,13 @@ import Image from "next/image"
 import { useTranslations } from "next-intl"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
+import { HostPortraits, type BookingHosts } from "@/components/guide-portrait"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import { UpcomingDates } from "@/components/upcoming-dates"
 import { EmailContactButton } from "@/components/email-contact-button"
 import { CalcomPopupLoader } from "@/components/calcom-popup-loader"
 import { CAL_ORIGIN, FREE_CALL, FREE_CALL_URL, calEmbedAttrs, type CalEmbed } from "@/lib/cal"
-import { ArrowRight, Mail, MessageCircle, Video } from "lucide-react"
+import { ArrowRight, Clock, Mail, MapPin, MessageCircle, Video } from "lucide-react"
 
 // ── Shared contact details ──────────────────────────────────────────────
 /** Official MMS UK calendar — where prices and sign-up live for programs we do not run locally. */
@@ -319,6 +320,20 @@ export function Panel({
   )
 }
 
+export function GuideIntro({ lead, children }: { lead: string; children: ReactNode }) {
+  return (
+    <Panel wide className="max-sm:px-5">
+      <div className="grid grid-cols-1 items-center gap-6 md:grid-cols-[min(42%,20rem)_1fr] md:gap-8 lg:gap-10">
+        <HostPortraits />
+        <div className="min-w-0 space-y-4 md:border-l md:border-primary/30 md:pl-8 lg:pl-10">
+          <p className="text-center font-serif text-xl leading-snug text-balance text-primary italic md:text-left">{lead}</p>
+          {children}
+        </div>
+      </div>
+    </Panel>
+  )
+}
+
 export function PanelHeading({ children }: { children: ReactNode }) {
   return (
     <h2 className="mb-2 text-center font-serif text-3xl tracking-wide text-primary md:text-4xl">
@@ -373,18 +388,22 @@ export function VideoEmbed({ src, title }: { src: string; title: string }) {
 }
 
 // ── Buttons ───────────────────────────────────────────────────────────────
-export function WhatsAppButton({ text, label }: { text: string; label?: string }) {
+const panelAction = "inline-flex min-h-11 max-w-full items-center justify-center rounded-[7px] border text-center text-[13px] font-semibold transition-colors [&>svg]:size-4 [&>svg]:shrink-0"
+const panelContact = `${panelAction} gap-1.5 border-[#ebc775]/45 px-2.5 text-[#f2d491] hover:bg-primary/10`
+const panelBooking = `${panelAction} gap-2 border-[#f1d18b] bg-linear-to-br from-[#eccf82] to-[#e3bb61] px-[15px] font-bold text-[#311d0c] hover:brightness-110`
+
+export function WhatsAppButton({ text, label, compact }: { text: string; label?: string; compact?: boolean }) {
   const t = useTranslations("Modality")
   return (
     <a
       href={waLink(text)}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex items-center justify-center gap-3 rounded border border-primary bg-primary px-10 py-4 font-serif text-sm uppercase tracking-widest text-primary-foreground transition-all hover:bg-primary/90"
+      className={compact ? panelContact : "inline-flex items-center justify-center gap-3 rounded border border-primary bg-primary px-10 py-4 font-serif text-sm uppercase tracking-widest text-primary-foreground transition-all hover:bg-primary/90"}
     >
       <MessageCircle className="h-4 w-4" />
       {label ?? t("whatsapp")}
-      <ArrowRight className="h-4 w-4" />
+      {!compact && <ArrowRight className="h-4 w-4" />}
     </a>
   )
 }
@@ -405,7 +424,7 @@ export function EmailButton({ subject }: { subject: string }) {
 
 // ── Booking / CTA block ─────────────────────────────────────────────────
 /** Opens the free 30-minute intro call (Zoom) in the Cal.com popup. */
-export function FreeCallButton() {
+export function FreeCallButton({ compact }: { compact?: boolean }) {
   const t = useTranslations("Modality")
   return (
     <>
@@ -415,11 +434,11 @@ export function FreeCallButton() {
         target="_blank"
         rel="noopener noreferrer"
         {...calEmbedAttrs(FREE_CALL)}
-        className="inline-flex items-center justify-center gap-3 rounded border border-primary px-5 py-4 font-serif text-sm uppercase tracking-widest text-primary transition-all hover:bg-primary hover:text-primary-foreground sm:px-10"
+        className={compact ? panelContact : "inline-flex items-center justify-center gap-3 rounded border border-primary px-5 py-4 font-serif text-sm uppercase tracking-widest text-primary transition-all hover:bg-primary hover:text-primary-foreground sm:px-10"}
       >
         <Video className="h-4 w-4 shrink-0" />
         <span className="text-center">{t("freeCall")}</span>
-        <ArrowRight className="hidden h-4 w-4 shrink-0 sm:block" />
+        {!compact && <ArrowRight className="hidden h-4 w-4 shrink-0 sm:block" />}
       </a>
     </>
   )
@@ -427,6 +446,8 @@ export function FreeCallButton() {
 
 export function BookingBlock({
   title,
+  eyebrow,
+  location,
   investment,
   duration,
   inquiry,
@@ -436,11 +457,14 @@ export function BookingBlock({
   bookLabel,
   bookCalEmbed,
   bookOptions,
+  hosts = bookCalEmbed || bookOptions?.length ? "both" : undefined,
   children,
   note,
   kind,
 }: {
   title?: string
+  eyebrow?: string
+  location?: string
   investment?: string
   duration?: string
   inquiry: string
@@ -455,6 +479,8 @@ export function BookingBlock({
   bookCalEmbed?: CalEmbed
   /** Two (or more) booking buttons side by side instead of one — e.g. "Book In Person" / "Book Remote", each its own Cal.com event type. Takes precedence over bookHref/bookCalEmbed. labelKey resolves against the Modality namespace (e.g. "bookInPerson"). */
   bookOptions?: { labelKey: "bookInPerson" | "bookRemote"; href: string; calEmbed?: CalEmbed }[]
+  /** Local Cal.com panels default to both hosts. Enquiry-only panels opt in; referrals omit portraits. */
+  hosts?: BookingHosts
   /** Optional extra detail (e.g. deposit breakdown) shown above the buttons. */
   children?: ReactNode
   note?: string
@@ -465,6 +491,80 @@ export function BookingBlock({
   // Extract id from slug if not provided (e.g., "community#prayer-evening" -> "prayer-evening")
   const sectionId =
     id || (slug?.includes("#") ? slug.split("#")[1] : "inscriere-eveniment")
+  const label = eyebrow ?? (kind && t(kind === "reading" ? "readingSession" : "healingSession"))
+  const booking = bookHref && (
+    <a
+      href={bookHref}
+      target="_blank"
+      rel="noopener noreferrer"
+      {...calEmbedAttrs(bookCalEmbed)}
+      className={hosts ? panelBooking : "inline-flex items-center justify-center gap-3 rounded border border-primary bg-primary px-12 py-4 font-serif text-sm uppercase tracking-widest text-primary-foreground transition-all hover:bg-primary/90"}
+    >
+      {bookLabel ?? t("bookNow")}
+      <ArrowRight className="h-4 w-4" />
+    </a>
+  )
+
+  if (hosts) {
+    return (
+      <section id={sectionId} tabIndex={-1} aria-labelledby={title ? `${sectionId}-title` : undefined} className="relative py-10 lg:py-14">
+        <div className="mx-auto max-w-[944px] px-4 sm:px-6">
+          <ScrollReveal>
+            <div className="home-box grid rounded-[13px] border border-primary/60 py-6 text-center md:grid-cols-[40%_minmax(0,1fr)] md:py-[30px] md:text-left min-[59rem]:grid-cols-[380px_minmax(0,1fr)]">
+              <div className="relative flex min-w-0 flex-col items-center justify-center gap-5 px-5 pb-5 text-[#f8ebd3] md:pb-0">
+                <HostPortraits hosts={hosts} />
+                {slug && <UpcomingDates slug={slug} compact />}
+                <div aria-hidden className="absolute inset-y-0 right-0 hidden w-px bg-linear-to-b from-transparent via-[#e0b15a]/70 to-transparent md:block">
+                  <span className="absolute top-1/2 left-1/2 size-[7px] -translate-1/2 rotate-45 border border-[#d9b464] bg-[#2c1a10]" />
+                </div>
+              </div>
+              <div className="min-w-0 self-center px-5 min-[59rem]:pr-[30px] min-[59rem]:pl-8">
+                {label && (
+                  <p className="mb-[9px] flex items-center justify-center gap-3 text-[10.5px] leading-[1.3] font-semibold tracking-[0.205em] text-[#e6c675] uppercase md:justify-start md:before:h-px md:before:w-[30px] md:before:bg-primary/65">
+                    {label}
+                  </p>
+                )}
+                {title && (
+                  <h2 id={`${sectionId}-title`} className="mb-[11px] font-serif text-[26px] leading-[1.13] font-medium tracking-[-0.02em] text-balance text-[#fff3dd] sm:text-[30px]">{title}</h2>
+                )}
+                {children && <div className="mb-3 text-left text-sm empty:hidden">{children}</div>}
+                <p className="text-[14.5px] leading-[1.5] text-pretty text-[#ecdfca]">{note ?? t("defaultNote")}</p>
+                {(investment || duration || location) && (
+                  <div className="mt-3.5 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-lg leading-tight font-medium text-[#f2d286] md:justify-start">
+                    {investment && <span><span className="sr-only">{t("investment")}: </span>{investment}</span>}
+                    {duration && (
+                      <span className={`inline-flex items-center gap-2 ${investment ? "border-l border-primary/40 pl-4" : ""}`}>
+                        <Clock className="size-4 shrink-0" />
+                        <span><span className="sr-only">{t("duration")}: </span>{duration}</span>
+                      </span>
+                    )}
+                    {location && <span className="inline-flex items-center gap-1.5 text-sm"><MapPin className="size-4" />{location}</span>}
+                  </div>
+                )}
+                <div className="mt-4 flex flex-wrap justify-center gap-2 md:justify-start">
+                  {bookOptions?.length ? (
+                    <div className="flex w-full flex-wrap justify-center gap-2 md:justify-start">
+                      {bookOptions.map((opt) => (
+                        <a key={opt.labelKey} href={opt.href} target="_blank" rel="noopener noreferrer" {...calEmbedAttrs(opt.calEmbed)} className={panelBooking}>
+                          {t(opt.labelKey)}
+                          <ArrowRight />
+                        </a>
+                      ))}
+                    </div>
+                  ) : booking}
+                  <div className="flex max-w-full flex-wrap justify-center gap-2 md:justify-start">
+                    <FreeCallButton compact />
+                    <WhatsAppButton text={inquiry} compact />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </ScrollReveal>
+        </div>
+      </section>
+    )
+  }
+
   return (
     <section id={sectionId} tabIndex={-1} aria-labelledby={title ? `${sectionId}-title` : undefined} className="relative py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-6">
@@ -473,11 +573,6 @@ export function BookingBlock({
             <div className="home-box rounded-lg border border-primary/20 bg-muted/60 p-8 backdrop-blur-sm md:p-12">
               <div className="space-y-12 text-center">
                 <div>
-                  {kind && (
-                    <p className="mb-4 inline-block rounded-full border border-primary/30 px-4 py-1 text-xs uppercase tracking-[0.25em] text-primary">
-                      {kind === "reading" ? t("readingSession") : t("healingSession")}
-                    </p>
-                  )}
                   {title && (
                     <h2 id={`${sectionId}-title`} className="mb-8 font-serif text-3xl tracking-wide text-primary md:text-4xl">{title}</h2>
                   )}
@@ -516,37 +611,7 @@ export function BookingBlock({
                   </div>
                 )}
 
-                {bookOptions && bookOptions.length > 0 ? (
-                  <div className="flex flex-col flex-wrap items-center justify-center gap-4 sm:flex-row">
-                    {bookOptions.map((opt) => (
-                      <a
-                        key={opt.labelKey}
-                        href={opt.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        {...calEmbedAttrs(opt.calEmbed)}
-                        className="inline-flex items-center justify-center gap-3 rounded border border-primary bg-primary px-10 py-4 font-serif text-sm uppercase tracking-widest text-primary-foreground transition-all hover:bg-primary/90"
-                      >
-                        {t(opt.labelKey)}
-                        <ArrowRight className="h-4 w-4" />
-                      </a>
-                    ))}
-                  </div>
-                ) : (
-                  bookHref && (
-                    <a
-                      href={bookHref}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      {...calEmbedAttrs(bookCalEmbed)}
-                      className="inline-flex items-center justify-center gap-3 rounded border border-primary bg-primary px-12 py-4 font-serif text-sm uppercase tracking-widest text-primary-foreground transition-all hover:bg-primary/90"
-                    >
-                      {bookLabel ?? t("bookNow")}
-                      <ArrowRight className="h-4 w-4" />
-                    </a>
-                  )
-                )}
-
+                {booking}
                 <div className="flex flex-col gap-4 sm:flex-row sm:justify-center">
                   <FreeCallButton />
                   <WhatsAppButton text={inquiry} />
