@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import { getFormatter, getTranslations } from "next-intl/server"
 import { BRAND } from "@/lib/brand-names"
 import { SCHEDULE, getUpcomingDates, parseLocalDate } from "@/lib/schedule"
-import { ModalityShell, ModalityHero, Panel, Lead, Body, WhatsAppButton, EmailButton } from "@/components/modality"
+import { ModalityShell, ModalityHero, GuideIntro, Body, WhatsAppButton, EmailButton } from "@/components/modality"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import { ClassCard as ClassCardView } from "@/components/class-card"
 
@@ -122,10 +122,9 @@ export default async function Workshops({
         tagline={t("heroTagline")}
       />
 
-      <Panel>
-        <Lead>{t("introLead")}</Lead>
+      <GuideIntro lead={t("introLead")}>
         <Body>{t("introBody")}</Body>
-      </Panel>
+      </GuideIntro>
 
       {renderGroup(t("workshopsTitle"), t("workshopsBlurb"), workshopCards)}
       {renderGroup(t("programsTitle"), t("programsBlurb"), programCards)}

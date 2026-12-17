@@ -11,9 +11,11 @@ import { ScrollReveal } from "./scroll-reveal"
 export function UpcomingDates({
   slug,
   heading,
+  compact = false,
 }: {
   slug: string
   heading?: string
+  compact?: boolean
 }) {
   const t = useTranslations("UpcomingDates")
   const format = useFormatter()
@@ -22,10 +24,10 @@ export function UpcomingDates({
   if (!cls || dates.length === 0) return null
 
   return (
-    <div className="rounded-lg border border-primary/30 bg-background/40 p-6 text-left backdrop-blur-sm md:p-8">
-      <div className="mb-5 flex items-center gap-3">
+    <div className={`rounded-lg border border-primary/30 bg-background/40 text-left backdrop-blur-sm ${compact ? "w-full max-w-sm p-4" : "p-6 md:p-8"}`}>
+      <div className={`flex items-center gap-3 ${compact ? "mb-3" : "mb-5"}`}>
         <CalendarDays className="h-5 w-5 text-primary" />
-        <p className="font-serif text-sm uppercase tracking-[0.3em] text-primary">{heading ?? t("heading")}</p>
+        <p className={`font-serif text-sm uppercase text-primary ${compact ? "tracking-wider" : "tracking-[0.3em]"}`}>{heading ?? t("heading")}</p>
       </div>
 
       <ul className="space-y-3">
@@ -34,13 +36,13 @@ export function UpcomingDates({
           return (
             <li
               key={date}
-              className="flex flex-col gap-1.5 border-b border-primary/10 pb-3 last:border-0 last:pb-0 sm:flex-row sm:items-center sm:justify-between"
+              className={`flex flex-col gap-1.5 border-b border-primary/10 pb-3 last:border-0 last:pb-0 ${compact ? "" : "sm:flex-row sm:items-center sm:justify-between"}`}
             >
               <span className="font-serif text-lg tracking-wide text-foreground">
                 {format.dateTime(parsed, { weekday: "short", timeZone: "UTC" })} ·{" "}
                 {format.dateTime(parsed, { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })}
               </span>
-              <span className="flex items-center gap-4 text-sm text-muted-foreground">
+              <span className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted-foreground">
                 <span className="inline-flex items-center gap-1.5">
                   <Clock className="h-3.5 w-3.5 text-primary" />
                   {timeFor(cls, date)}
@@ -57,7 +59,7 @@ export function UpcomingDates({
 
       <Link
         href="/calendar"
-        className="mt-5 inline-flex items-center gap-2 text-sm tracking-wide text-primary transition-colors hover:text-gold-light"
+        className={`inline-flex items-center gap-2 text-sm tracking-wide text-primary transition-colors hover:text-gold-light ${compact ? "mt-3" : "mt-5"}`}
       >
         {t("seeFullCalendar")}
         <ArrowRight className="h-3.5 w-3.5" />

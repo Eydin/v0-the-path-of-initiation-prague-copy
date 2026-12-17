@@ -50,6 +50,7 @@ export default async function SanctuaryMeditationSession({
       />
 
       <BookingBlock
+        hosts="both"
         slug="sanctuary-meditation-session"
         title={t("bookingTitle")}
         investment="350 CZK"

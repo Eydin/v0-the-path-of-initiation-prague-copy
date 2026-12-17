@@ -51,6 +51,7 @@ export default async function MaxMeditation({
       />
 
       <BookingBlock
+        hosts="both"
         slug="community#meditation-evening"
         title={t("bookingTitle")}
         investment="350 CZK"

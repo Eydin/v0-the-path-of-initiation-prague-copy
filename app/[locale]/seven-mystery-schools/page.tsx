@@ -56,6 +56,7 @@ export default async function SevenMysterySchools({
       />
 
       <BookingBlock
+        hosts="radu"
         slug="seven-mystery-schools"
         title={t("bookingTitle")}
         investment="1.333 CZK"

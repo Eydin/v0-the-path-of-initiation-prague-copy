@@ -927,18 +927,6 @@ After such an intense session, it is recommended to allow yourself time to fully
 Discover Your Potential to Be a Divine Being
 2 Hours
 In person · Prague
-For prices and sign-up, please see the Modern Mystery School UK website.
-Prices & Sign-Up on MMS UK
-Email
-Free 30-min call
-Price
-Duration
-Book In Person
-Book Remote
-Do you have any questions?
-Choose a time and pay securely online — your appointment is confirmed immediately by email.
-Healing Session
-Reading Session
 What happens in a session?
 You stay comfortably seated throughout while Diana or Radu works with the higher centres — the pineal, pituitary and thalamus. There is nothing you need to do; you simply receive.
 Do I need a Life Activation first?
@@ -2213,7 +2201,7 @@ Noticing how sacred geometry already shapes your body, nature and daily life, an
 Create Your Sacred Space
 In person · Prague
 4.5 Hours
-Small groups, in person in Vršovice, Prague. Choose one of the dates above, or write to us if none of them suits you.
+Small groups, in person in Vršovice, Prague. Choose one of the listed dates, or write to us if none of them suits you.
 Why Create a Sacred Space?
 Your home becomes a place where you truly rest and recharge
 The heaviness left by arguments, stress or busy days doesn't linger
@@ -2263,19 +2251,6 @@ Drew the Vitruvian Man, showing the sacred proportions of the human body in a ci
 Galileo Galilei
 17th century
 Wrote that the book of nature is written in the language of mathematics, its letters triangles, circles and other figures.
-For prices and sign-up, please see the Modern Mystery School UK website.
-Prices & Sign-Up on MMS UK
-Email
-Free 30-min call
-Price
-Duration
-Let's Get Started
-Book In Person
-Book Remote
-Do you have any questions?
-Choose a time and pay securely online — your appointment is confirmed immediately by email.
-Healing Session
-Reading Session
 
 ## PAGE: /sacred-rites-healing
 center 30%
@@ -3526,8 +3501,6 @@ I am a certified Modern Mystery School Guide, Teacher and Healer. I take time to
 radu@thepathofinitiationprague.com
 noopener noreferrer
 inscriere-eveniment
-investment
-duration
 For prices and sign-up, please see the Modern Mystery School UK website.
 Prices & Sign-Up on MMS UK
 Email
@@ -3609,10 +3582,6 @@ Willingness to grow
 The openness to look within, move beyond old patterns and take responsibility for your own life.
 An open heart
 The desire to bring more of who you truly are into the world and make a difference in the lives of others.
-
-## PAGE: (component) upcoming-dates.tsx
-Next Dates in Prague
-See the full calendar
 
 ## PAGE: (component) ways-to-begin.tsx
 healings

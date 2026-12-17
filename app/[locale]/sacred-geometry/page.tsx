@@ -3,10 +3,10 @@ import Image from "next/image"
 import { getTranslations } from "next-intl/server"
 import { ArrowRight, Check, Circle, Clock, Eye, Flame, MapPin, Square, Triangle } from "lucide-react"
 import { BRAND } from "@/lib/brand-names"
-import { ModalityShell, WhatsAppButton } from "@/components/modality"
+import { BookingBlock, ModalityShell } from "@/components/modality"
+import { CAL_ORIGIN } from "@/lib/cal"
 import { SacredGeometrySeriesLinks } from "@/components/sacred-geometry-series-links"
 import { ModalityFaq, type FaqItem } from "@/components/modality-faq"
-import { UpcomingDates } from "@/components/upcoming-dates"
 import { CalcomPopupLoader } from "@/components/calcom-popup-loader"
 import { BookLink } from "@/components/book-link"
 import { ScrollReveal } from "@/components/scroll-reveal"
@@ -14,7 +14,7 @@ import { ScrollReveal } from "@/components/scroll-reveal"
 // Sacred Geometry I in the modern layout of the Packages and Full Spirit Activation pages:
 // a split hero with the golden sun and constellations in a glowing circle, two-column statements, a photo grid
 // from our real workshops, an espresso-and-gold "why" block, numbered cards, and an espresso
-// booking card beside the next dates. The copy is unchanged (SacredGeometryPage namespace).
+// booking card with the next dates. The copy is unchanged (SacredGeometryPage namespace).
 
 const SLUG = "sacred-geometry-1-class"
 const PRICE = "4.200 CZK"
@@ -56,7 +56,6 @@ export default async function SacredGeometry({
 }) {
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: "SacredGeometryPage" })
-  const tModality = await getTranslations({ locale, namespace: "Modality" })
   const inquiry = t("inquiry", { brand: BRAND.sacredGeometryI })
   const benefits = t.raw("benefits") as { label: string; text: string }[]
   const uses = t.raw("uses") as string[]
@@ -65,20 +64,6 @@ export default async function SacredGeometry({
   const expect = t.raw("expect") as string[]
   const masters = t.raw("masters") as { name: string; era: string; text: string }[]
   const captions = t.raw("gallery") as string[]
-
-  const bookButton = (light = false) => (
-    <BookLink
-      slug={SLUG}
-      className={`inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 font-serif text-sm uppercase tracking-widest transition-all ${
-        light
-          ? "bg-[#e7c667] text-[#2b1e16] hover:bg-[#f0d483]"
-          : "border border-primary bg-primary text-primary-foreground hover:bg-primary/90"
-      }`}
-    >
-      {t("reserveYourPlace")}
-      <ArrowRight className="h-4 w-4" />
-    </BookLink>
-  )
 
   return (
     <ModalityShell bg="flammarion.jpg" position="center 30%">
@@ -95,7 +80,10 @@ export default async function SacredGeometry({
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted-foreground md:text-xl">{t("heroSubtitle")}</p>
             <p className="mt-2 max-w-lg font-serif text-lg italic text-primary">{t("heroTagline")}</p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
-              {bookButton()}
+              <BookLink slug={SLUG} className="inline-flex items-center justify-center gap-2 rounded-full border border-primary bg-primary px-7 py-3.5 font-serif text-sm uppercase tracking-widest text-primary-foreground transition-all hover:bg-primary/90">
+                {t("reserveYourPlace")}
+                <ArrowRight className="h-4 w-4" />
+              </BookLink>
               <span className="inline-flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted-foreground">
                 <span className="font-semibold text-primary">{PRICE}</span>
                 <span className="inline-flex items-center gap-1.5">
@@ -336,37 +324,19 @@ export default async function SacredGeometry({
         </div>
       </section>
 
-      {/* ── Booking: an espresso card beside the next dates ── */}
-      <section id="inscriere-eveniment" className="relative scroll-mt-24 py-12 md:py-16">
-        <div className="mx-auto grid max-w-5xl items-center gap-6 px-6 md:grid-cols-2">
-          <ScrollReveal className="h-full">
-            <div className="flex h-full flex-col justify-center rounded-3xl bg-espresso p-8 text-center text-[#f4ecdb] shadow-[0_30px_70px_-30px_rgba(43,30,22,0.9)] ring-1 ring-[#e7c667]/50 md:p-10">
-              <p className="text-xs uppercase tracking-[0.25em] text-[#e7c667]">{BRAND.sacredGeometryI}</p>
-              <h2 className="mt-3 font-serif text-3xl leading-snug">{t("bookingTitle")}</h2>
-              <p className="mt-5 font-serif text-5xl text-[#e7c667]">{PRICE}</p>
-              <p className="mt-3 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[#efe7d7]/75">
-                <span className="inline-flex items-center gap-1.5">
-                  <Clock className="h-4 w-4" />
-                  {t("duration")}
-                </span>
-                <span className="inline-flex items-center gap-1.5">
-                  <MapPin className="h-4 w-4" />
-                  {t("inPerson")}
-                </span>
-              </p>
-              <div className="mt-7 flex justify-center">{bookButton(true)}</div>
-            </div>
-          </ScrollReveal>
-          <ScrollReveal delay={0.08}>
-            <UpcomingDates slug="sacred-geometry" />
-            <p className="mt-5 leading-relaxed text-muted-foreground">{t("bookingNote")}</p>
-          </ScrollReveal>
-        </div>
-        <div className="mt-10 flex flex-col items-center gap-3 px-6 text-center">
-          <p className="text-muted-foreground">{tModality("askQuestion")}</p>
-          <WhatsAppButton text={inquiry} />
-        </div>
-      </section>
+      <BookingBlock
+        slug="sacred-geometry"
+        eyebrow={BRAND.sacredGeometryI}
+        title={t("bookingTitle")}
+        investment={PRICE}
+        duration={t("duration")}
+        location={t("inPerson")}
+        inquiry={inquiry}
+        note={t("bookingNote")}
+        bookHref={`${CAL_ORIGIN}/all/${SLUG}`}
+        bookCalEmbed={{ link: `all/${SLUG}`, namespace: SLUG }}
+        bookLabel={t("reserveYourPlace")}
+      />
 
       <ModalityFaq items={faq} disclaimer={false} />
 
