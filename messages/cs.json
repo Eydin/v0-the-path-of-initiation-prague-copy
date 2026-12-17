@@ -4,35 +4,35 @@
     "mainNavigation": "Hlavní navigace",
     "menu": "Menu",
     "changeLanguage": "{code} – Změnit jazyk ({language})",
-    "pauseVideo": "Pozastavit video na pozadí",
-    "playVideo": "Přehrát video na pozadí",
+    "pauseAnimation": "Pozastavit otáčení pečeti",
+    "playAnimation": "Spustit otáčení pečeti",
+    "playFilm": "Přehrát video {title}",
     "gallery": "Fotografie z komunitních setkání",
     "pauseSlideshow": "Pozastavit prezentaci",
     "playSlideshow": "Spustit prezentaci",
-    "eventDay": "Naplánovaná akce",
     "bookingCalendar": "Rezervační kalendář",
     "closeBooking": "Zavřít rezervační kalendář",
     "chatMessages": "Zprávy v chatu"
   },
   "Hero": {
-    "location": "Praha, Česká republika",
-    "titleLine1": "Cesta iniciace:",
-    "titleLine2": "3000 let stará linie",
-    "subtitle": "Léčení, meditace a duchovní výcvik v Praze s Radu a Dianou Coman, certifikovanými učiteli Modern Mystery School.",
-    "intro": "Po tisíce let mysterijní školy předávaly praktické nástroje, jak poznat sebe sama, uzdravit tělo i duši a žít smysluplný život: cestu, kterou kráčeli Leonardo da Vinci, Nikola Tesla a Isaac Newton. Dnes je otevřená každému, kdo cítí volání.",
+    "metaDescription": "Objevte léčení, Life Activation, workshopy a duchovní iniciaci v Praze s Dianou a Raduem Comanovými, certifikovanými učiteli a léčiteli Modern Mystery School.",
+    "eyebrow": "Praha, město alchymistů",
+    "title": "Vaše vnitřní alchymie začíná tady.",
+    "subtitle": "Poznejte lépe sami sebe a objevte, co všechno dokážete. Prostřednictvím léčení, starobylého učení a duchovní iniciace vám pomáháme rozvíjet váš potenciál v každodenním životě.",
     "doorHealing": "Hledám léčení",
     "doorLearn": "Chci se učit a růst",
-    "askLink": "Nevíte, kde začít? Rezervujte si bezplatný 30minutový hovor",
+    "unsure": "Nevíte, kde začít?",
+    "askLink": "Rezervujte si bezplatný 30minutový hovor",
     "inquiry": "Dobrý den, rád/a bych se dozvěděl/a více o Cestě iniciace."
   },
   "Header": {
+    "freeCall": "Rezervovat hovor zdarma",
     "activationsGroup": "Aktivace a iniciace",
-    "healingGroup": "Léčebná sezení",
     "healingWorkshopsGroup": "Léčení a workshopy",
-    "workshopsGroup": "Workshopy",
-    "aboutGroup": "O nás",
-    "beginJourney": "Začněte svou cestu",
     "nav": {
+      "healing": "Léčení",
+      "classes": "Kurzy",
+      "path": "Cesta",
       "mission": "Naše poslání",
       "packages": "Balíčky",
       "healingPackages": "Léčebné balíčky",
@@ -57,7 +57,7 @@
     }
   },
   "Footer": {
-    "tagline": "Léčení, iniciace a výcvik v linii krále Šalomouna s průvodci Radu a Dianou Coman v Praze.",
+    "tagline": "Léčení, iniciace a výcvik v linii King Salomon s Dianou a Raduem Comanovými, certifikovanými učiteli a léčiteli v Praze.",
     "location": "Praha, Česká republika",
     "auraHealing": "Léčení aury",
     "contact": "Kontakt",
@@ -90,30 +90,19 @@
     "seeFullCalendar": "Zobrazit celý kalendář"
   },
   "CalendarWidget": {
-    "eyebrow": "V Praze",
-    "heading": "Tento týden v Praze",
-    "headingNext": "Brzy v Praze",
-    "body": "{count, plural, one {Tento týden se děje jedna krásná věc. Přijďte mezi nás!} few {Tento týden se dějí # krásné věci. Vyberte si a přijďte!} other {Tento týden se děje # krásných věcí. Vyberte si a přijďte!}}",
-    "bodyNext": "Tento týden je u nás klid, tak tady je, co přijde dál. Poznamenejte si datum!",
-    "bodyAll": "Tady je vše, co se chystá. Projděte si to, vyberte si a přijďte!",
-    "prev": "Předchozí akce",
-    "next": "Další akce",
-    "weekLabel": "Příštích sedm dní",
-    "today": "Dnes",
-    "vibe": {
-      "Activation": "Probuďte dary, se kterými jste se narodili",
-      "Initiation": "Projděte dveřmi do nové kapitoly",
-      "Workshop": "Naučte se něco úžasného v malé, přátelské skupině",
-      "Community": "Čaj, dobrá společnost a klidný večer spolu"
-    },
-    "join": "Přijďte",
+    "joinUs": "Přidejte se k nám v Praze",
+    "invitation": "Ať už děláte první kroky, nebo prohlubujete svou praxi, rádi vás přivítáme na některém z našich kurzů nebo komunitních setkání.",
+    "appointments": "Kurzy vedeme v angličtině v pražských Vršovicích. Termín individuálního léčení si můžete domluvit předem.",
+    "reserve": "Rezervovat místo",
+    "initiation": "Dvoudenní iniciace",
     "empty": "Nové termíny jsou na cestě. Podívejte se do kalendáře nebo nám napište!",
-    "button": "Celý kalendář",
-    "footnote": "Nevíte, co je pro vás? Zeptejte se, otázky máme rádi."
+    "button": "Celý kalendář"
   },
   "Facts": {
-    "intro": "Zajímá vás, kam vás tato cesta může zavést? Tady je, co našli druzí.",
-    "heading": "Odkaz, který mluví sám za sebe",
+    "intro": "Hledající, umělci, filozofové a vědci odedávna zkoumali souvislosti mezi tajemstvími vesmíru a tajemstvími vlastního nitra.",
+    "tradition": "Modern Mystery School navazuje na tradici duchovní iniciace v linii King Salomon a zpřístupňuje vám toto starobylé učení i dnes.",
+    "heading": "Kráčíte ve vznešené společnosti",
+    "hall": "Projděte se síní zasvěcenců",
     "stats": [
       {
         "number": "3000+",
@@ -124,24 +113,27 @@
         "label": "Zemí po celém světě"
       },
       {
-        "number": "44 000+",
-        "label": "Zasvěcenců po celém světě"
+        "number": "Desítky tisíc",
+        "label": "členů po celém světě"
       }
     ],
-    "videosHeading": "Sledujte cestu našich studentů a učitelů",
-    "wallOfLove": "Zeď lásky",
+    "found": "Co u nás lidé našli",
+    "documentary": "Dokumentární film Modern Mystery School:",
+    "empowermentFilm": "Žít naplno ve své síle",
+    "purposeFilm": "Cesta k životnímu poslání",
+    "wallOfLove": "Přečtěte si více na Zdi lásky",
     "testimonials": [
       {
         "quote": "Iniciační obřad předčil mou představivost. Cítila jsem se opravdu vítaná a mám pocit, že jsem našla komunitu, do které jsem nesmírně ráda patřím.",
-        "author": "Maria z České republiky"
+        "author": "Maria, Česká republika"
       },
       {
         "quote": "Radu mi neříkal, co mám a co nemám dělat. Skutečně mi pomáhá slyšet mou vlastní pravdu, mou vlastní jasnost.",
-        "author": "Ana z České republiky"
+        "author": "Ana, Česká republika"
       },
       {
         "quote": "Přišla jsem hledat odpovědi a našla jsem zcela novou dimenzi života. Nástroje, které jsem získala, předčily vše, co jsem si dokázala představit.",
-        "author": "Sophie z Kanady"
+        "author": "Sophie, Kanada"
       }
     ]
   },
@@ -169,35 +161,36 @@
     ]
   },
   "Teaser": {
-    "eyebrow": "Cesta, ne rychlé řešení",
-    "heading": "Skutečná změna vlastním tempem",
-    "body1": "Cesta iniciace se odvíjí během měsíců, ne za jeden víkend. Učíte se praktické nástroje, používáte je v každodenním životě a rostete krok za krokem, s námi a s vřelou komunitou po boku.",
-    "body2": "Nemusíte být výjimeční ani mít všechno vyřešené. Pokud jste <emphasis>zvědaví a ochotní cvičit</emphasis>, jste připraveni začít.",
-    "expectedHeading": "Vše, co si s sebou vezměte",
+    "eyebrow": "Co můžete očekávat",
+    "heading": "Duchovní cesta pro každý den",
+    "body1": "Iniciace je začátek. Otevírá se před vámi cesta, na které poznáváte sami sebe, objevujete svůj potenciál a učíte se vědomě utvářet život, jaký chcete žít.",
+    "body2": "Učení je praktické. Jeho smysl poznáte na vlastní kůži, když ho začnete uplatňovat v každodenním životě. Časem si možná všimnete, že jinak reagujete na náročné situace, mění se vaše vztahy s ostatními a rozhodujete se víc v souladu s tím, kým jste.",
+    "body3": "Nepotřebujete žádné předchozí zkušenosti s duchovní praxí. Stačí chuť poznat sami sebe o něco lépe.",
+    "expectedHeading": "Na čem záleží",
     "expectations": [
       {
         "title": "Zvědavost",
-        "description": "Otevřenou mysl a chuť vidět věci nově."
+        "description": "Odvaha zpochybnit to, co už víte, a prozkoumat, co leží za hranicemi vašeho poznání."
       },
       {
-        "title": "Trochu praxe",
-        "description": "Pár minut denně s nástroji, které se naučíte. Právě tam se děje změna."
+        "title": "Každodenní praxe",
+        "description": "Každý den si vyhradit chvíli na to, abyste si vyzkoušeli, co se učíte, a sami poznali, co vám to přináší."
       },
       {
-        "title": "Ochotu růst",
-        "description": "Přání lépe porozumět sobě a vzít život do svých rukou."
+        "title": "Ochota růst",
+        "description": "Ochota podívat se do svého nitra, překonat staré vzorce chování a převzít odpovědnost za vlastní život."
       },
       {
-        "title": "Laskavé srdce",
-        "description": "Radost ze sdílení toho, čím se stáváte, s lidmi kolem vás."
+        "title": "Otevřené srdce",
+        "description": "Touha ukázat světu víc z toho, kým skutečně jste, a měnit životy druhých k lepšímu."
       }
-    ],
-    "expectedClosing": "Je to vaše cesta a nikdy po ní nepůjdete sami: jsme tu, abychom vás vedli, a komunita je tu, aby vám fandila."
+    ]
   },
   "CTA": {
-    "eyebrow": "Vaše pozvání",
-    "heading": "Jste připraveni vykročit na cestu?",
-    "body": "Dveře jsou otevřené, ale jen vy se můžete rozhodnout jimi projít. Pokud cítíte volání, začněme od začátku: Life Activation.",
+    "heading": "Síla ve vás už čekala dost dlouho.",
+    "invitation": "Pojďme si promluvit o tom, jak ji probudit.",
+    "body": "Během bezplatného 30minutového hovoru si vyslechneme, co právě prožíváte, odpovíme na vaše otázky a společně prozkoumáme, co by vám mohlo nejvíc pomoci. Bez nátlaku a bez závazků.",
+    "message": "Napište nám na WhatsApp",
     "bookLifeActivation": "Rezervovat Life Activation"
   },
   "Guide": {
@@ -212,34 +205,10 @@
     "dianaBody3": "Společně se svým manželem Radu vede, učí a léčí ty, kdo si přejí jít po této cestě také, a pomáhá budovat pražskou komunitu — a předává tyto starobylé, transformační praktiky, aby pomohla druhým překlenout propast mezi teorií a realitou, od prosté zvědavosti až po hluboké osobní mistrovství.",
     "dianaQuote": "Je rozdíl mezi tím, slyšet, že něco je možné, a zažít to na vlastní kůži. To druhé mění vše."
   },
-  "Classes": {
-    "eyebrow": "Učte se s námi",
-    "heading": "Kurzy v Praze",
-    "intro": "Malé, přátelské skupiny, kde se naučíte skutečné nástroje pro každodenní život. Většina lidí začíná s Life Activation.",
-    "items": [
-      {
-        "description": "Individuální sezení, které probudí dary, se kterými jste se narodili. Mnoho lidí se potom cítí lehčí, jasnější a víc sami sebou. Je to první krok na cestě.",
-        "tag": "Začněte tady",
-        "meta": "Asi 2 hodiny · individuálně · osobně v Praze"
-      },
-      {
-        "description": "Dva dny v malé skupině, kde se naučíte čistit a chránit svou energii, rozpoznat vzorce, které řídí váš život, a změnit je, a vytvořit si doma posvátný prostor.",
-        "tag": "Iniciace",
-        "meta": "2 dny · malá skupina · osobně v Praze"
-      },
-      {
-        "title": "Celý kalendář",
-        "description": "Posvátná geometrie, astrální cestování, rozhovor s vaším vyšším já a další. Praktické kurzy, do kterých se můžete zapojit krok za krokem, vlastním tempem.",
-        "tag": "Učte se dál",
-        "meta": "Půldenní a víkendové kurzy · malé skupiny"
-      }
-    ],
-    "learnMore": "Zjistit více"
-  },
   "LookingFor": {
     "eyebrow": "Možná potřebujete právě tohle",
     "heading": "Co hledáte?",
-    "intro": "Klepněte na to, co pro vás teď platí, a ukážeme vám, kde je dobré začít.",
+    "intro": "Začněte tam, kde právě jste. Vyberte si, co vás oslovuje, a my vám navrhneme první krok.",
     "tryLabel": "Zkuste",
     "tiles": {
       "stressed": {
@@ -255,49 +224,99 @@
         "try": "Léčení negativních návyků"
       },
       "body": {
-        "feel": "Moje tělo potřebuje úlevu a uzdravení",
+        "feel": "Chci se ve svém těle cítit lépe",
         "try": "Ensofic Reiki"
       },
       "missing": {
-        "feel": "Mám pocit, že mi něco chybí",
+        "feel": "Mám pocit, že ztrácím kontakt se sebou",
         "try": "Hermetický návrat duše"
       },
       "gifts": {
-        "feel": "Chci objevit své dary",
+        "feel": "Chci objevit svůj potenciál",
         "try": "Life Activation"
       },
       "learn": {
-        "feel": "Tohle jsem se vždycky chtěl/a naučit",
+        "feel": "Chci poznat svou duchovní stránku",
         "try": "Empower Thyself"
       },
       "people": {
-        "feel": "Rád/a bych poznal/a laskavé, podobně smýšlející lidi",
+        "feel": "Hledám komunitu",
         "try": "Komunitní večery"
       }
     },
     "unsure": "Pořád si nejste jistí?",
     "unsureLink": "Rezervujte si bezplatný 30minutový hovor a pomůžeme vám vybrat."
   },
+  "WaysToBegin": {
+    "heading": "Kde začít",
+    "intro": "Každému vyhovuje jiný první krok. Možná vás láká individuální léčení, zajímá vás konkrétní učení nebo chcete prozkoumat cestu iniciace.",
+    "start": "Tady začíná většina lidí",
+    "activationAlt": "Zářící vlákna DNA",
+    "activationBody": "Možná ještě ani netušíte, co všechno v sobě máte. Life Activation je starobylá duchovní praxe, jejímž cílem je probudit vaše vrozené dary a pomoci vám znovu se spojit s vlastním potenciálem.",
+    "activationMeta": "Individuální sezení s Raduem nebo Dianou, přibližně 2 hodiny.",
+    "readMore": "Přečíst více",
+    "appointment": "Po domluvě",
+    "from": "Od {price}",
+    "twoDays": "Dvoudenní iniciace",
+    "healing": {
+      "title": "Léčebná sezení",
+      "alt": "Léčivé krystaly na tmavém stole",
+      "body": "Individuální energetické léčení těla, mysli i duše, osobně nebo na dálku."
+    },
+    "intuition": {
+      "alt": "Zářící světelná spirála",
+      "body": "Jasnější rozhodování, lepší odhad na lidi a větší důvěra v sebe sama."
+    },
+    "astral": {
+      "alt": "Mléčná dráha nad tmavou krajinou",
+      "body": "Umění a věda o cestování za hranice fyzického těla."
+    },
+    "initiation": {
+      "alt": "Iniciační oltář zahalený do červené látky",
+      "body": "Dvoudenní iniciace do linie King Salomon."
+    },
+    "effectsHeading": "Co lidé často prožívají",
+    "effects": ["Pocit lehkosti", "Jasnější mysl", "Hluboký vnitřní klid", "Návrat k sobě"],
+    "effectsNote": "To jsou některé z prožitků, o které se s námi lidé dělí. Vy můžete objevit něco zcela vlastního."
+  },
+  "InitiateInvite": {
+    "heading": "Léčitel a bojovník",
+    "intro": "V každém z nás žije léčitel i bojovník. Jeden nás učí soucitu, druhý odvaze. Společně tvoří základ cesty iniciace v linii King Salomon.",
+    "healer": "Cesta léčitele",
+    "healerBody": "Učíte se porozumět sami sobě, uzdravit to, co vás brzdí, a rozvíjet soucit i schopnost podporovat druhé na jejich cestě.",
+    "center": "kým skutečně jste",
+    "warrior": "Cesta bojovníka",
+    "warriorBody": "Rozvíjíte sílu, sebekázeň a schopnost rozlišovat, abyste dokázali ovládnout sami sebe, stát si za tím, čemu věříte, a vědomě určovat směr svého života.",
+    "begin": "Obě cesty začínají s Empower Thyself",
+    "description": "Dva dny plné starobylého učení, praktických nástrojů a duchovní iniciace. Příležitost vědoměji a aktivněji se podílet na vlastním rozvoji.",
+    "included": "V ceně programu Empower Thyself je i individuální sezení Life Activation před iniciací.",
+    "dates": "Zobrazit nejbližší termíny",
+    "more": "Jak cesta funguje"
+  },
   "Welcome": {
-    "heading": "Ahoj, jsme Diana a Radu",
-    "body": "Přivítáme vás osobně v Praze, uděláme si čas vás vyslechnout a provedeme vás každým krokem. Ať přijdete na léčení, na kurz nebo na klidný večer s komunitou, nebudete na to sami.",
+    "heading": "Jsme Diana a Radu",
+    "dianaAlt": "Usměvavá Diana Coman",
+    "raduAlt": "Usměvavý Radu Coman",
+    "body1": "Než jsme se stali učiteli a léčiteli, sami jsme hledali svou cestu. Víme, jaké to je, když tušíte, že život nabízí něco víc, ale nevíte přesně, kde začít.",
+    "body2": "Dnes vám tady v Praze předáváme učení a praktiky, které nám změnily život. Jsme tu, abychom vám naslouchali, podělili se s vámi o své zkušenosti a podpořili vás v objevování toho, co je pro vás možné.",
+    "certified": "Oba jsme certifikovaní učitelé a léčitelé Modern Mystery School a každý rok se dál vzděláváme, abychom si certifikaci udrželi.",
+    "collapse": "Skrýt medailonky",
     "link": "Poznejte nás"
   },
   "FAQ": {
-    "eyebrow": "Než začnete",
-    "heading": "Často kladené otázky",
+    "heading": "Odpovědi na vaše otázky",
     "items": [
       {
         "q": "Jsem v tomhle nový/á — kde mám začít?",
         "a": "Začněte s Life Activation — jemným, zásadním vstupním bodem, který nevyžaduje žádné předchozí znalosti ani duchovní zkušenosti. Pokud chcete nejprve poradit, ozvěte se na WhatsApp a Radu nebo Diana vám pomohou najít správný první krok."
       },
       {
-        "q": "Co je Modern Mystery School a linie krále Šalomouna?",
-        "a": "Duchovní linie sahající více než 3 000 let zpět, předávaná z ruky do ruky prostřednictvím zasvěcení, nikoli psanou formou — nejde o nic, co vzniklo přes noc, ale o systém předávaný neporušený z učitele na žáka, zdokonalovaný po mnoho generací."
+        "q": "Co je Modern Mystery School?",
+        "a": "Modern Mystery School je mezinárodní škola duchovního rozvoje v linii King Salomon. Její učení a praktiky se prostřednictvím výcviku a iniciace předávají přímo z učitele na žáka. Tradice tak zůstává živá po celé generace."
       },
       {
         "q": "Musím něčemu konkrétnímu věřit, aby to fungovalo?",
-        "a": "Ne. Klidně si přineste své pochybnosti — většina lidí, kteří se vydali na tuto cestu, je na začátku měla také. Nepotřebujete žádný konkrétní systém víry, jen ochotu přijít, přijímat s otevřenou myslí a odvést práci, která je vám předložena, abyste na vlastní kůži zažili proměnu."
+        "a": "Ne. Klidně přijďte i s pochybnostmi. Nepotřebujete žádné konkrétní vyznání, jen ochotu přijít, přijímat s otevřenou myslí a věnovat se tomu, co vám ukážeme."
       },
       {
         "q": "Čím se to liší od terapie nebo koučování?",
@@ -305,7 +324,19 @@
       },
       {
         "q": "Jak poznám, které sezení je pro mě to pravé?",
-        "a": "Ozvěte se na WhatsApp a stručně popište, co právě prožíváte — Radu a Diana vás provedou k pochopení toho, co vám ve vaší aktuální situaci přinese největší prospěch."
+        "a": "Napište nám na WhatsApp a stručně popište, co právě prožíváte. Radu a Diana vám pomohou zjistit, co vám v současné situaci nejvíc prospěje."
+      },
+      {
+        "q": "Kde probíhají sezení a kurzy?",
+        "a": "Kurzy a osobní sezení probíhají v pražských Vršovicích, v Praze 10. Některá léčení nabízíme i na dálku. Možnosti najdete na stránce konkrétního sezení."
+      },
+      {
+        "q": "Musím umět anglicky?",
+        "a": "Kurzy a workshopy vedeme v angličtině. Při většině individuálních léčení se mluví jen velmi málo, takže můžete přijít, i když anglicky neumíte. Pokud váháte, napište nám před rezervací."
+      },
+      {
+        "q": "Mohu přijít na léčení, i když se nechci vydat cestou iniciace?",
+        "a": "Ano. Můžete si objednat léčení bez závazku podstoupit iniciaci nebo pokračovat ve výcviku. Pokud se na konkrétní sezení potřebujete připravit, dozvíte se to na jeho stránce."
       }
     ]
   },
@@ -332,7 +363,7 @@
   "HallOfInitiates": {
     "eyebrow": "Síň zasvěcenců",
     "heading": "Kráčíte ve <emphasis>vznešené společnosti</emphasis>",
-    "intro": "Králové a královny, umělci a vědci byli zasvěceni na téže cestě — mezi nimi Leonardo da Vinci, Nikola Tesla, Isaac Newton. Jejich portréty zde visí jako svědkové.",
+    "intro": "Modern Mystery School řadí mezi zasvěcence své tradice také umělce, vědce a filozofy. Zde jsou některé z osobností, které škola připomíná, od Leonarda da Vinci po Isaaca Newtona a Nikolu Teslu.",
     "initiates": [
       { "name": "Hermés Trismegistos", "role": "Otec hermetické moudrosti" },
       { "name": "Hatšepsut", "role": "Faraonka, která stavěla chrámy" },
@@ -362,20 +393,19 @@
       { "role": "Frekvence a světlo" },
       { "role": "Architekt ducha" }
     ],
-    "closing": "Co kdybyste mohli získat přístup k <emphasis>úplně stejné</emphasis> cestě, nástrojům a síle, jaké měli oni — jaký by byl váš odkaz?",
+    "closing": "Jaký <emphasis>odkaz</emphasis> byste po sobě chtěli zanechat, když objevujete své vlastní dary?",
     "portraitsCredit": "Portréty: historická umělecká díla a fotografie, Wikimedia Commons."
   },
   "Newsletter": {
-    "eyebrow": "Dopisy z cesty",
-    "heading": "Přihlaste se k odběru newsletteru",
-    "intro": "Týdenní dopisy o iniciaci, posvátné geometrii a práci s duší. Obsahují také odkazy na bezplatné vedené meditace a Chi Do.",
-    "placeholder": "Váš e-mail",
+    "heading": "Zůstaňme v kontaktu.",
+    "intro": "Trocha inspirace pro vaši duchovní cestu přímo do e-mailové schránky. Objevujte starobylou moudrost, praktické učení a vedené meditace, které můžete začlenit do každodenního života.",
+    "emailLabel": "Váš e-mail",
     "submitting": "Odesílání...",
     "subscribe": "Odebírat",
     "errorEmpty": "Zadejte prosím svou e-mailovou adresu.",
     "success": "Děkujeme — vaše žádost o odběr byla přijata.",
     "errorGeneric": "Něco se pokazilo. Zkuste to prosím znovu nebo nás kontaktujte přímo.",
-    "footnote": "Žádný šum. Odhlásit se můžete kdykoli."
+    "footnote": "Z odběru se můžete kdykoli odhlásit."
   },
   "LifeActivation": {
     "heroEyebrow": "Modern Mystery School · Linie krále Šalomouna",
@@ -2714,42 +2744,6 @@
     "duration": "1,5 hodiny",
     "bookingNote": "Max Meditation probíhá v Praze každé dva týdny na našem setkání Meditační večer. Místo si rezervujte na stránce Komunita, nebo se nám ozvěte s jakýmikoli otázkami.",
     "inquiry": "Ahoj, rád(a) bych se dozvěděl(a) více o Max Meditation."
-  },
-  "HealingsWidget": {
-    "eyebrow": "Individuální léčení v Praze",
-    "heading": "Hledáte léčení pro sebe nebo pro někoho blízkého?",
-    "body": "Stres, tíha, staré vzorce, tělo nebo srdce, které potřebuje úlevu — ať nesete cokoli, nemusíte to nést sami. Každé sezení je osobní, v bezpečném a laskavém prostoru, a mnozí odcházejí lehčí, jasnější a znovu více sami sebou.",
-    "perks": [
-      "Individuální, osobní sezení",
-      "Osobně v Praze nebo na dálku",
-      "Nevíte, které vybrat? Pomůžeme vám"
-    ],
-    "button": "Prozkoumat všechna léčení",
-    "askButton": "Pomozte mi vybrat",
-    "inquiry": "Dobrý den, hledám léčení a rád/a bych pomohl/a s výběrem toho pravého pro mě."
-  },
-  "FirstSteps": {
-    "eyebrow": "Kde začít",
-    "heading": "Váš první krok na cestě",
-    "intro": "Nemusíte se hned zavázat ke všemu. Cesta se odvíjí krok za krokem a každý krok je celistvý sám o sobě.",
-    "startHere": "Začněte zde",
-    "learnMore": "Zjistit více",
-    "step1": {
-      "meta": "Individuálně · asi 2 hodiny · osobně v Praze",
-      "body": "Individuální sezení s Radu nebo Dianou, kteří jsou oba certifikovanými praktiky Life Activation a každý rok obnovují svou certifikaci. Probouzí dary již zakódované ve vaší DNA: pohodlně sedíte a stojíte, zatímco je vaše energie očištěna a vyvážena, poté je aktivováno 22 z 24 vláken vaší fyzické a duchovní DNA a následuje krátké čtení. Nic nemusíte připravovat: jednoduše přijímáte.",
-      "feel": "Lidé poté často pociťují teplo, emoce, hluboké uvolnění nebo novou jasnost a aktivace se dále rozvíjí během následujících jednoho až tří měsíců."
-    },
-    "step2": {
-      "meta": "Dvoudenní iniciace · v Praze",
-      "body": "Pro chvíli, kdy jste připraveni jít hlouběji. Během dvou dnů obdržíte učení, praktické nástroje a posvátný iniciační obřad, díky nimž se stanete Zasvěcencem v linii krále Šalomouna, se vším, co potřebujete, abyste se mohli dál proměňovat sami."
-    },
-    "step3": {
-      "title": "Pokračujte s",
-      "meta": "Výcvik léčitelů · kurzy · komunita",
-      "body": "Odtud je cesta na vás: staňte se certifikovaným léčitelem v tradici Modern Mystery School prostřednictvím Healers Academy, studujte workshopy jako Sacred Geometry a astrální cestování a rosťte s vřelou komunitou v Praze, která jde touto cestou s vámi.",
-      "link": "Zobrazit nadcházející kurzy"
-    },
-    "askLink": "Nevíte, který krok je pro vás ten pravý? Rezervujte si bezplatný 30minutový hovor"
   },
   "ShamanicAuraClearing": {
     "heroEyebrow": "Čištění aury",

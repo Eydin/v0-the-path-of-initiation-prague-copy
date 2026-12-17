@@ -29,8 +29,8 @@ export function waLink(text: string) {
 const ShellArt = createContext<{ bg: string; position: string } | null>(null)
 
 // ── Page shell: fixed dark-veiled painting background + header/footer ─────
-// `cream` (the default, site-wide) gives the page the homepage look: the .home-cream
-// colours (see globals.css), a light veil over the painting, the starry header/footer,
+// `cream` (the default, site-wide) gives the page the .home-cream
+// colours (see globals.css), a light veil over the painting, the starry footer,
 // and the booking boxes in the gift voucher's espresso brown with a double gold frame
 // (.boxes-espresso). `cream={false}` keeps the original dark look; `veil={false}` shows
 // the painting at full strength behind the cream page.
@@ -52,7 +52,7 @@ export function ModalityShell({
       // isolate: the fixed painting (-z-10) stays above this wrapper's cream background
       <div className="home-cream boxes-espresso isolate overflow-x-hidden">
         <Header />
-        <main id="main-content" tabIndex={-1} className="relative min-h-screen pt-20">
+        <main id="main-content" tabIndex={-1} className="relative min-h-screen pt-(--header-height)">
           <div className="fixed inset-0 -z-10 overflow-hidden">
             <Image
               src={`/images/art/${bg}`}
@@ -78,7 +78,7 @@ export function ModalityShell({
   return (
     <>
       <Header />
-      <main id="main-content" tabIndex={-1} className="relative min-h-screen pt-20">
+      <main id="main-content" tabIndex={-1} className="relative min-h-screen pt-(--header-height)">
         {/* Fixed cinematic painting with a slow Ken Burns drift.
             Uses position:fixed + transform instead of background-attachment:fixed,
             which is broken on iOS Safari. */}

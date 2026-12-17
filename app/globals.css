@@ -84,8 +84,75 @@
     overflow-wrap: anywhere;
   }
   :where(main, footer) :where([id], a, button, input, select, textarea, [tabindex]) {
-    scroll-margin-block: 6rem;
+    scroll-margin-block: max(6rem, var(--header-height));
   }
+}
+
+/* The fixed header uses a second row below tablet width and two rows of links on very narrow screens. */
+:root { --header-height: 6rem; }
+@media (width < 20rem) { :root { --header-height: 6.5rem; } }
+@media (width < 19rem) { :root { --header-height: 11.25rem; } }
+@media (width >= 48rem) { :root { --header-height: 5rem; } }
+@media (width >= 64rem) { :root { --header-height: 5.5rem; } }
+
+@layer components {
+  .alchemy-home,
+  .alchemy-header {
+    --gold: #e7c667;
+    --gutter: clamp(1.125rem, 4vw, 2rem);
+    font-family: var(--font-mulish), sans-serif;
+    line-height: normal;
+  }
+
+  @media (max-width: 18rem) {
+    .alchemy-home, .alchemy-header { --gutter: 0.75rem; }
+  }
+
+  .alchemy-header {
+    --menu-height: calc(100dvh - var(--header-height) - 1.25rem);
+    --muted-foreground: #f3e7d2;
+    --primary: var(--gold);
+    --primary-foreground: #2a190e;
+    --border: #ffffff47;
+    --background: #2a190e;
+    color: #fbf6ee;
+    background-image: linear-gradient(#1e120a99, #1e120a59 55%, transparent);
+  }
+
+  .alchemy-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    transition: opacity 250ms ease;
+    background:
+      linear-gradient(90deg, transparent, var(--gold) 46%, transparent) bottom / 100% 1px no-repeat,
+      radial-gradient(ellipse 44% 170% at 46% 125%, #c28b3285, transparent 78%),
+      linear-gradient(112deg, #1c100af5, #3a2314ed 36%, #2a190eee 66%, #190e08f5),
+      var(--background);
+  }
+
+  .alchemy-wrap {
+    max-width: 84rem;
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+
+  .alchemy-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 44px;
+    padding: 15px 24px;
+    border-radius: 999px;
+    background: var(--gold);
+    color: #2a190e;
+    text-align: center;
+    font-weight: 700;
+    transition: background-color 180ms;
+  }
+
+  .alchemy-button:hover { background: #f5da88; }
 }
 
 html {
@@ -118,9 +185,7 @@ a[data-cal-link] svg {
   box-shadow: 0 0 0 6px #171122;
 }
 
-.scroll-reveal:focus-within,
-.hero-copy:focus-within > *,
-header:focus-within {
+.scroll-reveal:focus-within {
   opacity: 1 !important;
 }
 
@@ -177,34 +242,7 @@ header:focus-within {
   will-change: transform;
 }
 
-/* ───────── Magnum Opus backdrop — one continuous gradient for the whole
-   homepage, instead of each section re-declaring its own wash (which used
-   to reset at every section boundary and cause visible seams). A single
-   quiet color drift from void to completion as the page is scrolled:
-   nigredo (introduction) → albedo (teachings) → citrinitas (awakening) →
-   rubedo (culmination). Mounted once behind <main> — see app/[locale]/page.tsx.
-   Percentages are relative to <main>'s own rendered height, so this scales
-   correctly regardless of actual content height. */
-.magnum-opus-gradient {
-  background: linear-gradient(
-    to bottom,
-    rgba(10, 12, 20, 0.7) 0%,
-    rgba(10, 12, 20, 0.35) 8%,
-    rgba(201, 205, 214, 0.16) 16%,
-    rgba(201, 205, 214, 0.1) 24%,
-    rgba(212, 175, 55, 0.22) 34%,
-    rgba(212, 175, 55, 0.22) 68%,
-    rgba(212, 175, 55, 0.1) 78%,
-    rgba(139, 42, 30, 0.32) 88%,
-    rgba(139, 42, 30, 0.32) 100%
-  );
-}
-
-/* ───────── Cream homepage — re-themes the home page only. Every colour in the
-   app comes from the CSS variables above (via Tailwind's @theme inline), so
-   redefining them on the page wrapper flips the whole page: cream background,
-   dark-brown text, and a darker gold for text/buttons so it stays readable on
-   a light ground. Other pages keep the dark theme. */
+/* Cream theme for interior pages and the homepage's expanded sections. */
 .home-cream {
   --background: #f5efe0;
   --foreground: #2a2118;
@@ -261,90 +299,6 @@ header:focus-within {
   outline-offset: -9px;
 }
 
-/* Espresso button (home hero "Learn & Grow"): the same brown gradient and warm glow as the
-   espresso boxes, so it carries the same weight as the gold button beside it. */
-.btn-espresso {
-  background-color: #1d120c;
-  background-image:
-    radial-gradient(ellipse 120% 220% at 30% 0%, rgba(110, 66, 36, 0.95) 0%, rgba(92, 54, 30, 0.55) 45%, rgba(92, 54, 30, 0) 90%),
-    linear-gradient(160deg, #2c1a10 0%, #1d120c 60%, #140c08 100%);
-  color: #f5efe0;
-  border-color: rgba(214, 178, 108, 0.75);
-  box-shadow: inset 0 0 0 1px rgba(214, 178, 108, 0.18);
-}
-.btn-espresso:hover {
-  background-color: #2c1a10;
-  background-image:
-    radial-gradient(ellipse 120% 220% at 30% 0%, rgba(138, 84, 46, 0.95) 0%, rgba(120, 72, 40, 0.6) 45%, rgba(120, 72, 40, 0) 90%),
-    linear-gradient(160deg, #3a2416 0%, #2c1a10 55%, #1d120c 100%);
-}
-
-/* FAQ box: dark green instead of burgundy (same cream-on-dark text colours as the other boxes). */
-.home-cream .home-box.home-box-green {
-  background-color: #12372a;
-  --background: #0b2419;
-}
-
-/* Calendar box: the starry Empower Thyself artwork (same image as that card at the
-   bottom of the page) instead of plain burgundy, under a dark veil so the cream text stays
-   readable. It is alive: the sky drifts and zooms very slowly, and a scatter of stars
-   twinkles. Both layers sit behind the content (negative z-index inside an isolated box). */
-.home-cream .home-box-stars {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-}
-.home-cream .home-box-stars::before {
-  content: "";
-  position: absolute;
-  inset: -10%;
-  z-index: -2;
-  background-image:
-    linear-gradient(rgba(8, 10, 28, 0.5), rgba(8, 10, 28, 0.62)),
-    url("/images/empower-thyself-bg.jpg");
-  background-size: cover;
-  background-position: center;
-  animation: stars-drift 45s ease-in-out infinite alternate;
-  will-change: transform;
-}
-.home-cream .home-box-stars::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-image:
-    radial-gradient(1.6px 1.6px at 7% 18%, #fff, transparent),
-    radial-gradient(1.2px 1.2px at 15% 62%, #fff, transparent),
-    radial-gradient(2px 2px at 23% 34%, #fff, transparent),
-    radial-gradient(1.2px 1.2px at 31% 82%, #fff, transparent),
-    radial-gradient(1.6px 1.6px at 42% 12%, #fff, transparent),
-    radial-gradient(1.2px 1.2px at 51% 48%, #fff, transparent),
-    radial-gradient(2px 2px at 58% 86%, #fff, transparent),
-    radial-gradient(1.4px 1.4px at 66% 26%, #fff, transparent),
-    radial-gradient(1.2px 1.2px at 74% 70%, #fff, transparent),
-    radial-gradient(1.8px 1.8px at 83% 14%, #fff, transparent),
-    radial-gradient(1.2px 1.2px at 90% 54%, #fff, transparent),
-    radial-gradient(1.6px 1.6px at 95% 88%, #fff, transparent),
-    radial-gradient(1.2px 1.2px at 38% 66%, #fff, transparent),
-    radial-gradient(1.4px 1.4px at 78% 42%, #fff, transparent);
-  animation: stars-twinkle 4.5s ease-in-out infinite alternate;
-}
-@keyframes stars-drift {
-  from { transform: scale(1.04) translate3d(-2.5%, -1.5%, 0); }
-  to   { transform: scale(1.16) translate3d(2.5%, 1.5%, 0); }
-}
-@keyframes stars-twinkle {
-  from { opacity: 0.25; }
-  to   { opacity: 0.95; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .home-cream .home-box-stars::before,
-  .home-cream .home-box-stars::after {
-    animation: none;
-  }
-}
-
 /* "What is expected of you" box: Friedrich's Wanderer above the Sea of Fog under a deep
    burgundy veil with a soft gold glow at the top, so the cream text stays readable. The fog
    drifts very slowly. The image sits behind the content (negative z-index inside an isolated box). */
@@ -375,123 +329,6 @@ header:focus-within {
   .home-cream .home-box-wanderer::before {
     animation: none;
   }
-}
-
-/* Shooting stars over the calendar box: two streaks on different cycles (13s / 19s) that each
-   cross the box in about a second and then stay hidden, so one falls only once in a while. */
-.home-cream .shooting-star {
-  position: absolute;
-  z-index: 5;
-  width: 130px;
-  height: 2px;
-  border-radius: 999px;
-  pointer-events: none;
-  opacity: 0;
-  background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.95));
-  filter: drop-shadow(0 0 6px rgba(190, 220, 255, 0.95));
-  transform: rotate(160deg);
-}
-.home-cream .shooting-star::after {
-  content: "";
-  position: absolute;
-  right: -2px;
-  top: 50%;
-  width: 5px;
-  height: 5px;
-  margin-top: -2.5px;
-  border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 0 10px 3px rgba(190, 220, 255, 0.9);
-}
-.home-cream .shooting-star--a {
-  top: 4%;
-  left: 82%;
-  animation: shoot 13s linear 3s infinite;
-}
-.home-cream .shooting-star--b {
-  top: 6%;
-  left: 98%;
-  width: 100px;
-  animation: shoot 19s linear 10s infinite;
-}
-/* third star: same direction as the others, from the upper middle, on a 23s cycle */
-.home-cream .shooting-star--c {
-  top: 4%;
-  left: 62%;
-  width: 115px;
-  animation: shoot 23s linear 6s infinite;
-}
-@keyframes shoot {
-  0%   { opacity: 0; transform: rotate(160deg) translateX(0); }
-  1.5% { opacity: 1; }
-  7%   { opacity: 1; }
-  9%   { opacity: 0; transform: rotate(160deg) translateX(400px); }
-  100% { opacity: 0; transform: rotate(160deg) translateX(400px); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .home-cream .shooting-star { display: none; }
-}
-
-/* Flickering background stars: two extra scatters of tiny stars, each flickering on its own
-   irregular rhythm (on top of the calendar box's slow ::after twinkle), so the sky shimmers
-   unevenly instead of pulsing as one. */
-.home-cream .stars-flicker {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.95)) drop-shadow(0 0 7px rgba(190, 215, 255, 0.7));
-}
-.home-cream .stars-flicker--a {
-  background-image:
-    radial-gradient(2.8px 2.8px at 4% 40%, #fff, transparent),
-    radial-gradient(3.6px 3.6px at 11% 78%, #ffe9a8, transparent),
-    radial-gradient(2.4px 2.4px at 19% 12%, #fff, transparent),
-    radial-gradient(3.2px 3.2px at 27% 52%, #cfe2ff, transparent),
-    radial-gradient(2.4px 2.4px at 36% 90%, #fff, transparent),
-    radial-gradient(3.6px 3.6px at 47% 28%, #fff, transparent),
-    radial-gradient(2.8px 2.8px at 61% 60%, #ffe9a8, transparent),
-    radial-gradient(2.4px 2.4px at 72% 8%, #fff, transparent),
-    radial-gradient(3.2px 3.2px at 88% 36%, #cfe2ff, transparent),
-    radial-gradient(2.8px 2.8px at 97% 72%, #fff, transparent);
-  animation: star-flicker-a 3.7s ease-in-out infinite;
-}
-.home-cream .stars-flicker--b {
-  background-image:
-    radial-gradient(3.2px 3.2px at 8% 24%, #fff, transparent),
-    radial-gradient(2.4px 2.4px at 14% 58%, #cfe2ff, transparent),
-    radial-gradient(3.6px 3.6px at 22% 92%, #fff, transparent),
-    radial-gradient(2.4px 2.4px at 33% 34%, #ffe9a8, transparent),
-    radial-gradient(3.2px 3.2px at 44% 70%, #fff, transparent),
-    radial-gradient(2.4px 2.4px at 54% 6%, #fff, transparent),
-    radial-gradient(3.6px 3.6px at 66% 84%, #cfe2ff, transparent),
-    radial-gradient(2.8px 2.8px at 78% 46%, #fff, transparent),
-    radial-gradient(2.4px 2.4px at 92% 16%, #ffe9a8, transparent),
-    radial-gradient(3.2px 3.2px at 85% 94%, #fff, transparent);
-  animation: star-flicker-b 5.3s ease-in-out -1.7s infinite;
-}
-@keyframes star-flicker-a {
-  0%, 100% { opacity: 0.95; }
-  7%  { opacity: 0.4; }
-  13% { opacity: 0.85; }
-  21% { opacity: 0.5; }
-  38% { opacity: 1.0; }
-  52% { opacity: 0.35; }
-  66% { opacity: 0.8; }
-  80% { opacity: 0.55; }
-}
-@keyframes star-flicker-b {
-  0%, 100% { opacity: 0.5; }
-  10% { opacity: 1.0; }
-  17% { opacity: 0.6; }
-  30% { opacity: 0.9; }
-  36% { opacity: 0.4; }
-  58% { opacity: 0.95; }
-  64% { opacity: 0.55; }
-  82% { opacity: 0.85; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .home-cream .stars-flicker { animation: none; opacity: 0.6; }
 }
 
 /* Healing box: heart energy. A deep crimson-rose ground with a warm rose light at its heart
@@ -557,9 +394,7 @@ header:focus-within {
   }
 }
 
-/* Site header and footer on the home page: the starry Empower Thyself artwork under a dark veil, with
-   the colours flipped to light-on-dark (cream links, light gold accents; dropdown panels go dark navy). */
-.home-cream > header,
+/* Keep the shared footer's starry artwork, cream links and gold accents. */
 .home-cream > footer {
   background-image:
     linear-gradient(rgba(8, 10, 28, 0.55), rgba(8, 10, 28, 0.7)),
@@ -603,33 +438,7 @@ header:focus-within {
   mask-image: linear-gradient(transparent, black 6rem, black calc(100% - 5rem), transparent);
 }
 
-/* Small cards sitting inside a burgundy box stay cream, with the normal dark-on-cream text. */
-.home-cream .home-box .home-mini-card {
-  background-color: #fbf7ec;
-  --foreground: #2a2118;
-  --muted-foreground: #6b5f50;
-  --primary: #7a5c0f;
-  --primary-foreground: #fffaf0;
-  --gold: #7a5c0f;
-  --gold-light: #96721a;
-  --border: #d9ccb0;
-  --background: #f5efe0;
-  border-color: #d9ccb0;
-  color: var(--foreground);
-}
-
-/* the dark alchemical colour wash would muddy a cream page — keep it as a faint warm tint */
-.home-cream .magnum-opus-gradient {
-  background: linear-gradient(
-    to bottom,
-    rgba(245, 239, 224, 0) 0%,
-    rgba(212, 175, 55, 0.08) 40%,
-    rgba(212, 175, 55, 0.08) 70%,
-    rgba(201, 150, 90, 0.12) 100%
-  );
-}
-
-/* Artwork banners (quote breakers, newsletter): a light wash over the picture plus a soft
+/* Artwork banners (quote breakers): a light wash over the picture plus a soft
    glow right behind the centred text — strong in the middle, clear toward the edges — so the
    painting reads clearly while the text stays legible. */
 .home-cream .image-veil {
@@ -686,16 +495,10 @@ header:focus-within {
   .parallax-layer {
     transform: none !important;
   }
-  .hero-chevron {
-    display: none;
-  }
-  #mobile-navigation {
-    height: auto !important;
-  }
 }
 
 @media (prefers-reduced-motion: reduce), (scripting: none) {
-  header, #mobile-navigation, .scroll-reveal, .hero-copy > * {
+  .scroll-reveal {
     opacity: 1 !important;
     transform: none !important;
   }

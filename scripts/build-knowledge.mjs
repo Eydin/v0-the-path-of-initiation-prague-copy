@@ -97,7 +97,7 @@ function isJunk(t){
   if(/^[),]/.test(t)||/[(=]$/.test(t))return true; // truncated code fragment
   if(/=>|===|!==|\?\?|useTranslations\(|useState\(|\buseRef\b|\.split\(|return \(|t\.rich\(/.test(t))return true; // JS syntax
   if(/^[a-zA-Z][a-zA-Z0-9]*\?:/.test(t))return true; // TS type-annotation fragment like "variant?:"
-  if(/^[a-z][a-zA-Z0-9]*(\.[a-z0-9][a-zA-Z0-9]*){2,}$/.test(t))return true; // dotted i18n key path (3+ segments)
+  if(/^[a-z][a-z0-9]*(\.[a-z0-9]+){2,}$/i.test(t))return true; // includes namespaced keys (Header.nav.astralTravel)
   if(/^[a-z][a-zA-Z0-9]*\d*\.(text|emphasis|attribution|caption|label|description|tag|name|title|heading|meta|body|feel|link)$/i.test(t))return true; // dotted i18n key path (2 segments)
   return false;
 }
@@ -105,6 +105,7 @@ function isJunk(t){
 function extract(src){
   src=src.replace(/\/\*[\s\S]*?\*\//g," ").replace(/(^|[^:])\/\/[^\n]*/g,"$1 "); // strip JS comments (keep `://` in URLs)
   src=src.replace(/^\s*import[^\n]*\n/gm," ").replace(/"use client"/g," ").replace(/'use client'/g," ");
+  src=src.replace(/\bsubsets:\s*\[[^\]]*\]/g," "); // next/font character sets
   src=src.replace(/\bconst\s+\w+Class\s*=\s*"[^"\n]+"/g," "); // shared Tailwind class strings
   src=src.replace(/className=\{`[^`]*`\}/gs," ").replace(/className="[^"]*"/g," ").replace(/className=\{[^}]*\}/gs," ");
   src=src.replace(/\b(src|href|bg|position|style|sizes|alt|viewBox|d|id|rel|target|type|allow|aria-[a-z]+|initial|animate|transition|whileInView|variants|className)=("[^"]*"|\{[^}]*\}|`[^`]*`)/g," ");

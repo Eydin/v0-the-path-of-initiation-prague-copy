@@ -4,35 +4,35 @@
     "mainNavigation": "Navigare principală",
     "menu": "Meniu",
     "changeLanguage": "{code} – Schimbă limba ({language})",
-    "pauseVideo": "Pune pe pauză videoclipul de fundal",
-    "playVideo": "Redă videoclipul de fundal",
+    "pauseAnimation": "Oprește rotirea sigiliului",
+    "playAnimation": "Pornește rotirea sigiliului",
+    "playFilm": "Redă videoclipul „{title}”",
     "gallery": "Fotografii din comunitate",
     "pauseSlideshow": "Pune prezentarea pe pauză",
     "playSlideshow": "Pornește prezentarea",
-    "eventDay": "Eveniment programat",
     "bookingCalendar": "Calendar de rezervări",
     "closeBooking": "Închide calendarul de rezervări",
     "chatMessages": "Mesaje în chat"
   },
   "Hero": {
-    "location": "Praga, Republica Cehă",
-    "titleLine1": "Calea Inițierii:",
-    "titleLine2": "O linie spirituală veche de 3.000 de ani",
-    "subtitle": "Vindecare, meditație și pregătire spirituală în Praga, cu Radu și Diana Coman, profesori certificați ai Modern Mystery School.",
-    "intro": "Timp de mii de ani, școlile misterelor au transmis instrumente practice pentru a te cunoaște pe tine însuți, pentru a-ți vindeca trupul și sufletul și pentru a trăi cu sens: calea pe care au pășit Leonardo da Vinci, Nikola Tesla și Isaac Newton. Astăzi, ea este deschisă oricui simte chemarea.",
+    "metaDescription": "Descoperă vindecarea, Life Activation, atelierele și inițierea spirituală la Praga alături de Diana și Radu Coman, profesori și vindecători certificați de Modern Mystery School.",
+    "eyebrow": "Praga, orașul alchimiștilor",
+    "title": "Alchimia ta interioară începe aici.",
+    "subtitle": "Descoperă mai multe despre tine și despre ce poți realiza. Prin vindecare, învățături străvechi și inițiere spirituală, te ajutăm să îți valorifici potențialul în viața de zi cu zi.",
     "doorHealing": "Caut vindecare",
     "doorLearn": "Vreau să învăț și să cresc",
-    "askLink": "Nu știi de unde să începi? Programează o discuție gratuită de 30 de minute",
+    "unsure": "Nu știi de unde să începi?",
+    "askLink": "Programează o discuție gratuită de 30 de minute",
     "inquiry": "Bună, aș dori să aflu mai multe despre Calea Inițierii."
   },
   "Header": {
+    "freeCall": "Programează o discuție gratuită",
     "activationsGroup": "Activări și inițieri",
-    "healingGroup": "Ședințe de vindecare",
     "healingWorkshopsGroup": "Vindecare și ateliere",
-    "workshopsGroup": "Ateliere",
-    "aboutGroup": "Despre noi",
-    "beginJourney": "Începe-ți călătoria",
     "nav": {
+      "healing": "Vindecare",
+      "classes": "Cursuri",
+      "path": "Calea",
       "mission": "Misiunea noastră",
       "packages": "Pachete",
       "healingPackages": "Pachete de vindecare",
@@ -57,7 +57,7 @@
     }
   },
   "Footer": {
-    "tagline": "Vindecare, inițiere și pregătire în linia regelui Solomon, alături de Ghizii Radu și Diana Coman în Praga.",
+    "tagline": "Vindecare, inițiere și pregătire în linia lui King Salomon, alături de Diana și Radu Coman, profesori și vindecători certificați în Praga.",
     "location": "Praga, Republica Cehă",
     "auraHealing": "Vindecare aurică",
     "contact": "Contact",
@@ -90,30 +90,19 @@
     "seeFullCalendar": "Vezi calendarul complet"
   },
   "CalendarWidget": {
-    "eyebrow": "În Praga",
-    "heading": "Săptămâna aceasta în Praga",
-    "headingNext": "În curând în Praga",
-    "body": "{count, plural, one {Săptămâna aceasta are loc un lucru frumos. Vino alături de noi!} few {Săptămâna aceasta au loc # lucruri frumoase. Alege unul și vino!} other {Săptămâna aceasta au loc # de lucruri frumoase. Alege unul și vino!}}",
-    "bodyNext": "E o săptămână liniștită la noi, așa că iată ce urmează. Notează-ți data!",
-    "bodyAll": "Iată tot ce urmează. Răsfoiește, alege și vino!",
-    "prev": "Evenimentele anterioare",
-    "next": "Evenimentele următoare",
-    "weekLabel": "Următoarele șapte zile",
-    "today": "Azi",
-    "vibe": {
-      "Activation": "Trezește darurile cu care te-ai născut",
-      "Initiation": "Pășește printr-o ușă spre un nou capitol",
-      "Workshop": "Învață ceva minunat într-un grup mic și prietenos",
-      "Community": "Ceai, companie bună și o seară liniștită împreună"
-    },
-    "join": "Vino",
+    "joinUs": "Vino alături de noi la Praga",
+    "invitation": "Fie că faci primii pași sau îți aprofundezi practica, ne-ar bucura să te avem alături la unul dintre cursurile noastre sau la o întâlnire a comunității.",
+    "appointments": "Cursurile se țin în limba engleză, în cartierul Vršovice din Praga. Ședințele individuale de vindecare se desfășoară pe bază de programare.",
+    "reserve": "Rezervă un loc",
+    "initiation": "Inițiere de două zile",
     "empty": "Date noi sunt pe drum. Uită-te în calendar sau scrie-ne!",
-    "button": "Vezi tot calendarul",
-    "footnote": "Nu știi ce ți se potrivește? Întreabă-ne, ne plac întrebările."
+    "button": "Vezi tot calendarul"
   },
   "Facts": {
-    "intro": "Ești curios(curioasă) unde te poate duce această cale? Iată ce au descoperit alții.",
-    "heading": "Un legat care vorbește de la sine",
+    "intro": "De-a lungul istoriei, căutători spirituali, artiști, filozofi și oameni de știință au explorat legătura dintre misterele universului și cele din propriul lor interior.",
+    "tradition": "Modern Mystery School duce mai departe tradiția inițierii spirituale în linia lui King Salomon și îți dă acces astăzi la aceste învățături străvechi.",
+    "heading": "Pășești în companie aleasă",
+    "hall": "Pășește în Galeria Inițiaților",
     "stats": [
       {
         "number": "3.000+",
@@ -124,24 +113,27 @@
         "label": "Țări din întreaga lume"
       },
       {
-        "number": "44.000+",
-        "label": "Inițiați în întreaga lume"
+        "number": "Zeci de mii",
+        "label": "de membri în întreaga lume"
       }
     ],
-    "videosHeading": "Urmărește călătoria studenților și profesorilor noștri",
-    "wallOfLove": "Zidul iubirii",
+    "found": "Ce au găsit oamenii aici",
+    "documentary": "Documentar Modern Mystery School:",
+    "empowermentFilm": "Trăind din plin în propria putere",
+    "purposeFilm": "Calea către menirea ta",
+    "wallOfLove": "Citește mai multe pe Zidul iubirii",
     "testimonials": [
       {
         "quote": "Ceremonia de inițiere a depășit imaginația mea. M-am simțit cu adevărat binevenită și chiar simt că am găsit o comunitate căreia îi aparțin cu mare bucurie.",
-        "author": "Maria din Republica Cehă"
+        "author": "Maria, Republica Cehă"
       },
       {
         "quote": "Radu nu mi-a spus ce să fac și ce să nu fac. Mă ajută cu adevărat să-mi aud propriul adevăr, propria claritate.",
-        "author": "Ana din Republica Cehă"
+        "author": "Ana, Republica Cehă"
       },
       {
         "quote": "Am venit căutând răspunsuri și am găsit o dimensiune cu totul nouă a vieții. Instrumentele pe care le-am primit depășesc tot ce mi-am imaginat.",
-        "author": "Sophie din Canada"
+        "author": "Sophie, Canada"
       }
     ]
   },
@@ -169,35 +161,36 @@
     ]
   },
   "Teaser": {
-    "eyebrow": "O cale, nu o soluție rapidă",
-    "heading": "Schimbare reală, în ritmul tău",
-    "body1": "Calea inițierii se desfășoară de-a lungul lunilor, nu într-un weekend. Înveți instrumente practice, le folosești în viața de zi cu zi și crești pas cu pas, alături de noi și de o comunitate caldă.",
-    "body2": "Nu trebuie să fii special(ă) sau să ai totul lămurit. Dacă ești <emphasis>curios(curioasă) și dispus(ă) să exersezi</emphasis>, ești pregătit(ă) să începi.",
-    "expectedHeading": "Tot ce trebuie să aduci",
+    "eyebrow": "La ce să te aștepți",
+    "heading": "O cale spirituală pe care o poți trăi zi de zi",
+    "body1": "Inițierea este un început. De aici pornești într-o călătorie în care ajungi să te cunoști, îți descoperi potențialul și înveți să îți creezi în mod conștient viața pe care vrei să o trăiești.",
+    "body2": "Învățăturile sunt practice, menite să fie trăite și descoperite prin experiență proprie. În timp, s-ar putea să observi schimbări în felul în care răspunzi provocărilor, te raportezi la ceilalți și iei decizii în acord cu ceea ce simți că te reprezintă.",
+    "body3": "Nu ai nevoie de experiență spirituală anterioară. E de ajuns să îți dorești să descoperi mai multe despre tine.",
+    "expectedHeading": "Ce face diferența",
     "expectations": [
       {
         "title": "Curiozitate",
-        "description": "O minte deschisă și dorința de a vedea lucrurile într-un fel nou."
+        "description": "Curajul de a pune sub semnul întrebării ceea ce știi și de a explora ce se află dincolo de ceea ce cunoști deja."
       },
       {
-        "title": "Puțină practică",
-        "description": "Câteva minute pe zi cu instrumentele pe care le înveți. Acolo se produce schimbarea."
+        "title": "Practică zilnică",
+        "description": "Puțin timp în fiecare zi pentru a pune în practică ceea ce înveți și a vedea ce rezultate îți aduce."
       },
       {
         "title": "Dorința de a crește",
-        "description": "Dorința de a te înțelege mai bine și de a-ți lua viața în propriile mâini."
+        "description": "Deschiderea de a privi în interiorul tău, de a depăși vechile tipare și de a-ți asuma responsabilitatea pentru propria viață."
       },
       {
-        "title": "O inimă bună",
-        "description": "Bucuria de a împărtăși cu oamenii din jur ceea ce devii."
+        "title": "O inimă deschisă",
+        "description": "Dorința de a arăta lumii mai mult din cine ești cu adevărat și de a schimba în bine viața celor din jur."
       }
-    ],
-    "expectedClosing": "Este călătoria ta și nu o vei face niciodată singur(ă): suntem aici să te ghidăm, iar comunitatea este aici să te susțină."
+    ]
   },
   "CTA": {
-    "eyebrow": "Invitația ta",
-    "heading": "Ești pregătit să pășești pe Cale?",
-    "body": "Ușa este deschisă, dar doar tu poți alege să treci pragul. Dacă simți chemarea, să începem cu începutul: Life Activation.",
+    "heading": "Puterea din tine a așteptat destul.",
+    "invitation": "Hai să vorbim despre cum o poți trezi.",
+    "body": "Într-o conversație gratuită de 30 de minute, te ascultăm, îți răspundem la întrebări și explorăm împreună ce ți-ar putea fi de cel mai mare ajutor acum. Fără presiune, fără obligații.",
+    "message": "Scrie-ne pe WhatsApp",
     "bookLifeActivation": "Rezervă un Life Activation"
   },
   "Guide": {
@@ -212,34 +205,10 @@
     "dianaBody3": "Împreună cu soțul ei, Radu, conduce, predă și vindecă pe cei care doresc să meargă și ei pe acest drum, și ajută la construirea comunității din Praga — împărtășind aceste practici antice, transformatoare, pentru a-i ajuta pe alții să facă legătura dintre teorie și realitate, de la simpla curiozitate la o profundă măiestrie personală.",
     "dianaQuote": "Există o diferență între a auzi că ceva este posibil și a-l trăi tu însuți. Cea de-a doua schimbă totul."
   },
-  "Classes": {
-    "eyebrow": "Învață cu noi",
-    "heading": "Cursuri în Praga",
-    "intro": "Grupuri mici și prietenoase în care înveți instrumente reale pentru viața de zi cu zi. Cei mai mulți încep cu Life Activation.",
-    "items": [
-      {
-        "description": "O ședință individuală care trezește darurile cu care te-ai născut. Mulți oameni se simt apoi mai ușori, mai limpezi și mai aproape de ei înșiși. Este primul pas pe cale.",
-        "tag": "Începe aici",
-        "meta": "Aproximativ 2 ore · individual · în persoană la Praga"
-      },
-      {
-        "description": "Două zile într-un grup mic în care înveți să-ți cureți și să-ți protejezi energia, să recunoști tiparele care îți conduc viața și să le schimbi și să-ți creezi acasă un spațiu sacru.",
-        "tag": "Inițiere",
-        "meta": "2 zile · grup mic · în persoană la Praga"
-      },
-      {
-        "title": "Vezi tot calendarul",
-        "description": "Geometrie sacră, călătorie astrală, dialog cu sinele tău superior și multe altele. Cursuri practice la care te poți alătura pas cu pas, în ritmul tău.",
-        "tag": "Învață mai departe",
-        "meta": "Cursuri de o jumătate de zi și de weekend · grupuri mici"
-      }
-    ],
-    "learnMore": "Află mai multe"
-  },
   "LookingFor": {
     "eyebrow": "Poate ai nevoie de asta",
     "heading": "Ce cauți?",
-    "intro": "Atinge ce simți că e adevărat pentru tine acum și îți arătăm de unde e bine să începi.",
+    "intro": "Pornește de unde ești acum. Alege ce rezonează cu tine, iar noi îți vom sugera un prim pas.",
     "tryLabel": "Încearcă",
     "tiles": {
       "stressed": {
@@ -255,49 +224,99 @@
         "try": "Tratarea obiceiurilor negative"
       },
       "body": {
-        "feel": "Corpul meu are nevoie de alinare și vindecare",
+        "feel": "Vreau să mă simt mai bine în corpul meu",
         "try": "Ensofic Reiki"
       },
       "missing": {
-        "feel": "Simt că îmi lipsește ceva",
+        "feel": "Simt că am pierdut legătura cu mine",
         "try": "Recuperarea hermetică a sufletului"
       },
       "gifts": {
-        "feel": "Vreau să-mi descopăr darurile",
+        "feel": "Vreau să îmi descopăr potențialul",
         "try": "Life Activation"
       },
       "learn": {
-        "feel": "Mereu mi-am dorit să învăț asta",
+        "feel": "Vreau să îmi explorez spiritualitatea",
         "try": "Empower Thyself"
       },
       "people": {
-        "feel": "Mi-ar plăcea să cunosc oameni buni, cu aceleași valori",
+        "feel": "Caut o comunitate",
         "try": "Serile comunității"
       }
     },
     "unsure": "Încă nu știi?",
     "unsureLink": "Programează o discuție gratuită de 30 de minute și te ajutăm să alegi."
   },
+  "WaysToBegin": {
+    "heading": "De unde să începi",
+    "intro": "Nu există un singur punct de plecare potrivit pentru toată lumea. Poate te atrage o ședință de vindecare, îți stârnește curiozitatea o anumită învățătură sau simți că a venit momentul să explorezi calea inițierii.",
+    "start": "Aici încep cei mai mulți",
+    "activationAlt": "Fire luminoase de ADN",
+    "activationBody": "În tine există mai mult decât ai descoperit până acum. Life Activation este o practică spirituală străveche menită să îți trezească darurile înnăscute și să te reconecteze cu propriul potențial.",
+    "activationMeta": "Ședință individuală cu Radu sau Diana, aproximativ 2 ore.",
+    "readMore": "Citește mai mult",
+    "appointment": "Cu programare",
+    "from": "De la {price}",
+    "twoDays": "Inițiere de două zile",
+    "healing": {
+      "title": "Ședințe de vindecare",
+      "alt": "Cristale pentru vindecare pe o masă închisă la culoare",
+      "body": "Vindecare energetică individuală pentru trup, minte și suflet, în persoană sau la distanță."
+    },
+    "intuition": {
+      "alt": "O spirală de lumină strălucitoare",
+      "body": "Mai multă claritate în decizii, o mai bună înțelegere a oamenilor și mai multă încredere în tine."
+    },
+    "astral": {
+      "alt": "Calea Lactee deasupra unui peisaj nocturn",
+      "body": "Arta și știința de a călători dincolo de corpul fizic."
+    },
+    "initiation": {
+      "alt": "Altarul de inițiere acoperit cu o pânză roșie",
+      "body": "Inițiere în linia lui King Salomon, pe parcursul a două zile."
+    },
+    "effectsHeading": "Ce simt adesea oamenii",
+    "effects": ["O senzație de ușurință", "Mai multă claritate", "O pace interioară profundă", "O întoarcere la sine"],
+    "effectsNote": "Acestea sunt câteva dintre experiențele pe care oamenii ni le împărtășesc. Ceea ce vei descoperi poate fi ceva unic pentru tine."
+  },
+  "InitiateInvite": {
+    "heading": "Vindecătorul și războinicul",
+    "intro": "În fiecare dintre noi trăiesc un vindecător și un războinic. Unul ne învață compasiunea, celălalt curajul. Împreună, ei stau la baza căii inițierii în linia lui King Salomon.",
+    "healer": "Calea vindecătorului",
+    "healerBody": "Înveți să te înțelegi, să vindeci ceea ce te ține pe loc și să îți dezvolți compasiunea și capacitatea de a-i sprijini pe ceilalți pe drumul lor.",
+    "center": "cine ești cu adevărat",
+    "warrior": "Calea războinicului",
+    "warriorBody": "Îți dezvolți puterea, disciplina și discernământul pentru a dobândi stăpânire de sine, a susține lucrurile în care crezi și a alege în mod conștient direcția vieții tale.",
+    "begin": "Ambele căi încep cu Empower Thyself",
+    "description": "Două zile de învățături străvechi, instrumente practice și inițiere spirituală. O ocazie de a-ți asuma un rol mai activ și mai conștient în propria evoluție.",
+    "included": "Înscrierea la Empower Thyself include o ședință de Life Activation înainte de inițiere.",
+    "dates": "Vezi următoarele date",
+    "more": "Cum funcționează calea"
+  },
   "Welcome": {
-    "heading": "Bună, suntem Diana și Radu",
-    "body": "Te primim în persoană, la Praga, ne luăm timp să te ascultăm și te ghidăm prin fiecare pas. Fie că vii pentru o vindecare, un curs sau o seară liniștită cu comunitatea, nu vei fi singur(ă).",
+    "heading": "Suntem Diana și Radu",
+    "dianaAlt": "Diana Coman zâmbind",
+    "raduAlt": "Radu Coman zâmbind",
+    "body1": "Înainte de a deveni profesori și vindecători, și noi ne căutam drumul. Știm cum e să simți că viața are mai mult de oferit, fără să știi prea bine de unde să începi.",
+    "body2": "Astăzi, aici la Praga, îți împărtășim învățăturile și practicile care ne-au schimbat viața. Suntem aici să te ascultăm, să îți povestim din experiența noastră și să te sprijinim să descoperi ce este posibil pentru tine.",
+    "certified": "Suntem amândoi profesori și vindecători certificați de Modern Mystery School și ne continuăm pregătirea în fiecare an pentru a ne păstra certificarea.",
+    "collapse": "Ascunde biografiile",
     "link": "Cunoaște-ne"
   },
   "FAQ": {
-    "eyebrow": "Înainte să începi",
-    "heading": "Întrebări frecvente",
+    "heading": "Răspunsuri la întrebările tale",
     "items": [
       {
         "q": "Sunt nou/nouă în acest domeniu — de unde ar trebui să încep?",
         "a": "Începe cu un Life Activation — un punct de intrare blând și profund, care nu necesită cunoștințe anterioare sau un fundal spiritual. Dacă vrei îndrumare mai întâi, scrie pe WhatsApp, iar Radu sau Diana te vor ajuta să găsești primul pas potrivit."
       },
       {
-        "q": "Ce este Modern Mystery School și linia regelui Solomon?",
-        "a": "O linie spirituală care datează de peste 3.000 de ani, transmisă din mână în mână prin inițiere, nu doar prin învățătură scrisă — nu este ceva apărut peste noapte, ci un sistem transmis intact de la profesor la elev, rafinat de-a lungul multor generații."
+        "q": "Ce este Modern Mystery School?",
+        "a": "Modern Mystery School este o școală internațională de dezvoltare spirituală în linia lui King Salomon. Învățăturile și practicile sale se transmit direct de la profesor la elev prin pregătire și inițiere, păstrând tradiția vie din generație în generație."
       },
       {
         "q": "Trebuie să cred în ceva anume pentru ca asta să funcționeze?",
-        "a": "Nu. Poți veni cu îndoielile tale, dacă le ai — majoritatea celor care pășesc pe această cale le-au avut și ei la început. Nu ai nevoie de un anumit sistem de credințe, ci doar de dorința de a te prezenta, de a primi cu mintea deschisă și de a face munca ce îți este prezentată, pentru a trăi tu însuți transformarea."
+        "a": "Nu. Poți veni cu îndoielile tale, dacă le ai. Nu ai nevoie de un anumit sistem de credințe, ci doar de disponibilitatea de a veni, de a primi cu mintea deschisă și de a pune în practică ceea ce îți arătăm."
       },
       {
         "q": "Cu ce este diferit de terapie sau coaching?",
@@ -305,7 +324,19 @@
       },
       {
         "q": "Cum știu care ședință este potrivită pentru mine?",
-        "a": "Scrie pe WhatsApp și povestește puțin ce se întâmplă — Radu și Diana te vor ghida să înțelegi ce te va ajuta cel mai mult în situația ta actuală."
+        "a": "Scrie-ne pe WhatsApp și povestește-ne puțin prin ce treci. Radu și Diana te vor ajuta să înțelegi ce îți va fi cel mai de folos în situația ta actuală."
+      },
+      {
+        "q": "Unde au loc ședințele și cursurile?",
+        "a": "Pentru cursuri și ședințe în persoană, ne întâlnim în Vršovice, Praga 10. Unele ședințe de vindecare sunt disponibile și la distanță. Găsești opțiunile pe pagina fiecărei ședințe."
+      },
+      {
+        "q": "Trebuie să vorbesc engleză?",
+        "a": "Predăm cursurile și atelierele în engleză. La majoritatea ședințelor individuale de vindecare se vorbește foarte puțin, așa că poți veni chiar dacă nu vorbești engleză. Dacă ai nelămuriri, scrie-ne înainte de programare."
+      },
+      {
+        "q": "Pot beneficia de o ședință de vindecare fără să urmez calea inițierii?",
+        "a": "Da. Poți face o programare pentru o ședință de vindecare fără să îți iei angajamentul de a trece prin inițiere sau de a urma cursuri. Dacă o ședință necesită pregătire, vei găsi detalii pe pagina ei."
       }
     ]
   },
@@ -332,7 +363,7 @@
   "HallOfInitiates": {
     "eyebrow": "Sala Inițiaților",
     "heading": "Pășești în <emphasis>companie măreață</emphasis>",
-    "intro": "Regi și regine, artiști și oameni de știință au fost inițiați pe aceeași cale — printre ei Leonardo da Vinci, Nikola Tesla, Isaac Newton. Portretele lor atârnă aici ca martori.",
+    "intro": "Modern Mystery School numără printre inițiații tradiției sale artiști, oameni de știință și filozofi. Iată câteva dintre personalitățile pe care școala le onorează, de la Leonardo da Vinci la Isaac Newton și Nikola Tesla.",
     "initiates": [
       { "name": "Hermes Trismegistul", "role": "Tatăl înțelepciunii hermetice" },
       { "name": "Hatșepsut", "role": "Faraonul care a construit temple" },
@@ -362,20 +393,19 @@
       { "role": "Frecvență și lumină" },
       { "role": "Arhitect al spiritului" }
     ],
-    "closing": "Ce-ar fi dacă ai putea avea acces la <emphasis>exact aceeași</emphasis> cale, aceleași instrumente și putere pe care le-au avut ei — care ar fi moștenirea ta?",
+    "closing": "Pe măsură ce îți descoperi darurile, ce <emphasis>moștenire</emphasis> ai vrea să lași în urmă?",
     "portraitsCredit": "Portrete: opere de artă și fotografii istorice, Wikimedia Commons."
   },
   "Newsletter": {
-    "eyebrow": "Scrisori de pe Cale",
-    "heading": "Abonează-te la newsletter",
-    "intro": "Scrisori săptămânale despre inițiere, geometrie sacră și lucrul cu sufletul. Include și linkuri către meditații ghidate gratuite și Chi Do.",
-    "placeholder": "Emailul tău",
+    "heading": "Să păstrăm legătura.",
+    "intro": "Puțină inspirație pentru călătoria ta spirituală, direct în căsuța ta de e-mail. Descoperă înțelepciune străveche, învățături practice și meditații ghidate pe care le poți integra în viața de zi cu zi.",
+    "emailLabel": "Emailul tău",
     "submitting": "Se trimite...",
     "subscribe": "Abonează-te",
     "errorEmpty": "Te rugăm să introduci adresa ta de email.",
     "success": "Mulțumim — solicitarea ta de abonare a fost primită.",
     "errorGeneric": "Ceva nu a mers bine. Te rugăm să încerci din nou sau să ne contactezi direct.",
-    "footnote": "Fără zgomot. Te poți dezabona oricând."
+    "footnote": "Te poți dezabona oricând."
   },
   "LifeActivation": {
     "heroEyebrow": "Modern Mystery School · Linia regelui Solomon",
@@ -2714,42 +2744,6 @@
     "duration": "1,5 ore",
     "bookingNote": "Max Meditation are loc la Seara noastră de meditație din Praga, o dată la două săptămâni. Rezervă-ți locul pe pagina Comunitate sau scrie-ne dacă ai întrebări.",
     "inquiry": "Bună, aș dori să aflu mai multe despre Max Meditation."
-  },
-  "HealingsWidget": {
-    "eyebrow": "Vindecare individuală în Praga",
-    "heading": "Cauți vindecare pentru tine sau pentru o persoană dragă?",
-    "body": "Stres, greutate, tipare vechi, un corp sau o inimă care are nevoie de alinare — orice ai purta, nu trebuie să porți singur. Fiecare ședință este personală, într-un spațiu sigur și plin de grijă, iar mulți pleacă mai ușori, mai limpezi și mai aproape de ei înșiși.",
-    "perks": [
-      "Ședințe individuale, personale",
-      "Față în față în Praga sau la distanță",
-      "Nu știi pe care să o alegi? Te ajutăm noi"
-    ],
-    "button": "Descoperă toate vindecările",
-    "askButton": "Ajută-mă să aleg",
-    "inquiry": "Bună, caut o vindecare și aș dori ajutor pentru a o alege pe cea potrivită pentru mine."
-  },
-  "FirstSteps": {
-    "eyebrow": "De unde să începi",
-    "heading": "Primul tău pas pe cale",
-    "intro": "Nu trebuie să te angajezi la totul deodată. Calea se desfășoară pas cu pas, iar fiecare pas este complet în sine.",
-    "startHere": "Începe aici",
-    "learnMore": "Află mai multe",
-    "step1": {
-      "meta": "Individual · aproximativ 2 ore · față în față în Praga",
-      "body": "O ședință individuală cu Radu sau Diana, amândoi practicieni certificați Life Activation, care se recertifică în fiecare an. Trezește darurile deja codificate în ADN-ul tău: stai confortabil, așezat și în picioare, în timp ce energia îți este curățată și echilibrată, apoi 22 din cele 24 de catene ale ADN-ului tău fizic și spiritual sunt activate, urmate de o scurtă citire. Nu trebuie să pregătești nimic: doar primești.",
-      "feel": "După aceea, oamenii simt adesea căldură, emoție, relaxare profundă sau o nouă claritate, iar activarea continuă să se desfășoare în următoarele una până la trei luni."
-    },
-    "step2": {
-      "meta": "Inițiere de 2 zile · în Praga",
-      "body": "Pentru momentul în care ești pregătit să mergi mai adânc. În două zile primești învățăturile, instrumentele practice și ceremonia sacră de inițiere care te fac Inițiat în linia regelui Solomon, cu tot ce ai nevoie pentru a continua să te transformi singur."
-    },
-    "step3": {
-      "title": "Continuă cu",
-      "meta": "Pregătire de vindecător · cursuri · comunitate",
-      "body": "De aici, calea o modelezi tu: devino vindecător certificat în tradiția Modern Mystery School prin Healers Academy, studiază workshopuri precum Sacred Geometry și călătoria astrală și crește alături de o comunitate caldă din Praga care parcurge drumul împreună cu tine.",
-      "link": "Vezi cursurile următoare"
-    },
-    "askLink": "Nu știi care pas e potrivit pentru tine? Programează o discuție gratuită de 30 de minute"
   },
   "ShamanicAuraClearing": {
     "heroEyebrow": "Curățarea aurei",

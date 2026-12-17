@@ -1,0 +1,185 @@
+@layer components {
+  .alchemy-home {
+    --background: #fbf6ee;
+    --foreground: #2f1d14;
+    --muted-foreground: #5a4234;
+    --primary: #7a4f1c;
+    --gold-light: #f0d898;
+    background: var(--background);
+    color: var(--foreground);
+  }
+
+  .alchemy-section {
+    padding-block: clamp(3.75rem, 8vw, 6.25rem);
+  }
+
+  .alchemy-title {
+    font-family: var(--font-cormorant), serif;
+    font-weight: 500;
+    font-size: clamp(2.375rem, 5vw, 3.5rem);
+    line-height: 1.05;
+  }
+
+  .alchemy-body {
+    font-size: 1.125rem;
+    line-height: 1.65;
+    color: var(--muted-foreground);
+  }
+
+  .alchemy-link {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+    font-weight: 700;
+  }
+
+  .alchemy-link:hover { text-decoration-thickness: 2px; }
+
+  .alchemy-home summary {
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .alchemy-home summary::-webkit-details-marker { display: none; }
+
+  .alchemy-extra {
+    margin-top: 1.5rem;
+    overflow: clip;
+    border-radius: 1.75rem;
+    text-align: left;
+    line-height: 1.5;
+  }
+
+  .alchemy-extra section { padding-block: 2.5rem; }
+
+  .alchemy-home > main {
+    --font-playfair: var(--font-cormorant);
+  }
+
+  .alchemy-hero {
+    padding-block: clamp(8.75rem, 17.25vw, 13.625rem) clamp(5rem, 13.5vw, 10.625rem);
+    background-color: #1e120a;
+  }
+
+  .alchemy-hero::before {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    content: "";
+    background: linear-gradient(90deg, #1e120af0, #1e120ac7 45%, #1e120a59);
+  }
+
+  .alchemy-seal {
+    position: absolute;
+    pointer-events: none;
+    right: -120px;
+    top: 50%;
+    transform: translateY(-46%);
+    width: 760px;
+    height: 760px;
+  }
+
+  .alchemy-guides {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 32px;
+    width: min(252px, 100% - 2 * var(--gutter));
+    margin: 26px auto 0;
+    text-shadow: 0 1px 7px #100804, 0 1px 14px #100804;
+  }
+
+  .alchemy-guides::before {
+    position: absolute;
+    z-index: -1;
+    inset: -15% -20% -20%;
+    content: "";
+    pointer-events: none;
+    background: radial-gradient(ellipse, #1e120a88, #1e120a7a 50%, transparent 73%);
+  }
+
+  @media (width >= 64rem) {
+    .alchemy-hero { --seal-center: 76%; }
+
+    .alchemy-seal {
+      left: var(--seal-center);
+      right: auto;
+      transform: translate(-50%, -46%);
+    }
+
+    .alchemy-guides {
+      position: absolute;
+      left: var(--seal-center);
+      top: 52%;
+      transform: translate(-50%, -45%);
+      margin: 0;
+      width: calc(min(26.8vw, 412px) + 24px);
+      gap: 24px;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .alchemy-seal g {
+      transform-origin: center;
+      animation: alchemy-spin 140s linear infinite;
+    }
+  }
+
+  @keyframes alchemy-spin {
+    to { transform: rotate(360deg); }
+  }
+
+  .alchemy-effects {
+    background: linear-gradient(#131735b8, #131735cc), url("/images/prague-home/milky-way.jpg") center / cover;
+  }
+
+  .alchemy-lineage {
+    background: linear-gradient(#1b1628db, #1b1628eb), url("/images/prague-home/lineage.jpg") center / cover;
+  }
+
+  .alchemy-story {
+    background: linear-gradient(270deg, #131735eb, #131735b3 50%, #13173533),
+      url("/images/prague-home/testimonial.jpg") center / cover;
+  }
+
+  .alchemy-dragon {
+    padding-block: clamp(6rem, 13.5vw, 10.625rem);
+    min-height: min(68vw, 860px);
+    background:
+      linear-gradient(90deg, #1e120aeb, #1e120ab8 38%, #1e120a1a 66%, transparent),
+      linear-gradient(0deg, #1e120a99, transparent 30%),
+      #2a190e url("/images/prague-home/dragon.jpg") 62% center / cover;
+  }
+
+  @media (min-width: 64rem) and (max-width: 80rem) {
+    .alchemy-dragon {
+      background-image:
+        linear-gradient(90deg, #1e120af0, #1e120ab8 48%, #1e120a1a 68%, transparent),
+        linear-gradient(0deg, #1e120a99, transparent 30%),
+        url("/images/prague-home/dragon.jpg");
+    }
+  }
+
+  @media (max-width: 63.99rem) {
+    .alchemy-hero::before { background: linear-gradient(90deg, #1e120aed, #1e120a99); }
+    .alchemy-seal { opacity: 0.47; right: -320px; }
+    .alchemy-story { background-image: linear-gradient(#131735b3, #131735eb), url("/images/prague-home/testimonial.jpg"); }
+    .alchemy-dragon {
+      --scene: max(19rem, 60vw);
+      padding-block: calc(var(--scene) - 3rem) 4rem;
+      background-image: linear-gradient(transparent 52%, #2a190e), url("/images/prague-home/dragon.jpg");
+      background-repeat: no-repeat;
+      background-position: center top, 75% top;
+      background-size: 100% var(--scene), auto var(--scene);
+    }
+  }
+
+  @media (width < 19rem) {
+    .alchemy-hero { padding-top: 12.5rem; }
+  }
+
+  @media (max-width: 18rem) {
+    .alchemy-title { font-size: 2rem; }
+  }
+}

@@ -3,8 +3,10 @@ import { BRAND } from "@/lib/brand-names"
 import { MMS_UK_CALENDAR_URL } from "@/components/modality"
 import type { Healing } from "@/components/healing-grid"
 
-// Every healing on the /healings page, grouped as the page shows them, with prices and
-// links. The homepage healing teaser picks from the same list, so the two never drift apart.
+export const LIFE_ACTIVATION_PRICE = "8.500 CZK"
+export const AWAKENING_PRICE = "1.333 CZK"
+
+// The homepage and /healings share the Life Activation and starting prices above.
 export async function getHealingGroups(locale?: string) {
   const t = await getTranslations({ locale: locale ?? (await getLocale()), namespace: "Healings" })
 
@@ -13,7 +15,7 @@ export async function getHealingGroups(locale?: string) {
       name: BRAND.lifeActivation,
       tag: t("groups.activations.items.0.tag"),
       description: t("groups.activations.items.0.description"),
-      price: "8.500 CZK",
+      price: LIFE_ACTIVATION_PRICE,
       bookSlug: "life-activation",
       detailsHref: "/life-activation",
       format: "inPerson",
@@ -92,8 +94,8 @@ export async function getHealingGroups(locale?: string) {
   const bodyWorkCards = [
     { bookSlug: "laser-light-healing", detailsHref: "/laser-light-healing", price: "1.850 CZK" },
     { bookSlug: "meridian-line-balancing", detailsHref: "/meridian-line-balancing", price: "1.850 CZK" },
-    { bookSlug: "tree-of-life-awakening", detailsHref: "/tree-of-life-awakening", price: "1.333 CZK" },
-    { bookSlug: "chakra-awakening", detailsHref: "/chakra-awakening", price: "1.333 CZK" },
+    { bookSlug: "tree-of-life-awakening", detailsHref: "/tree-of-life-awakening", price: AWAKENING_PRICE },
+    { bookSlug: "chakra-awakening", detailsHref: "/chakra-awakening", price: AWAKENING_PRICE },
   ]
   const bodyWork: Healing[] = bodyWorkCards.map((card, i) => ({
     name: t(`groups.bodyWork.items.${i}.name`),

@@ -22,7 +22,7 @@ export function LegalDocumentView({
   return (
     <div className="home-cream isolate overflow-x-hidden">
       <Header />
-      <main id="main-content" tabIndex={-1} className="relative min-h-screen bg-background pt-20">
+      <main id="main-content" tabIndex={-1} className="relative min-h-screen bg-background pt-(--header-height)">
         <div className="mx-auto max-w-3xl px-6 py-20">
           <Link
             href="/"

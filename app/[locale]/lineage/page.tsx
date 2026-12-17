@@ -45,7 +45,7 @@ export default async function LineagePage() {
   return (
     <div className="home-cream isolate overflow-x-hidden">
       <Header />
-      <main id="main-content" tabIndex={-1}>
+      <main id="main-content" tabIndex={-1} className="max-[19rem]:pt-(--header-height)">
         {/* ── Hero ── */}
         <section className="relative flex min-h-[90vh] items-center justify-center overflow-hidden">
           <ParallaxImage

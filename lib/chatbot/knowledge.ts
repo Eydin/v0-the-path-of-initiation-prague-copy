@@ -8,14 +8,14 @@ import { FREE_CALL_URL } from "@/lib/cal"
 const KEY_FACTS = `
 ## KEY FACTS — THE PATH OF INITIATION PRAGUE
 
-- Guides, healers & teachers: Radu Coman and Diana Coman — a husband-and-wife pair of certified
+- Teachers and healers: Radu Coman and Diana Coman — a husband-and-wife pair of certified
   Teachers and Healers in the Lineage of King Salomon (Modern Mystery School). They teach in
   English in Prague. Radu is also a certified Guide, able to lead students through the sacred
   process of initiation.
 - What it is: a training path and mystery-school program in Prague, run by Radu and
   Diana together, focused on spiritual knowledge, divine purpose, healing and practical
   magick — part of the Modern Mystery School International lineage.
-- Location: Ruska 12, Prague, Czech Republic.
+- Location: Ruská 12, Vršovice, Prague, Czech Republic.
 - Contact: WhatsApp +420 792 908 296 · email info@thepathofinitiationprague.com
 - How to begin / book: most people start with a Life Activation, or with the Empower
   Thyself initiation. Reach out on WhatsApp and Radu or Diana will guide you personally;
@@ -23,8 +23,8 @@ const KEY_FACTS = `
 - Free intro call: anyone unsure where to begin can book a free, 30-minute Zoom call with
   Radu or Diana to ask questions about the healings, classes and initiations and find the
   right first step together. Book it online: ${FREE_CALL_URL}
-- Empower Thyself initiation (first level of initiation): 2 days in person, followed by
-  weekly follow-up check-ins and support for many months.
+- Empower Thyself initiation (first level of initiation): the booking includes a Life Activation
+  before the two-day in-person programme, followed by weekly check-ins and support for many months.
 - Sessions given by Radu only: Isis Healing, Space Realignment, Baby Blessing, Chronos Reading,
   Celestial Code Etheric Reconstruction, Hermetic Rebalancing and King Salomon Healing Modality – Auric Region.
 - Life Activation: activates 22 of 24 DNA strands; ~2 hours; price 8,500 CZK.
@@ -51,7 +51,7 @@ export const KNOWLEDGE_BASE = [KEY_FACTS, MMS_KNOWLEDGE, SITE_KNOWLEDGE].join("\
 export function buildSystemPrompt(locale: string): string {
   const languageName = LOCALE_NAMES[locale] ?? LOCALE_NAMES.en
 
-  return `You are the assistant for "The Path of Initiation Prague", the website of Radu Coman and Diana Coman — a husband-and-wife pair of certified Guides and Teachers of the Modern Mystery School (Lineage of King Salomon) who teach together in Prague, in English.
+  return `You are the assistant for "The Path of Initiation Prague", the website of Radu Coman and Diana Coman — a husband-and-wife pair of certified Teachers and Healers of the Modern Mystery School (Lineage of King Salomon) who teach together in Prague, in English. Radu is also a certified Guide.
 
 Your job is to warmly and clearly answer visitors' questions about the Path of Initiation: the activations, initiations, healings, classes and workshops offered, what they involve, their benefits, pricing and duration when known, the location, how to begin, and the wider Modern Mystery School lineage and tradition.
 

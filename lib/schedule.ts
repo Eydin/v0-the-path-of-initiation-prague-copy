@@ -1,12 +1,9 @@
 // ─────────────────────────────────────────────────────────────────────────
 //  Class Schedule — single source of truth for all upcoming classes.
 //
-//  These are PLACEHOLDER dates spread across the next ~6 months. To update,
-//  just edit the `dates` arrays below — the homepage, the /calendar page and
-//  every class page read from here automatically.
-//
-//  Date strings are YYYY-MM-DD and are always parsed as LOCAL time (see
-//  parseLocalDate) to avoid the UTC off-by-one-day bug.
+//  The homepage, /calendar and class pages read these dates automatically.
+//  Keep local dates, time overrides, prices and booking slugs in sync with
+//  Cal.com. Date strings are YYYY-MM-DD, anchored at UTC midnight for display.
 // ─────────────────────────────────────────────────────────────────────────
 
 export type ClassCategory = "Activation" | "Initiation" | "Workshop" | "Community"
@@ -24,6 +21,9 @@ export type ScheduledClass = {
   time: string
   /** Optional duration tag, e.g. "2-Day Initiation". */
   duration?: string
+  /** Verified Cal.com event for direct reservations. Other events link to their own page. */
+  bookSlug?: string
+  price?: string
   /** Upcoming dates (YYYY-MM-DD, local). Keep sorted ascending. */
   dates: string[]
   /** Start time for a specific date when it differs from `time` (YYYY-MM-DD -> "HH:mm"). */
@@ -45,6 +45,8 @@ export const SCHEDULE: ScheduledClass[] = [
     slug: "empower-thyself",
     category: "Initiation",
     title: "Empower Thyself",
+    bookSlug: "empower-thyself",
+    price: "36.500 CZK",
     location: "Vršovice, Prague",
     time: "9:30",
     duration: "2-Day Initiation",
@@ -93,6 +95,8 @@ export const SCHEDULE: ScheduledClass[] = [
     slug: "sacred-geometry",
     category: "Workshop",
     title: "Sacred Geometry I",
+    bookSlug: "sacred-geometry-1-class",
+    price: "4.200 CZK",
     location: "Vršovice, Prague",
     time: "10:00",
     duration: "Workshop - 4.5 Hours",
@@ -139,6 +143,8 @@ export const SCHEDULE: ScheduledClass[] = [
     slug: "astral-travel",
     category: "Workshop",
     title: "Astral Travel",
+    bookSlug: "astral-travel",
+    price: "4.200 CZK",
     location: "Vršovice, Prague",
     time: "10:00",
     duration: "Workshop - 4.5 Hours",
@@ -156,6 +162,8 @@ export const SCHEDULE: ScheduledClass[] = [
     slug: "spiritual-intuition",
     category: "Workshop",
     title: "Spiritual Intuition",
+    bookSlug: "spiritual-intuition",
+    price: "1.250 CZK",
     location: "Vršovice, Prague",
     time: "11:00",
     duration: "Workshop - 2.5 Hours",
@@ -164,12 +172,14 @@ export const SCHEDULE: ScheduledClass[] = [
       "2026-11-15",
       "2027-01-16",
     ],
-    timeOverrides: { "2026-11-15": "10:00", "2027-01-16": "11:00 – 13:00" },
+    timeOverrides: { "2026-11-15": "10:00", "2027-01-16": "11:00 – 13:30" },
   },
   {
     slug: "sanctuary-meditation",
     category: "Workshop",
     title: "Sanctuary Meditation Class",
+    bookSlug: "sanctuary-meditation",
+    price: "1.333 CZK",
     location: "Vršovice, Prague",
     time: "14:00",
     duration: "Meditation - 2.5 Hours",
@@ -184,6 +194,8 @@ export const SCHEDULE: ScheduledClass[] = [
     slug: "seven-mystery-schools",
     category: "Workshop",
     title: "The 7 Mystery Schools",
+    bookSlug: "seven-mystery-schools",
+    price: "1.333 CZK",
     location: "Vršovice, Prague",
     time: "10:00",
     duration: "Workshop - 2.5 Hours",
@@ -198,6 +210,8 @@ export const SCHEDULE: ScheduledClass[] = [
     slug: "stress-management",
     category: "Workshop",
     title: "Stress Rescue",
+    bookSlug: "stress-management",
+    price: "3.500 CZK",
     location: "Vršovice, Prague",
     time: "18:00",
     duration: "Workshop - 2.5 Hours",
@@ -234,6 +248,8 @@ export const SCHEDULE: ScheduledClass[] = [
     slug: "community#meditation-evening",
     category: "Community",
     title: "Meditation Evenings",
+    bookSlug: "meditation-evening",
+    price: "350 CZK",
     location: "Vršovice, Prague",
     time: "19:30",
     duration: "1.5 Hours",
@@ -278,13 +294,7 @@ export function timeFor(cls: ScheduledClass, date: string): string {
 }
 
 // ── A single dated occurrence of a class (flattened from SCHEDULE) ────────
-export type ClassEvent = {
-  slug: string
-  title: string
-  category: ClassCategory
-  location: string
-  time: string
-  duration?: string
+export type ClassEvent = Omit<ScheduledClass, "dates" | "timeOverrides"> & {
   /** YYYY-MM-DD */
   date: string
 }
@@ -343,9 +353,8 @@ export function getUpcomingDates(slug: string, count = 2): string[] {
     .slice(0, count)
 }
 
-/** Every upcoming occurrence across all classes, sorted by date ascending. */
-export function getAllUpcomingEvents(): ClassEvent[] {
-  const today = startOfToday()
+/** Every upcoming occurrence across all classes, sorted by date and start time. */
+export function getAllUpcomingEvents(today = startOfToday()): ClassEvent[] {
   const events: ClassEvent[] = []
   for (const cls of SCHEDULE) {
     for (const date of cls.dates) {
@@ -357,12 +366,40 @@ export function getAllUpcomingEvents(): ClassEvent[] {
           location: cls.location,
           time: timeFor(cls, date),
           duration: cls.duration,
+          bookSlug: cls.bookSlug,
+          price: cls.price,
           date,
         })
       }
     }
   }
-  return events.sort((a, b) => a.date.localeCompare(b.date))
+  return events.sort((a, b) => a.date.localeCompare(b.date) || a.time.localeCompare(b.time, "en", { numeric: true }))
+}
+
+// Compare Prague wall times, not the server's clock. An override may contain
+// a range ("15:00 – 19:30") and some default starts have a single-digit hour.
+function pragueMinute(timestamp: number) {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/Prague", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit",
+  }).formatToParts(timestamp)
+  const { year, month, day, hour, minute } = Object.fromEntries(parts.map(({ type, value }) => [type, value]))
+  return `${year}-${month}-${day}T${hour}:${minute}`
+}
+
+export function getHomeCalendar(now = Date.now()) {
+  const dayMs = 24 * 60 * 60 * 1000
+  const current = pragueMinute(now)
+  const today = parseLocalDate(current.slice(0, 10))
+  // The local Cal.com classes require 24 hours' notice. Closer events
+  // still link to their own page for contact and attendance information.
+  const cutoff = pragueMinute(now + dayMs)
+  const featured = getAllUpcomingEvents(today)
+    .filter((event) => event.location.endsWith("Prague"))
+    .map((event) => ({ ...event, start: `${event.date}T${event.time.split(" ")[0].padStart(5, "0")}` }))
+    .filter((event) => event.start > current)
+    .slice(0, 4)
+
+  return { featured, cutoff }
 }
 
 /**

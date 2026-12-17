@@ -14,15 +14,23 @@ import { CalcomPopupLoader } from "./calcom-popup-loader"
  */
 export function BookLink({
   slug,
+  date,
   className,
   children,
 }: {
   slug: string
+  /** Preselect the same scheduled day in both the popup and the fallback link. */
+  date?: string
   className?: string
   children: ReactNode
 }) {
-  const href = `${CAL_ORIGIN}/all/${slug}`
-  const calEmbed: CalEmbed = { link: `all/${slug}`, namespace: slug }
+  const day = date && { month: date.slice(0, 7), date }
+  const href = `${CAL_ORIGIN}/all/${slug}${day ? `?${new URLSearchParams(day)}` : ""}`
+  const calEmbed: CalEmbed = {
+    link: `all/${slug}`,
+    namespace: slug,
+    config: day ? { layout: "month_view", ...day } : undefined,
+  }
   return (
     <>
       <CalcomPopupLoader namespace={slug} />

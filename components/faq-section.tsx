@@ -1,54 +1,23 @@
-"use client"
-
 import { useTranslations } from "next-intl"
-import { ScrollReveal } from "./scroll-reveal"
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "./ui/accordion"
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "./ui/accordion"
 
 export function FAQSection() {
   const t = useTranslations("FAQ")
-  const items = [0, 1, 2, 3, 4].map((i) => ({
-    q: t(`items.${i}.q`),
-    a: t(`items.${i}.a`),
-  }))
-
   return (
-    <section className="relative py-24 lg:py-32">
-      <div className="relative z-10 mx-auto max-w-3xl px-6">
-        <ScrollReveal>
-          <div className="mb-12 text-center">
-            <p className="mb-3 font-serif text-sm tracking-[0.3em] text-primary uppercase">
-              {t("eyebrow")}
-            </p>
-            <h2 className="font-serif text-3xl tracking-wide text-foreground md:text-4xl text-balance">
-              {t("heading")}
-            </h2>
-          </div>
-        </ScrollReveal>
-
-        <ScrollReveal delay={0.1}>
-          <Accordion type="single" collapsible className="home-box home-box-green flex flex-col gap-3 rounded-2xl border border-border bg-card p-4 md:p-6">
-            {items.map((item, i) => (
-              <AccordionItem
-                key={i}
-                value={`item-${i}`}
-                className="rounded-2xl border-0 bg-[#225c43] px-6 transition-colors hover:bg-[#286b4d] data-[state=open]:bg-[#286b4d]"
-              >
-                <AccordionTrigger className="font-serif text-lg tracking-wide text-foreground hover:no-underline [&[data-state=open]>svg]:rotate-180">
-                  {item.q}
-                </AccordionTrigger>
-                <AccordionContent className="text-base leading-relaxed text-foreground">
-                  {item.a}
-                </AccordionContent>
-              </AccordionItem>
-            ))}
-          </Accordion>
-        </ScrollReveal>
-      </div>
+    <section id="faq" className="alchemy-wrap alchemy-section max-w-[924px]">
+      <h2 className="alchemy-title lg:text-[52px]">{t("heading")}</h2>
+      <Accordion type="single" collapsible className="mt-8 flex flex-col gap-3">
+        {[1, 2, 3, 4, 0, 5, 6, 7].map((i) => (
+          <AccordionItem key={i} value={`item-${i}`} className="rounded-[22px] border border-[#ead9bf] bg-white px-5 last:border-b sm:px-7">
+            <AccordionTrigger className="cursor-pointer items-center py-[22px] font-serif text-[24px] leading-[1.2] font-semibold hover:text-primary hover:no-underline sm:text-[26px]">
+              {t(`items.${i}.q`)}
+            </AccordionTrigger>
+            <AccordionContent className="pb-[22px] text-base leading-[1.65] text-muted-foreground">
+              {t(`items.${i}.a`)}
+            </AccordionContent>
+          </AccordionItem>
+        ))}
+      </Accordion>
     </section>
   )
 }

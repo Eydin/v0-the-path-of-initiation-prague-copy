@@ -128,7 +128,7 @@ export default async function BlogPostPage({
     <div className="home-cream isolate overflow-x-hidden">
       <Header />
       {showBanner && (
-        <div className="fixed top-20 left-0 right-0 z-40 bg-amber-500 px-4 py-2 text-center text-sm font-semibold text-black">
+        <div className="fixed top-(--header-height) left-0 right-0 z-40 bg-amber-500 px-4 py-2 text-center text-sm font-semibold text-black">
           {bannerText}
         </div>
       )}
@@ -136,7 +136,7 @@ export default async function BlogPostPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <main id="main-content" tabIndex={-1} className={`relative min-h-screen pt-20 ${showBanner ? "mt-9" : ""}`}>
+      <main id="main-content" tabIndex={-1} className={`relative min-h-screen pt-(--header-height) ${showBanner ? "mt-9" : ""}`}>
         {/* ── Hero ──────────────────────────────────────────────── */}
         <section className="relative flex min-h-[60vh] items-end overflow-hidden">
           <ParallaxImage src={`/images/art/${post.coverImage}`} alt="" position="center 30%" priority />

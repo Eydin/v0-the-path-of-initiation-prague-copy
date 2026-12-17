@@ -1,16 +1,13 @@
 "use client"
 
-import { motion } from "framer-motion"
-import { Menu, ChevronDown } from "lucide-react"
-import { useEffect, useId, useRef, useState, type ComponentPropsWithoutRef } from "react"
+import { Menu } from "lucide-react"
+import { useEffect, useId, useRef, useState } from "react"
 import { useTranslations } from "next-intl"
 import { Link } from "@/i18n/navigation"
 import { BRAND } from "@/lib/brand-names"
+import { FREE_CALL } from "@/lib/cal"
+import { BookLink } from "@/components/book-link"
 import { LocaleSwitcher } from "@/components/locale-switcher"
-
-function MenuLink({ href, ...props }: ComponentPropsWithoutRef<"a"> & { href: string }) {
-  return href.startsWith("https://") ? <a href={href} {...props} /> : <Link href={href} {...props} />
-}
 
 function useMenuDismissal<T extends HTMLElement>(open: boolean, dismiss: () => void) {
   const container = useRef<T>(null)
@@ -59,7 +56,7 @@ function DropdownLink({ label, items, openMenu, setOpenMenu }: {
   return (
     <div
       ref={container}
-      className="relative"
+      className="md:relative"
       onPointerEnter={(event) => {
         if (event.pointerType === "mouse" && !open) setOpenMenu({ id, pinned: false })
       }}
@@ -73,10 +70,9 @@ function DropdownLink({ label, items, openMenu, setOpenMenu }: {
         aria-expanded={open}
         aria-controls={id}
         onClick={() => setOpenMenu(pinned ? null : { id, pinned: true })}
-        className="group peer flex min-h-10 cursor-pointer items-center gap-1 text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary aria-expanded:text-primary"
+        className="peer mx-auto flex min-h-11 cursor-pointer items-center whitespace-nowrap text-muted-foreground transition-colors hover:text-primary aria-expanded:text-primary"
       >
         {label}
-        <ChevronDown className="h-3.5 w-3.5 transition-transform group-aria-expanded:rotate-180" />
       </button>
       {/* hover bridge + panel */}
       <div
@@ -84,16 +80,16 @@ function DropdownLink({ label, items, openMenu, setOpenMenu }: {
         inert={!open}
         className="invisible absolute left-1/2 top-full z-50 -translate-x-1/2 pt-4 opacity-0 transition-opacity duration-200 peer-aria-expanded:visible peer-aria-expanded:opacity-100"
       >
-        <div className="max-h-[calc(100dvh-6rem)] w-64 overflow-y-auto border border-border/60 bg-background/95 p-2 shadow-2xl backdrop-blur-md">
+        <div className="max-h-[var(--menu-height)] w-[min(16rem,calc(100vw-1.5rem))] overflow-y-auto border border-border/60 bg-background/95 p-2 shadow-2xl backdrop-blur-md">
           {items.map((item) => (
-            <MenuLink
+            <Link
               key={item.href}
               href={item.href}
               onClick={() => setOpenMenu(null)}
               className="block px-4 py-2.5 text-sm tracking-wide text-muted-foreground transition-colors hover:bg-primary/10 hover:text-primary"
             >
               {item.label}
-            </MenuLink>
+            </Link>
           ))}
         </div>
       </div>
@@ -101,13 +97,28 @@ function DropdownLink({ label, items, openMenu, setOpenMenu }: {
   )
 }
 
-export function Header() {
+export function Header({ home = false }: { home?: boolean }) {
   const t = useTranslations("Header")
   const a11y = useTranslations("Accessibility")
   const [openMenu, setOpenMenu] = useState<OpenMenu>(null)
-  const dropdownProps = { openMenu, setOpenMenu }
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
-  const mobileMenu = useMenuDismissal<HTMLElement>(mobileMenuOpen, () => setMobileMenuOpen(false))
+  const [menuOpen, setMenuOpen] = useState(false)
+  const menu = useMenuDismissal<HTMLElement>(menuOpen, () => setMenuOpen(false))
+  const [scrolled, setScrolled] = useState(false)
+  const dropdownProps = {
+    openMenu,
+    setOpenMenu: (next: OpenMenu) => {
+      if (next) setMenuOpen(false)
+      setOpenMenu(next)
+    },
+  }
+
+  useEffect(() => {
+    if (!home) return
+    const update = () => setScrolled(window.scrollY > 20)
+    update()
+    window.addEventListener("scroll", update, { passive: true })
+    return () => window.removeEventListener("scroll", update)
+  }, [home])
 
   const activations = [
     { href: "/life-activation", label: BRAND.lifeActivation },
@@ -130,180 +141,95 @@ export function Header() {
     { href: "/meditation-and-prayer", label: t("nav.meditationPrayer") },
   ]
 
-  const aboutLinks = [
+  const menuLinks = [
     { href: "/our-mission", label: t("nav.mission") },
-    { href: "https://thepathofinitiationprague.com/#guide", label: t("nav.guide") },
+    { href: "/#guide", label: t("nav.guide") },
     { href: "/lineage", label: t("nav.lineage") },
     { href: "/testimonials", label: t("nav.testimonials") },
     { href: "/certifications", label: t("nav.certifications") },
     { href: "/community", label: t("nav.community") },
-  ]
-
-  const simpleLinks = [
-    { href: "/calendar", label: t("nav.calendar") },
+    { href: "/packages", label: t("nav.packages") },
     { href: "/blog", label: t("nav.blog") },
   ]
 
   return (
-    <motion.header
-      ref={mobileMenu.container}
-      initial={{ opacity: 0, y: -20 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.8, ease: [0.25, 0.4, 0.25, 1] }}
-      className="fixed top-0 left-0 right-0 z-50 border-b border-border/40 bg-background/80 backdrop-blur-md"
+    <header
+      ref={menu.container}
+      className={`alchemy-header fixed inset-x-0 top-0 z-50 ${home && !scrolled && !menuOpen ? "before:opacity-0" : ""}`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-        <Link href="/" className="flex flex-col leading-none">
-          <span className="font-serif text-xs tracking-[0.3em] text-primary">THE</span>
-          <span className="font-serif text-sm tracking-[0.2em] text-primary">PATH OF</span>
-          <span className="font-serif text-xs tracking-[0.3em] text-brown-light">INITIATION</span>
+      <div className="alchemy-wrap relative grid min-h-[var(--header-height)] grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 pt-2 md:flex md:px-4 md:py-3 min-[72rem]:gap-4 min-[72rem]:px-8">
+        <Link
+          href={home ? "/#story" : "/"}
+          onClick={() => setMenuOpen(false)}
+          className="mr-auto flex min-w-0 items-center gap-2 max-[19rem]:flex-col max-[19rem]:items-start max-[19rem]:gap-4 sm:gap-3"
+        >
+          <span aria-hidden className="flex shrink-0 flex-col font-serif text-[8px] leading-[1.25] sm:text-[9px]">
+            <span className="tracking-[0.3em] text-primary">THE</span>
+            <span className="text-[1.15em] tracking-[0.2em] text-primary">PATH OF</span>
+            <span className="tracking-[0.3em] text-brown-light">INITIATION</span>
+          </span>
+          <span className="font-[family-name:var(--font-cormorant)] text-[15px] leading-[1.1] font-semibold text-balance min-[22rem]:text-lg lg:text-[22px] xl:text-[26px]">
+            The Path of Initiation Prague
+          </span>
         </Link>
 
-        {/* Desktop Navigation */}
-        <nav aria-label={a11y("mainNavigation")} className="hidden items-center gap-4 lg:flex xl:gap-7">
-          <DropdownLink {...dropdownProps} label={t("activationsGroup")} items={activations} />
-          <Link href="/packages" className="text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary">
-            {t("nav.packages")}
-          </Link>
-          <DropdownLink {...dropdownProps} label={t("healingGroup")} items={healing} />
-          <DropdownLink {...dropdownProps} label={t("workshopsGroup")} items={workshops} />
-          <DropdownLink {...dropdownProps} label={t("aboutGroup")} items={aboutLinks} />
-          {simpleLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary"
-            >
-              {link.label}
-            </Link>
-          ))}
-          <LocaleSwitcher />
+        <nav
+          aria-label={a11y("mainNavigation")}
+          className="relative col-span-full row-start-2 flex shrink-0 items-center justify-center gap-x-2 text-[12px] font-semibold text-muted-foreground max-[19rem]:grid max-[19rem]:grid-cols-2 md:static min-[22rem]:gap-x-3 min-[22rem]:text-[14px] md:text-[13px] min-[72rem]:gap-5 min-[72rem]:text-[15px] xl:gap-[26px]"
+        >
+          <DropdownLink {...dropdownProps} label={t("nav.healing")} items={healing} />
+          <DropdownLink {...dropdownProps} label={t("nav.classes")} items={workshops} />
+          <DropdownLink {...dropdownProps} label={t("nav.path")} items={activations} />
           <Link
-            href="/life-activation"
-            className="border border-primary bg-primary/10 px-5 py-2 font-serif text-sm tracking-wide text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+            href={home ? "/#dates" : "/calendar"}
+            onClick={() => setMenuOpen(false)}
+            className="flex min-h-11 items-center justify-center hover:text-gold"
           >
-            {t("beginJourney")}
+            {t("nav.calendar")}
           </Link>
+          <BookLink slug={FREE_CALL.namespace} className="alchemy-button px-3 py-3 max-[56rem]:hidden min-[72rem]:px-5">
+            {t("freeCall")}
+          </BookLink>
         </nav>
 
-        {/* Mobile Header Controls */}
-        <div className="flex shrink-0 items-center gap-4 lg:hidden">
+        <div className="flex shrink-0 items-center gap-2 max-[19rem]:absolute max-[19rem]:top-1 max-[19rem]:right-[var(--gutter)] lg:gap-5">
           <LocaleSwitcher />
           <button
-            ref={mobileMenu.trigger}
+            ref={menu.trigger}
             type="button"
             aria-label={a11y("menu")}
-            aria-expanded={mobileMenuOpen}
-            aria-controls={mobileMenuOpen ? "mobile-navigation" : undefined}
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="flex size-11 items-center justify-center"
+            aria-expanded={menuOpen}
+            aria-controls={menuOpen ? "site-menu" : undefined}
+            onClick={() => {
+              setOpenMenu(null)
+              setMenuOpen(!menuOpen)
+            }}
+            className="flex min-h-11 min-w-11 cursor-pointer items-center justify-center gap-2 rounded-full border-[1.5px] border-[#fbf6ee]/55 text-[15px] font-bold hover:bg-white/10 lg:px-4"
           >
-            <Menu className="h-6 w-6 text-primary" />
+            <Menu className="size-[18px]" />
+            <span className="hidden lg:inline">{a11y("menu")}</span>
           </button>
         </div>
-      </div>
 
-      {/* Mobile Navigation */}
-      {mobileMenuOpen && (
-        <motion.nav
-          id="mobile-navigation"
-          aria-label={a11y("mainNavigation")}
-          initial={{ opacity: 0, height: 0 }}
-          animate={{ opacity: 1, height: "auto" }}
-          className="max-h-[calc(100dvh-5.5rem)] overflow-y-auto border-t border-border/40 bg-background/95 px-6 py-5 lg:hidden [&_a]:min-h-6"
-        >
-          <div className="flex flex-col gap-5">
-            <div>
-              <p className="mb-2 font-serif text-xs uppercase tracking-[0.3em] text-primary">{t("activationsGroup")}</p>
-              <div className="flex flex-col gap-2.5 pl-1">
-                {activations.map((link) => (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    className="text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary"
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    {link.label}
-                  </Link>
-                ))}
-              </div>
-            </div>
-            <Link
-              href="/packages"
-              className="font-serif text-xs uppercase tracking-[0.3em] text-primary"
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              {t("nav.packages")}
-            </Link>
-            <div>
-              <p className="mb-2 font-serif text-xs uppercase tracking-[0.3em] text-primary">{t("healingGroup")}</p>
-              <div className="flex flex-col gap-2.5 pl-1">
-                {healing.map((link) => (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    className="text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary"
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    {link.label}
-                  </Link>
-                ))}
-              </div>
-            </div>
-            <div>
-              <p className="mb-2 font-serif text-xs uppercase tracking-[0.3em] text-primary">{t("workshopsGroup")}</p>
-              <div className="flex flex-col gap-2.5 pl-1">
-                {workshops.map((link) => (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    className="text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary"
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    {link.label}
-                  </Link>
-                ))}
-              </div>
-            </div>
-            <div>
-              <p className="mb-2 font-serif text-xs uppercase tracking-[0.3em] text-primary">{t("aboutGroup")}</p>
-              <div className="flex flex-col gap-2.5 pl-1">
-                {aboutLinks.map((link) => (
-                  <MenuLink
-                    key={link.href}
-                    href={link.href}
-                    className="text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary"
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    {link.label}
-                  </MenuLink>
-                ))}
-              </div>
-            </div>
-            <div className="flex flex-col gap-2.5 border-t border-border/40 pt-4">
-              {simpleLinks.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className="text-sm tracking-wide text-muted-foreground transition-colors hover:text-primary"
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  {link.label}
-                </Link>
-              ))}
-            </div>
-            <div className="flex flex-col gap-3 border-t border-border/40 pt-4">
+        {menuOpen && (
+          <nav
+            id="site-menu"
+            aria-label={a11y("menu")}
+            className="absolute inset-x-0 top-full ml-auto max-h-[var(--menu-height)] overflow-y-auto border border-border/60 bg-background/95 p-2 shadow-2xl backdrop-blur-md md:right-4 md:w-64 min-[72rem]:right-8"
+          >
+            {menuLinks.map((link) => (
               <Link
-                href="/life-activation"
-                onClick={() => setMobileMenuOpen(false)}
-                className="mt-1 inline-block border border-primary bg-primary/10 px-5 py-2 text-center font-serif text-sm tracking-wide text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+                key={link.href}
+                href={link.href}
+                onClick={() => setMenuOpen(false)}
+                className="flex min-h-11 items-center px-4 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:bg-primary/10 hover:text-primary"
               >
-                {t("beginJourney")}
+                {link.label}
               </Link>
-            </div>
-          </div>
-        </motion.nav>
-      )}
-    </motion.header>
+            ))}
+          </nav>
+        )}
+      </div>
+    </header>
   )
 }

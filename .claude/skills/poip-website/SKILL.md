@@ -213,14 +213,18 @@ into the calendar, and returning to the same link after dismissal.
   copy or booking-link changes, update affected translations, regenerate
   the chatbot knowledge, inspect the diff, and click through each booking
   choice without submitting a real booking.
-- Currently wired up this way: nearly every class/session page, plus the
-  homepage CTA (`components/cta-section.tsx`, Life Activation). Healing and
+- Currently wired up this way: nearly every class/session page, plus Life
+  Activation in the homepage's `ways-to-begin.tsx`.
+  The homepage calendar features the next four local events from `lib/schedule.ts`.
+  Its `BookLink` takes the verified `bookSlug` and occurrence date; events
+  without direct booking or inside Cal.com's 24-hour notice window link to
+  their own page. The full `/calendar` page shows all upcoming events. Healing and
   reading pages built on `components/healing-session-page.tsx` just pass
   `calEmbed` (or `bookOptions` for in-person/remote pairs) in their config
   — no manual `CalcomPopupLoader` needed there.
 - The free 30-minute call (`FREE_CALL` / `FREE_CALL_URL` in `lib/cal.ts`) is
-  offered in four places: the homepage "not sure?" links (hero,
-  "What are you looking for?", "Your first step"), `BookingBlock`'s
+  offered in the shared site header, the homepage hero, "What are you looking for?",
+  the closing dragon CTA (`components/cta-section.tsx`), `BookingBlock`'s
   `FreeCallButton`, a link under the chat input, and the chatbot prompt
   (`lib/chatbot/knowledge.ts`), which suggests it to undecided visitors.
 
@@ -229,6 +233,7 @@ into the calendar, and returning to the same link after dismissal.
 | What | Where |
 |---|---|
 | Route pages | `app/[locale]/<route>/page.tsx` |
+| Homepage layout, styles and artwork | `app/[locale]/page.tsx`, `app/[locale]/home.css`, `public/images/prague-home/` |
 | Root layout, JSON-LD, body-level `overflow-x-hidden` | `app/[locale]/layout.tsx` |
 | Sitemap | `app/sitemap.ts` |
 | All page copy, per-locale | `messages/{en,cs,de,ro}.json` |
@@ -243,7 +248,7 @@ into the calendar, and returning to the same link after dismissal.
 | `CAL_ORIGIN`, `CalEmbed` type, `calEmbedAttrs` helper, `FREE_CALL` (plain module, safe in server components) | `lib/cal.ts` |
 | Popup link by Cal slug, usable from server components | `components/book-link.tsx` |
 | Loads Cal.com's embed script for the booking popup (mount once per page) | `components/calcom-popup-loader.tsx` |
-| Site nav (desktop + mobile, **both** live here; mobile language selector stays visible beside the menu button) | `components/header.tsx` |
+| Shared desktop and mobile navigation; `<Header home />` overlays the Prague hero and links to `#dates`, `<Header />` uses the dark background and links to `/calendar` | `components/header.tsx`, `app/globals.css` (`--header-height`) |
 | Footer nav | `components/footer.tsx` |
 | Sacred Geometry I–IV cross-links | `components/sacred-geometry-series-links.tsx` |
 | Locale/routing config | `i18n/routing.ts` |
@@ -313,11 +318,8 @@ into the calendar, and returning to the same link after dismissal.
   content.
 - Flex rows of badges/pills need explicit `flex-wrap` — plain `flex` doesn't
   wrap to a new line on narrow viewports (real, not phantom, overflow).
-- The homepage is the only page with its own per-page `overflow-x-hidden`
-  wrapper div. The actual fix for a site-wide mobile-overflow class of bug
-  was moving that to `<body>` in `app/[locale]/layout.tsx` once — prefer
-  that kind of root-cause fix over re-wrapping each affected page
-  individually.
+- Site-wide horizontal overflow is handled on `<body>` in `app/[locale]/layout.tsx`.
+  Fix overflowing content rather than adding per-page overflow wrappers.
 
 ## Windows dev-machine gotchas (this specific box)
 
