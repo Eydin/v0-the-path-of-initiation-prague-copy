@@ -43,7 +43,7 @@ export default async function Testimonials({
   return (
     <div className="home-cream isolate overflow-x-hidden">
       <Header />
-      <main id="main-content" tabIndex={-1} className="pt-20 bg-[linear-gradient(rgba(245,239,224,0.86),rgba(245,239,224,0.93)),url('/images/life-activation-bg.jpg')] bg-fixed bg-cover">
+      <main id="main-content" tabIndex={-1} className="pt-(--header-height) bg-[linear-gradient(rgba(245,239,224,0.86),rgba(245,239,224,0.93)),url('/images/life-activation-bg.jpg')] bg-fixed bg-cover">
         <div className="relative mx-auto max-w-7xl px-6 py-16">
           {/* Featured Testimonial: Maria */}
           <ScrollReveal>

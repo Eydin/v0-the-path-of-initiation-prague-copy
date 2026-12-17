@@ -48,7 +48,7 @@ export default async function CalendarPage({
   return (
     <div className="home-cream isolate overflow-x-hidden">
       <Header />
-      <main id="main-content" tabIndex={-1} className="relative min-h-screen bg-[url('/images/art/starry-rhone-gogh.jpg')] bg-cover bg-fixed bg-center pt-20">
+      <main id="main-content" tabIndex={-1} className="relative min-h-screen bg-[url('/images/art/starry-rhone-gogh.jpg')] bg-cover bg-fixed bg-center pt-(--header-height)">
         <div className="relative z-10">
           {/* ── Hero ──────────────────────────────────────────────── */}
           <section className="on-image relative py-20 lg:py-28">

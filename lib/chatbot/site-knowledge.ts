@@ -2015,12 +2015,12 @@ Contact form
 Hello, I read your mission page and would like to arrange a short consultation call.
 Diana and Radu Coman
 The Path of Initiation, Prague
+Book a free call
 Activations & Initiations
-Healing Sessions
 Healing & Workshops
-Workshops
-About
-Begin Your Journey
+Healing
+Classes
+The Path
 Packages
 Healing Packages
 Meditation and Prayer
@@ -3051,11 +3051,12 @@ View Details
 Not Sure Which Class Is Right for You?
 Reach out and we will help you choose the class that fits where you are right now.
 Hello, I would like to learn more about your classes and workshops.
+Book a free call
 Activations & Initiations
-Healing Sessions
 Healing & Workshops
-About
-Begin Your Journey
+Healing
+Classes
+The Path
 Our Mission
 Packages
 Healing Packages
@@ -3076,24 +3077,21 @@ Calendar
 Community
 
 ## PAGE: (component) calendar-widget-section.tsx
-ev.date
-In Prague
-This week in Prague
-Coming up in Prague
-It's a quiet week here, so here's what's coming next. Save the date!
-Here is everything coming up. Scroll through, pick one and come along!
-Previous events
-Next events
-The next seven days
-Today
-Wake up the gifts you were born with
-Step through a doorway into a new chapter
-Learn something wonderful in a small, friendly group
-Tea, good company and a calm evening together
-Come along
+community#meditation-evening
+community#socialization-evening
+community#prayer-evening
+spiritual-intuition
+astral-travel
+seven-mystery-schools
+stress-management
+initiation
+Join us in Prague
+Whether you're taking your first steps or deepening your practice, we'd love to welcome you to one of our upcoming classes or community gatherings.
+Our classes are taught in English in Vršovice, Prague. Individual healing sessions are available by appointment.
+Reserve a place
+2-day initiation
 New dates are on their way. Check the calendar or write to us!
 See the full calendar
-Not sure what's for you? Just ask, we love questions.
 The Path Ahead
 Calendar of Classes
 Every activation, initiation, workshop and community gathering held in Prague and other international locations over the coming season. Follow the path one step at a time.
@@ -3104,22 +3102,6 @@ Workshop
 Community
 Not sure where to begin? Reach out and Radu will guide you personally.
 Ask About a Class
-
-## PAGE: (component) classes-section.tsx
-Learn with us
-Classes in Prague
-Small, friendly groups where you learn real tools you can use in daily life. Most people begin with the Life Activation.
-A one-to-one session that wakes up the gifts you were born with. Many people feel lighter, clearer and more themselves afterwards. It's the first step on the path.
-Start here
-About 2 hours · one-to-one · in person in Prague
-Two days with a small group where you learn how to clear and protect your energy, recognise the patterns that run your life and change them, and create a sacred space at home.
-Initiation
-2 days · small group · in person in Prague
-View Full Calendar
-Sacred geometry, astral travel, talking with your higher self and more. Hands-on classes you can join step by step, at your own pace.
-Keep learning
-Half-day and weekend classes · small groups
-Learn More
 
 ## PAGE: (component) community-carousel.tsx
 Community in Prague
@@ -3224,11 +3206,10 @@ Pay for one evening at a time
 Tea and snacks included
 
 ## PAGE: (component) cta-section.tsx
-life-activation
-all/life-activation
-Your Invitation
-Are You Ready to Walk the Path?
-The door is open, but only you can choose to step through it. If you feel the call, let's start with the beginning: the Life Activation.
+The power in you has waited long enough.
+Let's talk about awakening it.
+In a free 30-minute conversation, we'll listen to what's happening in your life, answer your questions and explore what might support you best. No pressure, no obligation.
+Message us on WhatsApp
 Book a Life Activation
 
 ## PAGE: (component) email-contact-button.tsx
@@ -3263,63 +3244,49 @@ What we teach comes from the ancient mystery schools and the universal science t
 It is for modern men and women who want to feel better, understand themselves and live with more purpose and joy.
 
 ## PAGE: (component) facts-section.tsx
-/testimonials#maria-testimonial
-/testimonials#ana-testimonial
-/testimonials
-Curious where this path can take you? Here is what others have found.
-A Legacy That Speaks for Itself
-Years of Unbroken Lineage
-Countries Worldwide
-Initiates Worldwide
-Follow the Journey of Our Students and Teachers
-Wall of Love
+Throughout history, seekers, artists, philosophers and scientists have explored the relationship between the mysteries of the universe and the mysteries within themselves.
+The Modern Mystery School carries forward a tradition of spiritual initiation in the lineage of King Salomon, making these ancient teachings available to you today.
+You walk in great company
+Walk through the Hall of Initiates
+years of unbroken lineage
+countries worldwide
+Tens of thousands
+members worldwide
+What people found here
+Modern Mystery School Documentary:
+Living in Full Empowerment
+The Path to Purpose
+Read more on the Wall of Love
 The initiation ceremony was beyond my imagination. I felt genuinely welcome and it truly feels like I've found a community that I'm super happy to belong to.
-Maria from Czech Republic
+Maria, Czech Republic
 Radu didn't tell me what to do and what not to do. He really helps me to hear my own truth, my own clarity.
-Ana from Czech Republic
+Ana, Czech Republic
 I came seeking answers and found a whole new dimension of life. The tools I received are beyond anything I imagined.
-Sophie from Canada
+Sophie, Canada
 
 ## PAGE: (component) faq-section.tsx
-./ui/accordion
-Before You Begin
-Frequently Asked Questions
+Your questions, answered
 I'm new to this — where should I start?
 Begin with a Life Activation — a gentle, profound entry point that needs no prior knowledge or spiritual background. If you'd like guidance first, reach out on WhatsApp and Radu or Diana will help you find the right first step.
-What is the Modern Mystery School, and the lineage of King Salomon?
-A spiritual lineage tracing back over 3,000 years, carried hand to hand through initiation rather than written teaching alone — not a recent pop-up, but a system handed down intact from teacher to student, refined for many generations.
+What is the Modern Mystery School?
+The Modern Mystery School is an international school of spiritual development in the lineage of King Salomon. Its teachings and practices are transmitted directly from teacher to student through training and initiation, preserving a living tradition across generations.
 Do I need to believe in anything specific for this to work?
-No. Bring your doubts with you if you have them — most people who walk this path did too, when they started. You don't need a particular belief system, only a willingness to show up, receive with an open mind and do the work that is presented to you to experience the transformation for yourself.
+No. Bring your doubts with you if you have them. You don't need a particular belief system, only a willingness to show up, receive with an open mind and do the work that is presented to you.
 How is this different from therapy or coaching?
-This is spiritual and energetic work, not a medical or psychological service — it doesn't replace therapy or any treatment prescribed by a doctor. Many people do both, side by side.
+This is spiritual and energetic work, not a medical or psychological service, and it doesn't replace therapy or any treatment prescribed by a doctor. Many people do both, side by side.
 How do I know which session is right for me?
-Reach out on WhatsApp and share a little about what's going on — Radu and Diana will guide you to understand what will benefit you the most in your current situation.
-
-## PAGE: (component) first-steps-section.tsx
-Where to begin
-Your first step on the path
-You don't need to commit to everything at once. The path unfolds one step at a time, and each step is complete in itself.
-Start here
-Learn more
-One-to-one · about 2 hours · in person in Prague
-A one-to-one session with Radu or Diana, both certified Life Activation practitioners who recertify every year. It awakens the gifts already encoded in your DNA: you sit and stand comfortably while your energy is cleared and balanced, then 22 of the 24 strands of your physical and spiritual DNA are activated, followed by a short reading. There is nothing to prepare: you simply receive.
-Afterwards people often feel warmth, emotion, deep relaxation or new clarity, and the activation keeps unfolding over the next one to three months.
-2-day initiation · in Prague
-For when you're ready to go deeper. Over two days you receive the teachings, practical tools and sacred initiation ceremony that make you an Initiate in the lineage of King Salomon, with everything you need to keep transforming on your own.
-Continue with
-Healer training · classes · community
-From there, the path is yours to shape: become a certified healer in the Modern Mystery School tradition through Healers Academy, study workshops such as Sacred Geometry and Astral Travel, and grow with a warm community in Prague that walks the path with you.
-See upcoming classes
-Not sure which step is right for you? Book a free 30-minute call
-Your Invitation
-Are You Ready to Walk the Path?
-The door is open, but only you can choose to step through it. If you feel the call, let's start with the beginning: the Life Activation.
-Book a Life Activation
+Reach out on WhatsApp and share a little about what's going on. Radu and Diana will help you understand what will benefit you the most in your current situation.
+Where do sessions and classes take place?
+We meet in Vršovice, Prague 10, for classes and in-person sessions. Some healing sessions are also available remotely. You'll find the options on each session page.
+Do I need to speak English?
+We teach our classes and workshops in English. Most one-to-one healing sessions involve very little talking, so you're welcome even if you don't speak English. If you're unsure, contact us before booking.
+Can I receive a healing without following the path of initiation?
+Yes. You can book a healing session without committing to initiation or further training. If a particular session requires any preparation, you'll find it on the session page.
 
 ## PAGE: (component) footer.tsx
 PATH OF
 radu@thepathofinitiationprague.com
-Healing, initiation and training in the lineage of King Salomon, with Guides Radu and Diana Coman in Prague.
+Healing, initiation and training in the lineage of King Salomon with Diana and Radu Coman, certified teachers and healers in Prague.
 Prague, Czech Republic
 Aura Healing
 Contact
@@ -3329,12 +3296,12 @@ Certified by the Modern Mystery School — The Path of Initiation Prague
 Privacy Policy
 Terms and Conditions
 Withdraw from a Contract
+Book a free call
 Activations & Initiations
-Healing Sessions
 Healing & Workshops
-Workshops
-About
-Begin Your Journey
+Healing
+Classes
+The Path
 Our Mission
 Packages
 Healing Packages
@@ -3354,13 +3321,14 @@ Testimonials
 Certifications
 Calendar
 Community
-The Path of Initiation:
-A 3,000-Year-Old Lineage
-Healing, meditation and spiritual training in Prague, with Radu & Diana Coman, certified teachers of the Modern Mystery School.
-For thousands of years, the mystery schools passed on practical tools for knowing yourself, healing body and soul, and living with purpose: the path walked by Leonardo da Vinci, Nikola Tesla and Isaac Newton. Today it's open to anyone who feels the call.
+Explore healing, Life Activation, workshops and spiritual initiation in Prague with Diana and Radu Coman, certified teachers and healers of the Modern Mystery School.
+Prague, the city of the alchemists
+Your inner alchemy begins here.
+Discover more of who you are and what you're capable of. Through healing, ancient teachings and spiritual initiation, we help you bring that potential into your everyday life.
 I'm looking for healing
-I want to learn & grow
-Not sure where to begin? Book a free 30-minute call
+I want to learn and grow
+Not sure where to begin?
+Book a free 30-minute call
 Hello, I would like to learn more about the Path of Initiation.
 
 ## PAGE: (component) guide-section.tsx
@@ -3394,7 +3362,7 @@ Julius Caesar
 Cleopatra
 Hall of Initiates
 You walk in great company
-Kings and queens, artists and scientists were initiated on this same path — Leonardo da Vinci, Nikola Tesla, Isaac Newton among them. Their portraits hang here as witnesses.
+The Modern Mystery School counts artists, scientists and philosophers among the initiates of its tradition. Here are some of the people the school honours, from Leonardo da Vinci to Isaac Newton and Nikola Tesla.
 Father of Hermetic wisdom
 The pharaoh who built temples
 Keeper of the sacred feminine
@@ -3422,17 +3390,18 @@ The deathless adept
 Statesman of conscience
 Frequency and light
 Architect of the spirit
-What if you could access the exact same path, tools and power they did — what would your legacy be?
+As you explore your own gifts, what legacy would you like to leave?
 Portraits: historical artworks & photographs, Wikimedia Commons.
 
 ## PAGE: (component) header.tsx
 PATH OF
+The Path of Initiation Prague
+Book a free call
 Activations & Initiations
-Healing Sessions
 Healing & Workshops
-Workshops
-About
-Begin Your Journey
+Healing
+Classes
+The Path
 Our Mission
 Packages
 Healing Packages
@@ -3490,65 +3459,52 @@ We are certified Modern Mystery School practitioners and teachers. Whichever of 
 Radu Coman
 I am a certified Modern Mystery School Guide, Teacher and Healer. I take time to listen, answer your questions and guide you gently through every step.
 
-## PAGE: (component) healings-widget-section.tsx
-One-to-one healing in Prague
-Are you looking for healing for yourself or a loved one?
-Stress, heaviness, old patterns, a body or a heart that needs relief — whatever you are carrying, you don't have to carry it alone. Every session is personal, in a safe and caring space, and many leave feeling lighter, clearer and more like themselves again.
-One-to-one, personal sessions
-In person in Prague or at a distance
-Not sure which one? We'll help you choose
-Explore all healings
-Help me choose
-Hello, I am looking for a healing and would like help choosing the right one for me.
-
 ## PAGE: (component) hero-section.tsx
-Prague, Czech Republic
-The Path of Initiation:
-A 3,000-Year-Old Lineage
-Healing, meditation and spiritual training in Prague, with Radu & Diana Coman, certified teachers of the Modern Mystery School.
-For thousands of years, the mystery schools passed on practical tools for knowing yourself, healing body and soul, and living with purpose: the path walked by Leonardo da Vinci, Nikola Tesla and Isaac Newton. Today it's open to anyone who feels the call.
+Explore healing, Life Activation, workshops and spiritual initiation in Prague with Diana and Radu Coman, certified teachers and healers of the Modern Mystery School.
+Prague, the city of the alchemists
+Your inner alchemy begins here.
+Discover more of who you are and what you're capable of. Through healing, ancient teachings and spiritual initiation, we help you bring that potential into your everyday life.
 I'm looking for healing
-I want to learn & grow
-Not sure where to begin? Book a free 30-minute call
+I want to learn and grow
+Not sure where to begin?
+Book a free 30-minute call
 Hello, I would like to learn more about the Path of Initiation.
 
 ## PAGE: (component) initiate-invite.tsx
-Curious where this path can take you? Here is what others have found.
-A Legacy That Speaks for Itself
-Years of Unbroken Lineage
-Countries Worldwide
-Initiates Worldwide
-Follow the Journey of Our Students and Teachers
-Wall of Love
-The initiation ceremony was beyond my imagination. I felt genuinely welcome and it truly feels like I've found a community that I'm super happy to belong to.
-Maria from Czech Republic
-Radu didn't tell me what to do and what not to do. He really helps me to hear my own truth, my own clarity.
-Ana from Czech Republic
-I came seeking answers and found a whole new dimension of life. The tools I received are beyond anything I imagined.
-Sophie from Canada
+The healer and the warrior
+Within each of us lives both a healer and a warrior. One teaches us compassion, the other courage. Together, they form the foundation of the path of initiation in the lineage of King Salomon.
+The healer path
+Learning to understand yourself, heal what holds you back and develop the compassion and ability to support others on their journey.
+who you truly are
+The warrior path
+Developing the strength, discipline and discernment to master yourself, stand for what you believe in and consciously direct your life.
+Both paths begin with Empower Thyself
+A two-day experience of ancient teachings, practical tools and spiritual initiation. An opportunity to take a more conscious and active role in your own evolution.
+Your Empower Thyself booking includes a Life Activation session before initiation.
+See the next dates
+How the path works
 
 ## PAGE: (component) looking-for-section.tsx
-lucide-react
 stressed
 /max-meditation
 Maybe you need this
 What are you looking for?
-Tap what feels true for you right now, and we'll show you a good place to start.
+Start with where you are. Choose what resonates with you, and we'll suggest a place to begin.
 I'm stressed and can't switch off
 Max Meditation
 Certain people drain my energy
 Emotional Cord Cutting
 I keep repeating the same old patterns
 Treating of Negative Habits
-My body needs relief and healing
+I want to feel better in my body
 Ensofic Reiki
-Something in me feels missing
+I feel disconnected from myself
 Hermetic Soul Retrieval
-I want to discover my gifts
+I want to discover my potential
 Life Activation
-I've always wanted to learn this
+I want to explore my spirituality
 Empower Thyself
-I'd love to meet kind, like-minded people
+I'm looking for a community
 Community evenings
 Still not sure?
 Book a free 30-minute call and we'll help you choose.
@@ -3592,16 +3548,15 @@ application/x-www-form-urlencoded;charset=UTF-8
 ml-submit
 submitting
 subscribe
-Letters from the Path
-Subscribe to the Newsletter
-Weekly letters on initiation, sacred geometry, and the work of the soul. Also includes links to free guided meditations and Chi Do.
+Let's stay in touch.
+A little inspiration for your spiritual journey, delivered to your inbox. Explore ancient wisdom, practical teachings and guided meditations you can bring into your everyday life.
 Your email
 Submitting...
 Subscribe
 Please enter your email address.
 Thank you — your subscription request has been received.
 Something went wrong. Please try again or contact us directly.
-No noise. Unsubscribe anytime.
+You're free to unsubscribe at any time.
 
 ## PAGE: (component) parallax-image.tsx
 end start
@@ -3640,28 +3595,63 @@ Egyptian Aura Healing — restoring the 7 layers of the aura.
 Sacred space and living temples.
 
 ## PAGE: (component) teaser-section.tsx
-A path, not a quick fix
-Real change, at your own pace
-The path of initiation unfolds over months, not over a weekend. You learn practical tools, use them in daily life and grow step by step, with us and a warm community beside you.
-You don't need to be special or have everything figured out. If you are curious and willing to practise , you are ready to begin.
-All you need to bring
+What you can expect
+A spiritual path you can live every day
+Initiation is a beginning. What unfolds from there is a journey of getting to know yourself, discovering your potential and learning to consciously create the life you want to live.
+The teachings are practical, designed to be lived and experienced. Over time, you may notice changes in how you respond to challenges, relate to others and make decisions that feel true to who you are.
+You don't need any previous spiritual experience. You simply need the willingness to discover more of yourself.
+What makes the difference
 Curiosity
-An open mind and the wish to see things in a new way.
-A little practice
-A few minutes a day with the tools you learn. That is where the change happens.
+The courage to question what you know and explore what lies beyond it.
+Daily practice
+A little time each day to put the teachings into practice and experience the results for yourself.
 Willingness to grow
-The wish to understand yourself better and take your life into your own hands.
-A kind heart
-The joy of sharing what you grow into with the people around you.
-It is your journey, and you will never walk it alone: we are here to guide you, and the community is here to cheer you on.
+The openness to look within, move beyond old patterns and take responsibility for your own life.
+An open heart
+The desire to bring more of who you truly are into the world and make a difference in the lives of others.
 
 ## PAGE: (component) upcoming-dates.tsx
 Next Dates in Prague
 See the full calendar
 
+## PAGE: (component) ways-to-begin.tsx
+healings
+intuition
+astral-travel
+initiation
+Where to begin
+There is no single starting point that suits everyone. You may feel drawn to a healing session, curious about a particular teaching, or ready to explore the path of initiation.
+Where most people begin
+Glowing DNA strands
+There is more to you than what you've discovered so far. Life Activation is an ancient spiritual practice designed to awaken your innate gifts and reconnect you with your potential.
+One-to-one with Radu or Diana, about 2 hours.
+Read more
+By appointment
+2-day initiation
+Healing sessions
+Healing crystals on a dark table
+One-to-one energy healing for body, mind and soul, in person or remote.
+A glowing spiral of light
+Clearer decisions, a better sense of people, and more trust in yourself.
+The Milky Way over a dark landscape
+The art and science of travelling beyond the physical body.
+The initiation altar dressed in red
+Initiation into the lineage of King Salomon, over two days.
+What people often experience
+A sense of lightness
+Greater clarity
+Deep inner peace
+A return to themselves
+These are some of the experiences people share with us. What you discover may be entirely your own.
+
 ## PAGE: (component) welcome-strip.tsx
-Hi, we're Diana and Radu
-We'll welcome you in person in Prague, take the time to listen, and guide you through every step. Whether you come for a healing, a class or a calm evening with the community, you won't be on your own.
+We're Diana and Radu
+Diana Coman smiling
+Radu Coman smiling
+Before we became teachers and healers, we were seekers ourselves. We know what it feels like to sense there's more to life, without quite knowing where to begin.
+Today, we share in Prague the teachings and practices that have transformed our own lives. We're here to listen, share our experience and support you in discovering what's possible for you.
+We're both certified teachers and healers of the Modern Mystery School, and we continue our training each year to stay certified.
+Close biographies
 Get to know us
 
 ## PAGE: (component) withdrawal-form.tsx
@@ -3691,6 +3681,7 @@ All fields are required unless marked optional.
 
 ## PAGE: (data) healings.ts
 8.500 CZK
+1.333 CZK
 life-activation
 /life-activation
 full-spirit-activation
@@ -3737,6 +3728,5 @@ meridian-line-balancing
 /meridian-line-balancing
 tree-of-life-awakening
 /tree-of-life-awakening
-1.333 CZK
 chakra-awakening
 /chakra-awakening`;

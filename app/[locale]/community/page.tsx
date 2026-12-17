@@ -142,7 +142,7 @@ export default async function CommunityPage({
   return (
     <div className="home-cream isolate overflow-x-hidden">
       <Header />
-      <main id="main-content" tabIndex={-1} className="pt-20">
+      <main id="main-content" tabIndex={-1} className="pt-(--header-height)">
         {/* ── Hero: daylight, the hosts smiling, what this is in one sentence ── */}
         <section className="relative py-14 lg:py-20">
           <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 md:grid-cols-[1.15fr_0.85fr]">

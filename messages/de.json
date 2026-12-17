@@ -4,35 +4,35 @@
     "mainNavigation": "Hauptnavigation",
     "menu": "Menü",
     "changeLanguage": "{code} – Sprache wechseln ({language})",
-    "pauseVideo": "Hintergrundvideo pausieren",
-    "playVideo": "Hintergrundvideo abspielen",
+    "pauseAnimation": "Drehung des Siegels anhalten",
+    "playAnimation": "Drehung des Siegels starten",
+    "playFilm": "Video „{title}“ abspielen",
     "gallery": "Fotos unserer Gemeinschaft",
     "pauseSlideshow": "Diashow pausieren",
     "playSlideshow": "Diashow starten",
-    "eventDay": "Veranstaltung geplant",
     "bookingCalendar": "Buchungskalender",
     "closeBooking": "Buchungskalender schließen",
     "chatMessages": "Chatnachrichten"
   },
   "Hero": {
-    "location": "Prag, Tschechische Republik",
-    "titleLine1": "Der Pfad der Initiation:",
-    "titleLine2": "Eine 3.000 Jahre alte Linie",
-    "subtitle": "Heilung, Meditation und spirituelle Ausbildung in Prag, mit Radu & Diana Coman, zertifizierten Lehrern der Modern Mystery School.",
-    "intro": "Seit Jahrtausenden geben die Mysterienschulen praktische Werkzeuge weiter, um dich selbst zu erkennen, Körper und Seele zu heilen und ein sinnerfülltes Leben zu führen: den Weg, den Leonardo da Vinci, Nikola Tesla und Isaac Newton gegangen sind. Heute steht er jedem offen, der den Ruf spürt.",
+    "metaDescription": "Entdecke Heilung, Life Activation, Workshops und spirituelle Initiation in Prag mit Diana und Radu Coman, zertifizierten Lehrern und Heilern der Modern Mystery School.",
+    "eyebrow": "Prag, die Stadt der Alchemisten",
+    "title": "Hier beginnt deine innere Alchemie.",
+    "subtitle": "Entdecke mehr darüber, wer du bist und wozu du fähig bist. Mit Heilung, alten Lehren und spiritueller Initiation helfen wir dir, dein Potenzial im Alltag zu leben.",
     "doorHealing": "Ich suche Heilung",
-    "doorLearn": "Ich möchte lernen & wachsen",
-    "askLink": "Unsicher, wo du anfangen sollst? Buche ein kostenloses 30-minütiges Gespräch",
+    "doorLearn": "Ich möchte lernen und wachsen",
+    "unsure": "Unsicher, wo du anfangen sollst?",
+    "askLink": "Buche ein kostenloses 30-minütiges Gespräch",
     "inquiry": "Hallo, ich würde gerne mehr über den Pfad der Initiation erfahren."
   },
   "Header": {
+    "freeCall": "Gratisgespräch buchen",
     "activationsGroup": "Aktivierungen & Initiationen",
-    "healingGroup": "Heilsitzungen",
     "healingWorkshopsGroup": "Heilung & Workshops",
-    "workshopsGroup": "Workshops",
-    "aboutGroup": "Über uns",
-    "beginJourney": "Beginne deine Reise",
     "nav": {
+      "healing": "Heilung",
+      "classes": "Kurse",
+      "path": "Der Pfad",
       "mission": "Unsere Mission",
       "packages": "Pakete",
       "healingPackages": "Heilungspakete",
@@ -57,7 +57,7 @@
     }
   },
   "Footer": {
-    "tagline": "Heilung, Initiation und Ausbildung in der Linie von König Salomon, mit den Guides Radu und Diana Coman in Prag.",
+    "tagline": "Heilung, Initiation und Ausbildung in der Linie von King Salomon mit Diana und Radu Coman, zertifizierten Lehrern und Heilern in Prag.",
     "location": "Prag, Tschechische Republik",
     "auraHealing": "Aura-Heilung",
     "contact": "Kontakt",
@@ -90,30 +90,19 @@
     "seeFullCalendar": "Zum vollständigen Kalender"
   },
   "CalendarWidget": {
-    "eyebrow": "In Prag",
-    "heading": "Diese Woche in Prag",
-    "headingNext": "Demnächst in Prag",
-    "body": "{count, plural, one {Diese Woche passiert etwas Schönes. Komm dazu!} other {Diese Woche passieren # schöne Dinge. Such dir eins aus und komm vorbei!}}",
-    "bodyNext": "Diese Woche ist es bei uns ruhig, deshalb hier, was als Nächstes kommt. Merk dir den Termin!",
-    "bodyAll": "Hier ist alles, was ansteht. Stöbere, such dir etwas aus und komm vorbei!",
-    "prev": "Vorherige Termine",
-    "next": "Nächste Termine",
-    "weekLabel": "Die nächsten sieben Tage",
-    "today": "Heute",
-    "vibe": {
-      "Activation": "Wecke die Gaben, mit denen du geboren wurdest",
-      "Initiation": "Tritt durch eine Tür in ein neues Kapitel",
-      "Workshop": "Lerne etwas Wunderbares in einer kleinen, herzlichen Gruppe",
-      "Community": "Tee, gute Gesellschaft und ein ruhiger Abend zusammen"
-    },
-    "join": "Komm dazu",
+    "joinUs": "Komm zu uns nach Prag",
+    "invitation": "Ob du gerade deine ersten Schritte machst oder deine Praxis vertiefst, wir freuen uns, dich bei einem unserer nächsten Kurse oder einem Treffen unserer Gemeinschaft zu begrüßen.",
+    "appointments": "Wir unterrichten auf Englisch im Prager Stadtteil Vršovice. Für eine persönliche Heilsitzung kannst du einen individuellen Termin vereinbaren.",
+    "reserve": "Platz reservieren",
+    "initiation": "Zweitägige Initiation",
     "empty": "Neue Termine sind unterwegs. Schau in den Kalender oder schreib uns!",
-    "button": "Zum ganzen Kalender",
-    "footnote": "Nicht sicher, was zu dir passt? Frag einfach, wir lieben Fragen."
+    "button": "Zum ganzen Kalender"
   },
   "Facts": {
-    "intro": "Neugierig, wohin dich dieser Weg führen kann? Das haben andere gefunden.",
-    "heading": "Ein Vermächtnis, das für sich spricht",
+    "intro": "Seit jeher haben Suchende, Künstler, Philosophen und Wissenschaftler erforscht, wie die Geheimnisse des Universums mit den Geheimnissen im eigenen Inneren zusammenhängen.",
+    "tradition": "Die Modern Mystery School führt die Tradition der spirituellen Initiation in der Linie von King Salomon fort und macht dir diese alten Lehren heute zugänglich.",
+    "heading": "Du bist in bester Gesellschaft",
+    "hall": "Geh durch die Halle der Eingeweihten",
     "stats": [
       {
         "number": "3.000+",
@@ -124,24 +113,27 @@
         "label": "Länder weltweit"
       },
       {
-        "number": "44.000+",
-        "label": "Initiierte weltweit"
+        "number": "Zehntausende",
+        "label": "Mitglieder weltweit"
       }
     ],
-    "videosHeading": "Verfolge die Reise unserer Studenten und Lehrer",
-    "wallOfLove": "Wand der Liebe",
+    "found": "Was Menschen hier gefunden haben",
+    "documentary": "Dokumentarfilm der Modern Mystery School:",
+    "empowermentFilm": "In der eigenen Kraft leben",
+    "purposeFilm": "Der Weg zur eigenen Bestimmung",
+    "wallOfLove": "Lies mehr auf der Wand der Liebe",
     "testimonials": [
       {
         "quote": "Die Initiationszeremonie übertraf meine Vorstellungskraft. Ich fühlte mich wirklich willkommen, und es fühlt sich wirklich so an, als hätte ich eine Gemeinschaft gefunden, der ich unglaublich gerne angehöre.",
-        "author": "Maria aus Tschechien"
+        "author": "Maria, Tschechien"
       },
       {
         "quote": "Radu hat mir nicht gesagt, was ich tun und lassen soll. Er hilft mir wirklich, meine eigene Wahrheit, meine eigene Klarheit zu hören.",
-        "author": "Ana aus Tschechien"
+        "author": "Ana, Tschechien"
       },
       {
         "quote": "Ich kam auf der Suche nach Antworten und fand eine ganz neue Dimension des Lebens. Die Werkzeuge, die ich erhielt, übertrafen alles, was ich mir vorgestellt hatte.",
-        "author": "Sophie aus Kanada"
+        "author": "Sophie, Kanada"
       }
     ]
   },
@@ -169,35 +161,36 @@
     ]
   },
   "Teaser": {
-    "eyebrow": "Ein Weg, keine schnelle Lösung",
-    "heading": "Echte Veränderung in deinem Tempo",
-    "body1": "Der Weg der Initiation entfaltet sich über Monate, nicht an einem Wochenende. Du lernst praktische Werkzeuge, nutzt sie im Alltag und wächst Schritt für Schritt, mit uns und einer herzlichen Gemeinschaft an deiner Seite.",
-    "body2": "Du musst nichts Besonderes sein und nicht alles schon wissen. Wenn du <emphasis>neugierig bist und üben möchtest</emphasis>, bist du bereit anzufangen.",
-    "expectedHeading": "Alles, was du mitbringen musst",
+    "eyebrow": "Was dich erwartet",
+    "heading": "Ein spiritueller Weg, den du jeden Tag leben kannst",
+    "body1": "Die Initiation ist ein Anfang. Auf dem Weg, der sich dir damit öffnet, lernst du dich selbst kennen, entdeckst dein Potenzial und lernst, das Leben, das du führen möchtest, bewusst zu gestalten.",
+    "body2": "Die Lehren sind für die Praxis gedacht. Du wendest sie im Alltag an und erfährst selbst, was sie bewirken. Mit der Zeit bemerkst du vielleicht, dass du anders mit Herausforderungen umgehst, anderen Menschen anders begegnest und Entscheidungen triffst, die sich für dich stimmig anfühlen.",
+    "body3": "Du brauchst keine spirituelle Vorerfahrung. Es genügt, dass du bereit bist, mehr über dich selbst zu entdecken.",
+    "expectedHeading": "Was den Unterschied macht",
     "expectations": [
       {
         "title": "Neugier",
-        "description": "Einen offenen Geist und die Lust, Dinge neu zu sehen."
+        "description": "Der Mut, das zu hinterfragen, was du weißt, und zu erkunden, was darüber hinausgeht."
       },
       {
-        "title": "Ein wenig Übung",
-        "description": "Ein paar Minuten täglich mit den Werkzeugen, die du lernst. Dort geschieht die Veränderung."
+        "title": "Tägliche Praxis",
+        "description": "Jeden Tag ein wenig Zeit, um das Gelernte anzuwenden und selbst zu erfahren, was es bewirkt."
       },
       {
         "title": "Bereitschaft zu wachsen",
-        "description": "Den Wunsch, dich besser zu verstehen und dein Leben selbst in die Hand zu nehmen."
+        "description": "Die Offenheit, nach innen zu schauen, alte Muster zu überwinden und Verantwortung für dein eigenes Leben zu übernehmen."
       },
       {
-        "title": "Ein gütiges Herz",
-        "description": "Die Freude, das, wozu du wirst, mit den Menschen um dich herum zu teilen."
+        "title": "Ein offenes Herz",
+        "description": "Der Wunsch, der Welt mehr von dem zu zeigen, was dich wirklich ausmacht, und im Leben anderer etwas zu bewegen."
       }
-    ],
-    "expectedClosing": "Es ist dein Weg, und du gehst ihn nie allein: Wir begleiten dich, und die Gemeinschaft feuert dich an."
+    ]
   },
   "CTA": {
-    "eyebrow": "Deine Einladung",
-    "heading": "Bist du bereit, den Pfad zu beschreiten?",
-    "body": "Die Tür steht offen, doch nur du kannst dich entscheiden, hindurchzutreten. Wenn du den Ruf spürst, lass uns mit dem Anfang beginnen: der Life Activation.",
+    "heading": "Die Kraft in dir hat lange genug gewartet.",
+    "invitation": "Lass uns darüber sprechen, wie du sie wecken kannst.",
+    "body": "In einem kostenlosen 30-minütigen Gespräch hören wir dir zu, beantworten deine Fragen und erkunden gemeinsam, was dir gerade am besten helfen könnte. Ohne Druck und ganz unverbindlich.",
+    "message": "Schreib uns auf WhatsApp",
     "bookLifeActivation": "Life Activation buchen"
   },
   "Guide": {
@@ -212,34 +205,10 @@
     "dianaBody3": "Gemeinsam mit ihrem Ehemann Radu leitet, unterrichtet und heilt sie jene, die diesen Weg ebenfalls gehen möchten, und hilft, die Prager Gemeinschaft aufzubauen — und teilt diese alten, transformativen Praktiken, um anderen zu helfen, die Kluft zwischen Theorie und Realität zu überbrücken, von bloßer Neugier bis hin zu tiefgreifender persönlicher Meisterschaft.",
     "dianaQuote": "Es gibt einen Unterschied zwischen zu hören, dass etwas möglich ist, und es selbst zu erleben. Zweiteres verändert alles."
   },
-  "Classes": {
-    "eyebrow": "Lerne mit uns",
-    "heading": "Kurse in Prag",
-    "intro": "Kleine, herzliche Gruppen, in denen du echte Werkzeuge für den Alltag lernst. Die meisten beginnen mit der Life Activation.",
-    "items": [
-      {
-        "description": "Eine Einzelsitzung, die die Gaben weckt, mit denen du geboren wurdest. Viele fühlen sich danach leichter, klarer und mehr wie sie selbst. Es ist der erste Schritt auf dem Weg.",
-        "tag": "Hier beginnen",
-        "meta": "Etwa 2 Stunden · Einzelsitzung · vor Ort in Prag"
-      },
-      {
-        "description": "Zwei Tage in einer kleinen Gruppe, in denen du lernst, deine Energie zu reinigen und zu schützen, die Muster zu erkennen, die dein Leben lenken, und sie zu verändern, und dir zu Hause einen heiligen Raum zu schaffen.",
-        "tag": "Initiation",
-        "meta": "2 Tage · kleine Gruppe · vor Ort in Prag"
-      },
-      {
-        "title": "Zum ganzen Kalender",
-        "description": "Heilige Geometrie, Astralreisen, Gespräche mit deinem höheren Selbst und mehr. Praxisnahe Kurse, die du Schritt für Schritt in deinem Tempo besuchen kannst.",
-        "tag": "Weiter lernen",
-        "meta": "Halbtages- und Wochenendkurse · kleine Gruppen"
-      }
-    ],
-    "learnMore": "Mehr erfahren"
-  },
   "LookingFor": {
     "eyebrow": "Vielleicht brauchst du genau das",
     "heading": "Was suchst du?",
-    "intro": "Tippe auf das, was sich gerade für dich stimmig anfühlt, und wir zeigen dir, wo du gut beginnen kannst.",
+    "intro": "Fang dort an, wo du gerade stehst. Wähle aus, was dich anspricht, und wir schlagen dir einen ersten Schritt vor.",
     "tryLabel": "Probier",
     "tiles": {
       "stressed": {
@@ -255,49 +224,99 @@
         "try": "Behandlung negativer Gewohnheiten"
       },
       "body": {
-        "feel": "Mein Körper braucht Erleichterung und Heilung",
+        "feel": "Ich möchte mich in meinem Körper wohler fühlen",
         "try": "Ensofic Reiki"
       },
       "missing": {
-        "feel": "Etwas in mir fühlt sich fehlend an",
+        "feel": "Ich habe den Kontakt zu mir selbst verloren",
         "try": "Hermetische Seelenrückholung"
       },
       "gifts": {
-        "feel": "Ich möchte meine Gaben entdecken",
+        "feel": "Ich möchte mein Potenzial entdecken",
         "try": "Life Activation"
       },
       "learn": {
-        "feel": "Das wollte ich schon immer lernen",
+        "feel": "Ich möchte meine Spiritualität erkunden",
         "try": "Empower Thyself"
       },
       "people": {
-        "feel": "Ich möchte herzliche, gleichgesinnte Menschen treffen",
+        "feel": "Ich suche eine Gemeinschaft",
         "try": "Gemeinschaftsabende"
       }
     },
     "unsure": "Noch unsicher?",
     "unsureLink": "Buche ein kostenloses 30-minütiges Gespräch, wir helfen dir bei der Wahl."
   },
+  "WaysToBegin": {
+    "heading": "Wo du anfangen kannst",
+    "intro": "Der erste Schritt sieht für jeden Menschen anders aus. Vielleicht zieht es dich zu einer Heilsitzung, eine bestimmte Lehre weckt deine Neugier oder du bist bereit, den Weg der Initiation zu erkunden.",
+    "start": "Hier beginnen die meisten",
+    "activationAlt": "Leuchtende DNA-Stränge",
+    "activationBody": "In dir steckt mehr, als du bisher entdeckt hast. Life Activation ist eine uralte spirituelle Praxis, die deine angeborenen Gaben wecken und dich wieder mit deinem Potenzial verbinden soll.",
+    "activationMeta": "Einzelsitzung mit Radu oder Diana, etwa 2 Stunden.",
+    "readMore": "Mehr erfahren",
+    "appointment": "Nach Vereinbarung",
+    "from": "Ab {price}",
+    "twoDays": "Zweitägige Initiation",
+    "healing": {
+      "title": "Heilsitzungen",
+      "alt": "Heilkristalle auf einem dunklen Tisch",
+      "body": "Energetische Einzelsitzungen für Körper, Geist und Seele, vor Ort oder aus der Ferne."
+    },
+    "intuition": {
+      "alt": "Eine leuchtende Lichtspirale",
+      "body": "Entscheide klarer, spüre besser, was in anderen vorgeht, und vertraue dir selbst mehr."
+    },
+    "astral": {
+      "alt": "Die Milchstraße über einer dunklen Landschaft",
+      "body": "Die Kunst und Wissenschaft des Reisens jenseits des physischen Körpers."
+    },
+    "initiation": {
+      "alt": "Der rot geschmückte Initiationsaltar",
+      "body": "Zwei Tage der Initiation in die Linie von King Salomon."
+    },
+    "effectsHeading": "Was viele Menschen erleben",
+    "effects": ["Ein Gefühl von Leichtigkeit", "Mehr Klarheit", "Tiefer innerer Frieden", "Zurück zu sich selbst"],
+    "effectsNote": "Das sind einige der Erfahrungen, von denen uns Menschen erzählen. Vielleicht entdeckst du etwas ganz Eigenes."
+  },
+  "InitiateInvite": {
+    "heading": "Der Heiler und der Krieger",
+    "intro": "In jedem von uns leben ein Heiler und ein Krieger. Der eine lehrt uns Mitgefühl, der andere Mut. Gemeinsam bilden sie die Grundlage für den Weg der Initiation in der Linie von King Salomon.",
+    "healer": "Der Weg des Heilers",
+    "healerBody": "Du lernst, dich selbst zu verstehen und zu heilen, was dich zurückhält. Dabei entwickelst du das Mitgefühl und die Fähigkeit, andere auf ihrem Weg zu unterstützen.",
+    "center": "wer du wirklich bist",
+    "warrior": "Der Weg des Kriegers",
+    "warriorBody": "Du entwickelst Kraft, Disziplin und Urteilsvermögen. So lernst du, dich selbst zu führen, für deine Überzeugungen einzustehen und deinem Leben bewusst eine Richtung zu geben.",
+    "begin": "Beide Wege beginnen mit Empower Thyself",
+    "description": "Zwei Tage mit alten Lehren, praktischen Werkzeugen und spiritueller Initiation. Eine Gelegenheit, deine eigene Entwicklung bewusster und aktiver zu gestalten.",
+    "included": "Bei deiner Buchung von Empower Thyself ist eine Life Activation vor der Initiation inbegriffen.",
+    "dates": "Die nächsten Termine ansehen",
+    "more": "Wie der Weg funktioniert"
+  },
   "Welcome": {
-    "heading": "Hallo, wir sind Diana und Radu",
-    "body": "Wir empfangen dich persönlich in Prag, nehmen uns Zeit, dir zuzuhören, und begleiten dich durch jeden Schritt. Ob du für eine Heilung, einen Kurs oder einen ruhigen Abend mit der Gemeinschaft kommst, du bist nicht allein.",
+    "heading": "Wir sind Diana und Radu",
+    "dianaAlt": "Diana Coman lächelt",
+    "raduAlt": "Radu Coman lächelt",
+    "body1": "Bevor wir Lehrer und Heiler wurden, waren wir selbst auf der Suche. Wir wissen, wie es sich anfühlt, zu spüren, dass es im Leben noch mehr gibt, ohne so recht zu wissen, wo man anfangen soll.",
+    "body2": "Heute teilen wir hier in Prag die Lehren und Praktiken mit dir, die unser eigenes Leben verändert haben. Wir hören dir zu, erzählen dir von unseren Erfahrungen und unterstützen dich dabei, zu entdecken, was für dich möglich ist.",
+    "certified": "Wir sind beide zertifizierte Lehrer und Heiler der Modern Mystery School und bilden uns jedes Jahr weiter, um unsere Zertifizierung zu behalten.",
+    "collapse": "Biografien schließen",
     "link": "Lern uns kennen"
   },
   "FAQ": {
-    "eyebrow": "Bevor du beginnst",
-    "heading": "Häufig gestellte Fragen",
+    "heading": "Antworten auf deine Fragen",
     "items": [
       {
         "q": "Ich bin neu in diesem Bereich — wo sollte ich anfangen?",
         "a": "Beginne mit einer Life Activation — einem sanften, tiefgreifenden Einstiegspunkt, der keine Vorkenntnisse oder spirituellen Hintergrund erfordert. Wenn du zuerst eine Orientierung möchtest, melde dich auf WhatsApp, und Radu oder Diana helfen dir, den richtigen ersten Schritt zu finden."
       },
       {
-        "q": "Was ist die Modern Mystery School, und die Linie von König Salomon?",
-        "a": "Eine spirituelle Linie, die über 3.000 Jahre zurückreicht und von Hand zu Hand durch Initiation weitergegeben wird, statt nur in schriftlicher Lehre — nicht über Nacht entstanden, sondern ein System, das unversehrt von Lehrer zu Schüler weitergereicht wird, verfeinert über viele Generationen hinweg."
+        "q": "Was ist die Modern Mystery School?",
+        "a": "Die Modern Mystery School ist eine internationale Schule für spirituelle Entwicklung in der Linie von King Salomon. Ihre Lehren und Praktiken werden durch Ausbildung und Initiation direkt von Lehrer zu Schüler weitergegeben. So bleibt die Tradition über Generationen hinweg lebendig."
       },
       {
         "q": "Muss ich an etwas Bestimmtes glauben, damit das wirkt?",
-        "a": "Nein. Bring ruhig deine Zweifel mit, falls du welche hast — die meisten, die diesen Weg gehen, hatten sie am Anfang auch. Du brauchst kein bestimmtes Glaubenssystem, nur die Bereitschaft, dich zu zeigen, mit offenem Geist anzunehmen und die Arbeit zu tun, die dir vorgelegt wird, um die Verwandlung selbst zu erfahren."
+        "a": "Nein. Bring deine Zweifel ruhig mit, falls du welche hast. Du brauchst kein bestimmtes Glaubenssystem, nur die Bereitschaft, zu kommen, dich mit offenem Geist darauf einzulassen und die Übungen zu machen, die wir dir zeigen."
       },
       {
         "q": "Wie unterscheidet sich das von Therapie oder Coaching?",
@@ -305,7 +324,19 @@
       },
       {
         "q": "Woher weiß ich, welche Sitzung die richtige für mich ist?",
-        "a": "Melde dich auf WhatsApp und erzähle kurz, was gerade bei dir los ist — Radu und Diana helfen dir zu verstehen, was dir in deiner aktuellen Situation am meisten nützt."
+        "a": "Schreib uns auf WhatsApp und erzähl kurz, was gerade bei dir los ist. Radu und Diana helfen dir herauszufinden, was dir in deiner aktuellen Situation am meisten nützt."
+      },
+      {
+        "q": "Wo finden die Sitzungen und Kurse statt?",
+        "a": "Für Kurse und persönliche Sitzungen treffen wir uns in Vršovice in Prag 10. Einige Heilsitzungen bieten wir auch aus der Ferne an. Die Möglichkeiten findest du auf der Seite der jeweiligen Sitzung."
+      },
+      {
+        "q": "Muss ich Englisch sprechen?",
+        "a": "Wir unterrichten unsere Kurse und Workshops auf Englisch. Bei den meisten Einzelsitzungen wird nur wenig gesprochen. Du bist also auch ohne Englischkenntnisse willkommen. Wenn du unsicher bist, melde dich vor der Buchung bei uns."
+      },
+      {
+        "q": "Kann ich eine Heilsitzung buchen, ohne den Weg der Initiation zu gehen?",
+        "a": "Ja. Mit einer Heilsitzung verpflichtest du dich weder zu einer Initiation noch zu einer weiteren Ausbildung. Falls eine Sitzung eine bestimmte Vorbereitung erfordert, findest du die Hinweise auf der jeweiligen Seite."
       }
     ]
   },
@@ -332,7 +363,7 @@
   "HallOfInitiates": {
     "eyebrow": "Halle der Initiierten",
     "heading": "Du wandelst in <emphasis>erlesener Gesellschaft</emphasis>",
-    "intro": "Könige und Königinnen, Künstler und Wissenschaftler wurden auf demselben Pfad initiiert — darunter Leonardo da Vinci, Nikola Tesla, Isaac Newton. Ihre Porträts hängen hier als Zeugen.",
+    "intro": "Die Modern Mystery School zählt auch Künstler, Wissenschaftler und Philosophen zu den Eingeweihten ihrer Tradition. Hier siehst du einige der Persönlichkeiten, die die Schule ehrt, von Leonardo da Vinci bis zu Isaac Newton und Nikola Tesla.",
     "initiates": [
       { "name": "Hermes Trismegistos", "role": "Vater der hermetischen Weisheit" },
       { "name": "Hatschepsut", "role": "Die Pharaonin, die Tempel erbaute" },
@@ -362,20 +393,19 @@
       { "role": "Frequenz und Licht" },
       { "role": "Architekt des Geistes" }
     ],
-    "closing": "Was, wenn du Zugang zu genau <emphasis>demselben</emphasis> Pfad, denselben Werkzeugen und derselben Kraft hättest, die sie hatten — was wäre dein Vermächtnis?",
+    "closing": "Wenn du deine eigenen Gaben entdeckst, welches <emphasis>Vermächtnis</emphasis> möchtest du hinterlassen?",
     "portraitsCredit": "Porträts: historische Kunstwerke & Fotografien, Wikimedia Commons."
   },
   "Newsletter": {
-    "eyebrow": "Briefe vom Pfad",
-    "heading": "Abonniere den Newsletter",
-    "intro": "Wöchentliche Briefe über Initiation, Heilige Geometrie und die Arbeit der Seele. Enthält außerdem Links zu kostenlosen geführten Meditationen und Chi Do.",
-    "placeholder": "Deine E-Mail",
+    "heading": "Bleiben wir in Kontakt.",
+    "intro": "Ein wenig Inspiration für deinen spirituellen Weg, direkt in dein Postfach. Entdecke alte Weisheit, praktische Lehren und geführte Meditationen für deinen Alltag.",
+    "emailLabel": "Deine E-Mail",
     "submitting": "Wird gesendet...",
     "subscribe": "Abonnieren",
     "errorEmpty": "Bitte gib deine E-Mail-Adresse ein.",
     "success": "Danke — deine Anmeldung wurde entgegengenommen.",
     "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuche es erneut oder kontaktiere uns direkt.",
-    "footnote": "Kein Lärm. Jederzeit abbestellbar."
+    "footnote": "Du kannst dich jederzeit abmelden."
   },
   "LifeActivation": {
     "heroEyebrow": "Modern Mystery School · Linie von König Salomon",
@@ -2714,42 +2744,6 @@
     "duration": "1,5 Stunden",
     "bookingNote": "Max Meditation findet alle zwei Wochen bei unserem Meditationsabend in Prag statt. Buche deinen Platz auf der Seite Gemeinschaft, oder melde dich bei Fragen.",
     "inquiry": "Hallo, ich möchte mehr über Max Meditation erfahren."
-  },
-  "HealingsWidget": {
-    "eyebrow": "Heilung eins zu eins in Prag",
-    "heading": "Suchst du Heilung für dich selbst oder einen geliebten Menschen?",
-    "body": "Stress, Schwere, alte Muster, ein Körper oder ein Herz, das Erleichterung braucht — was auch immer du trägst, du musst es nicht allein tragen. Jede Sitzung ist persönlich, in einem sicheren und liebevollen Raum, und viele gehen leichter, klarer und wieder mehr bei sich selbst nach Hause.",
-    "perks": [
-      "Persönliche Sitzungen, eins zu eins",
-      "Vor Ort in Prag oder aus der Ferne",
-      "Unsicher, welche? Wir helfen dir bei der Wahl"
-    ],
-    "button": "Alle Heilungen entdecken",
-    "askButton": "Hilf mir bei der Wahl",
-    "inquiry": "Hallo, ich suche eine Heilung und hätte gerne Hilfe bei der Wahl der richtigen für mich."
-  },
-  "FirstSteps": {
-    "eyebrow": "Wo du beginnst",
-    "heading": "Dein erster Schritt auf dem Pfad",
-    "intro": "Du musst dich nicht gleich auf alles festlegen. Der Pfad entfaltet sich Schritt für Schritt, und jeder Schritt ist in sich vollständig.",
-    "startHere": "Hier beginnen",
-    "learnMore": "Mehr erfahren",
-    "step1": {
-      "meta": "Einzelsitzung · ca. 2 Stunden · vor Ort in Prag",
-      "body": "Eine Einzelsitzung mit Radu oder Diana, beide zertifizierte Life Activation Practitioner, die sich jedes Jahr neu zertifizieren. Sie erweckt die Gaben, die bereits in deiner DNA angelegt sind: Du sitzt und stehst bequem, während deine Energie geklärt und ausgeglichen wird; dann werden 22 der 24 Stränge deiner physischen und spirituellen DNA aktiviert, gefolgt von einem kurzen Reading. Du musst nichts vorbereiten: Du empfängst einfach.",
-      "feel": "Danach spüren viele Wärme, Emotionen, tiefe Entspannung oder neue Klarheit, und die Aktivierung entfaltet sich in den folgenden ein bis drei Monaten weiter."
-    },
-    "step2": {
-      "meta": "Zweitägige Initiation · in Prag",
-      "body": "Für den Moment, in dem du bereit bist, tiefer zu gehen. In zwei Tagen erhältst du die Lehren, praktischen Werkzeuge und die heilige Initiationszeremonie, die dich zu einem Initiierten in der Linie von König Salomon machen, mit allem, was du brauchst, um dich selbstständig weiter zu wandeln."
-    },
-    "step3": {
-      "title": "Weiter mit",
-      "meta": "Heiler-Ausbildung · Kurse · Gemeinschaft",
-      "body": "Von da an gestaltest du den Pfad selbst: Werde in der Healers Academy zum zertifizierten Heiler in der Tradition der Modern Mystery School, besuche Workshops wie Sacred Geometry und Astralreisen und wachse mit einer herzlichen Gemeinschaft in Prag, die den Weg mit dir geht.",
-      "link": "Kommende Kurse ansehen"
-    },
-    "askLink": "Unsicher, welcher Schritt der richtige für dich ist? Buche ein kostenloses 30-minütiges Gespräch"
   },
   "ShamanicAuraClearing": {
     "heroEyebrow": "Aurareinigung",

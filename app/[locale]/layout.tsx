@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { notFound } from 'next/navigation'
 import { hasLocale, NextIntlClientProvider } from 'next-intl'
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server'
-import { Inter, Playfair_Display, Saira_Condensed } from 'next/font/google'
+import { Cormorant_Garamond, Inter, Mulish, Playfair_Display, Saira_Condensed } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { BookingDialogBoundary } from '@/components/calcom-popup-loader'
 import { ChatWidget } from '@/components/chat-widget'
@@ -11,6 +11,12 @@ import '../globals.css'
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" });
+const mulish = Mulish({ subsets: ["latin", "latin-ext"], variable: "--font-mulish" });
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin", "latin-ext"],
+  style: ["normal", "italic"],
+  variable: "--font-cormorant",
+});
 // tall condensed capitals for the big painting-hero titles (ImageHero in components/modality.tsx)
 const saira = Saira_Condensed({ subsets: ["latin", "latin-ext"], weight: ["400", "700"], variable: "--font-display" });
 
@@ -47,10 +53,11 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>
 }): Promise<Metadata> {
   const { locale } = await params
+  const t = await getTranslations({ locale, namespace: "Hero" })
 
   return {
     title: 'The Path of Initiation Prague',
-    description: 'A 3,000-year-old lineage of spiritual initiation, now open to the modern seeker. Begin your journey of transformation in Prague with Guides Radu and Diana Coman.',
+    description: t("metaDescription"),
     // Default keywords inherited by every page that doesn't set its own
     // (Next.js only replaces this field when a page's own generateMetadata
     // explicitly returns `keywords` — pages/blog posts and blog/[slug] do,
@@ -74,7 +81,7 @@ export async function generateMetadata({
     },
     openGraph: {
       title: 'The Path of Initiation Prague',
-      description: 'Begin your journey of spiritual transformation, life activation, and ancient mystery school lineage teachings locally in Prague.',
+      description: t("metaDescription"),
       url: SITE,
       siteName: 'The Path of Initiation Prague',
       images: [
@@ -135,7 +142,7 @@ export default async function LocaleLayout({
         "@id": `${SITE}/#website`,
         "url": SITE,
         "name": "The Path of Initiation Prague",
-        "description": "A 3,000-year-old lineage of spiritual initiation, now open to the modern seeker — with Guides Radu and Diana Coman in Prague.",
+        "description": messages.Hero.metaDescription,
         "inLanguage": JSON_LD_LANGUAGE[locale] ?? JSON_LD_LANGUAGE[routing.defaultLocale],
         "publisher": { "@id": `${SITE}/#organization` },
         "about": { "@id": `${SITE}/#organization` }
@@ -198,8 +205,7 @@ export default async function LocaleLayout({
         "description": "A dedicated training program and mystery school path in Prague focused on spiritual knowledge, divine purpose, healing and practical magic — part of the Modern Mystery School lineage. All workshops and classes are taught in English.",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Ve Smečkách 22, Nové Město",
-          "postalCode": "110 00",
+          "streetAddress": "Ruská 12, Vršovice",
           "addressLocality": "Prague",
           "addressCountry": "CZ"
         },
@@ -303,7 +309,7 @@ export default async function LocaleLayout({
             "name": "What is The Path of Initiation Prague?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The Path of Initiation Prague is a spiritual training path and mystery-school program in Prague, guided by Radu and Diana Coman, certified Guides in the Lineage of King Salomon (Modern Mystery School). It offers activations, initiations, healings and classes. All workshops and classes are taught in English."
+              "text": "The Path of Initiation Prague offers activations, initiations, healing sessions and classes with Radu and Diana Coman, certified teachers and healers of the Modern Mystery School. Radu is also a certified Guide. All workshops and classes are taught in English."
             }
           },
           {
@@ -327,7 +333,7 @@ export default async function LocaleLayout({
             "name": "What is Life Activation and how much does it cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Life Activation is the foundational session of the Modern Mystery School. It activates 22 of the 24 DNA strands to awaken your divine potential. The session lasts about 2 hours and the price is 8,500 CZK."
+              "text": "Life Activation is a spiritual practice designed to awaken your innate gifts and reconnect you with your potential. The session lasts about 2 hours and the price is 8,500 CZK."
             }
           },
           {
@@ -335,7 +341,7 @@ export default async function LocaleLayout({
             "name": "What is Empower Thyself?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Empower Thyself is the first level of initiation — a 2-day in-person program followed by weekly follow-up sessions over about three months, where you receive the sacred tools and teachings to take command of your life as an Initiate."
+              "text": "Empower Thyself is a two-day in-person programme of ancient teachings, practical tools and spiritual initiation. Your booking includes a Life Activation before the initiation and weekly follow-up sessions for about three months afterwards."
             }
           },
           {
@@ -343,15 +349,15 @@ export default async function LocaleLayout({
             "name": "Where is The Path of Initiation Prague located?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Ve Smečkách 22, Nové Město, 110 00 Prague, Czech Republic. You can reach Radu or Diana on WhatsApp at +420 792 908 296."
+              "text": "In-person sessions and classes take place in Vršovice, Prague, Czech Republic. You can reach Radu or Diana on WhatsApp at +420 792 908 296."
             }
           },
           {
             "@type": "Question",
-            "name": "What is the Modern Mystery School and the Lineage of King Salomon?",
+            "name": messages.FAQ.items[1].q,
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The Modern Mystery School is a worldwide spiritual education organisation that carries the Lineage of King Salomon — a tradition of mystery-school teachings spanning more than 3,000 years, founded by Gudni Gudnason. The Path of Initiation Prague teaches these authentic modalities locally in Prague."
+              "text": messages.FAQ.items[1].a
             }
           },
           {
@@ -368,7 +374,7 @@ export default async function LocaleLayout({
   };
 
   return (
-    <html lang={locale} data-scroll-behavior="smooth" className={`${inter.variable} ${playfair.variable} ${saira.variable}`}>
+    <html lang={locale} data-scroll-behavior="smooth" className={`${inter.variable} ${playfair.variable} ${saira.variable} ${mulish.variable} ${cormorant.variable}`}>
       <head>
         <script
           type="application/ld+json"

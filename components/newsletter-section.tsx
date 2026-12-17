@@ -2,9 +2,7 @@
 
 import { useState, type FormEvent } from "react"
 import { useTranslations } from "next-intl"
-import { ArrowRight, CheckCircle2, Mail, AlertCircle } from "lucide-react"
-import { ScrollReveal } from "@/components/scroll-reveal"
-import { ParallaxImage } from "@/components/parallax-image"
+import { CheckCircle2, AlertCircle } from "lucide-react"
 import { HoneypotField, useFormGuard } from "@/components/form-guard"
 import { checkFormGuard, HONEYPOT_FIELD } from "@/lib/form-guard"
 
@@ -87,60 +85,46 @@ export function NewsletterSection() {
   }
 
   return (
-    <section
-      id="newsletter"
-      className="relative flex items-center justify-center overflow-hidden"
-      style={{ minHeight: "clamp(460px, 60vh, 600px)" }}
-    >
-      <ParallaxImage src="/images/art/flammarion.jpg" alt="" position="center 30%" strength={60} />
-      <div className="image-veil image-veil--text absolute inset-0 bg-gradient-to-b from-background/85 via-background/70 to-background/90" />
-
-      <div className="relative z-10 mx-auto max-w-2xl px-6 text-center">
-        <ScrollReveal>
-          <div className="mx-auto mb-6 h-px w-24 bg-primary/60" />
-          <p className="mb-4 font-serif text-sm uppercase tracking-[0.4em] text-primary">
-            {t("eyebrow")}
-          </p>
-          <h2 className="mb-5 font-serif text-3xl leading-tight tracking-wide text-foreground md:text-4xl lg:text-5xl text-balance">
-            {t("heading")}
-          </h2>
-          <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-muted-foreground">
-            {t("intro")}
-          </p>
-
-          <form className="mx-auto flex max-w-md flex-col gap-3 sm:flex-row" onSubmit={handleSubmit} aria-label={t("heading")} aria-busy={status === "loading"}>
-            <div className="relative flex-1">
-              <Mail className="pointer-events-none absolute left-4 top-1/2 z-10 h-4 w-4 -translate-y-1/2 text-[#e3c36e]/80" />
-              <input
-                type="email"
-                inputMode="email"
-                autoComplete="email"
-                required
-                aria-describedby={message ? "newsletter-feedback" : undefined}
-                value={email}
-                onChange={(event) => setEmail(event.target.value)}
-                placeholder={t("placeholder")}
-                aria-label={t("placeholder")}
-                className="h-14 w-full rounded-sm border border-[#2a2118] bg-[#2a1a14]/90 pl-11 pr-4 text-base text-[#f5efe0] placeholder:text-[#cdbfa6] backdrop-blur-sm transition-colors focus:border-[#e3c36e] focus:outline-none focus:ring-1 focus:ring-[#e3c36e]"
-              />
-              <HoneypotField />
-            </div>
+    <section id="newsletter" className="bg-background px-[var(--gutter)] pb-[90px] text-foreground">
+      <div className="mx-auto max-w-[1120px] border-t border-gold/30 pt-[70px]">
+        <form
+          className="relative mx-auto max-w-[506px] rounded-[28px] border border-[#ead9bf] bg-[#fffdf8] p-6 sm:p-8"
+          onSubmit={handleSubmit}
+          aria-labelledby="newsletter-heading"
+          aria-busy={status === "loading"}
+        >
+          <h2 id="newsletter-heading" className="font-serif text-[30px] font-semibold">{t("heading")}</h2>
+          <p className="mt-2.5 leading-[1.6] text-muted-foreground">{t("intro")}</p>
+          <label htmlFor="newsletter-email" className="mt-5 block text-sm font-bold text-primary">{t("emailLabel")}</label>
+          <div className="mt-2 flex flex-wrap gap-2.5">
+            <input
+              id="newsletter-email"
+              type="email"
+              inputMode="email"
+              autoComplete="email"
+              required
+              aria-describedby={message ? "newsletter-feedback" : undefined}
+              value={email}
+              onChange={(event) => setEmail(event.target.value)}
+              placeholder="name@example.com"
+              className="min-h-12 min-w-0 flex-[1_1_200px] rounded-full border border-primary/70 bg-white px-[18px] text-base text-foreground placeholder:text-[#705e52]"
+            />
             <button
               type="submit"
               disabled={status === "loading"}
-              className="inline-flex h-14 items-center justify-center gap-3 rounded-sm border border-primary bg-primary px-8 font-serif text-sm uppercase tracking-widest text-primary-foreground transition-all hover:bg-primary/90 disabled:cursor-not-allowed disabled:opacity-70"
+              className="alchemy-button min-h-12 cursor-pointer px-[22px] py-3 disabled:cursor-not-allowed disabled:opacity-70"
             >
               {status === "loading" ? t("submitting") : t("subscribe")}
-              <ArrowRight className="h-4 w-4" />
             </button>
-          </form>
+          </div>
+          <HoneypotField />
 
           {message ? (
             <div
               id="newsletter-feedback"
               role={status === "error" ? "alert" : "status"}
-              className={`mt-4 flex items-center justify-center gap-2 text-sm ${
-                status === "error" ? "text-destructive" : "text-primary"
+              className={`mt-4 flex items-center gap-2 text-sm ${
+                status === "error" ? "text-[#991c35]" : "text-primary"
               }`}
             >
               {status === "success" ? (
@@ -152,10 +136,8 @@ export function NewsletterSection() {
             </div>
           ) : null}
 
-          <p className="mt-5 text-xs uppercase tracking-[0.2em] text-muted-foreground">
-            {t("footnote")}
-          </p>
-        </ScrollReveal>
+          <p className="mt-3 text-sm text-muted-foreground">{t("footnote")}</p>
+        </form>
       </div>
     </section>
   )

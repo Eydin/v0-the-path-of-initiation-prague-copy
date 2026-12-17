@@ -1,48 +1,64 @@
-import Image from "next/image"
-import { getTranslations } from "next-intl/server"
-import { ArrowDown } from "lucide-react"
-import { ScrollReveal } from "./scroll-reveal"
+"use client"
 
-// A warm, early "Hi, we're Diana and Radu": smiling faces near the top of the homepage, so visitors
-// know who will welcome them before they read anything else. Links down to the full guide section.
-export async function WelcomeStrip() {
-  const t = await getTranslations("Welcome")
+import Image from "next/image"
+import { useState, type ReactNode } from "react"
+import { useTranslations } from "next-intl"
+
+export function GuidePortraits({ hero = false }: { hero?: boolean }) {
+  const t = useTranslations("Welcome")
 
   return (
-    <section className="relative py-10">
-      <div className="mx-auto max-w-4xl px-6">
-        <ScrollReveal>
-          <div className="flex flex-col items-center gap-6 rounded-2xl border border-primary/20 bg-card px-6 py-8 text-center shadow-sm sm:flex-row sm:px-10 sm:text-left">
-            <div className="flex shrink-0 -space-x-5">
-              <Image
-                src="/images/diana-smiling-avatar.jpg"
-                alt="Diana Coman"
-                width={128}
-                height={128}
-                className="h-28 w-28 rounded-full border-4 border-card object-cover shadow-md sm:h-32 sm:w-32"
-              />
-              <Image
-                src="/images/Radu2.jpg"
-                alt="Radu Coman"
-                width={128}
-                height={128}
-                className="h-28 w-28 rounded-full border-4 border-card object-cover object-[50%_35%] shadow-md sm:h-32 sm:w-32"
-              />
-            </div>
-            <div>
-              <h2 className="font-serif text-3xl tracking-wide text-foreground">{t("heading")}</h2>
-              <p className="mt-3 leading-relaxed text-muted-foreground">{t("body")}</p>
-              <a
-                href="#guide"
-                className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-primary underline underline-offset-4 hover:opacity-80"
-              >
-                {t("link")}
-                <ArrowDown className="h-3.5 w-3.5" />
-              </a>
-            </div>
+    <>
+      {["Diana", "Radu"].map((name) => (
+        <figure key={name} className="min-w-0 flex-1 text-center">
+          <div className={`relative aspect-square overflow-hidden rounded-full ${
+            hero ? "ring-[5px] ring-[#28160e]/90 outline outline-offset-[5px] outline-gold" : "outline-[1.5px] outline-offset-[7px] outline-[#c9a24a]"
+          }`}>
+            <Image
+              src={`/images/prague-home/${name.toLowerCase()}.jpg`}
+              alt={hero ? "" : t(name === "Diana" ? "dianaAlt" : "raduAlt")}
+              fill
+              loading={hero ? "eager" : "lazy"}
+              sizes={hero ? "(min-width: 1024px) min(13.4vw, 206px), 110px" : "(min-width: 1088px) 25vw, 45vw"}
+              className={`object-cover ${name === "Diana" ? "scale-120 object-[center_41%]" : "object-top"}`}
+            />
           </div>
-        </ScrollReveal>
+          <figcaption className={`font-serif text-xl font-semibold ${hero ? "mt-3 leading-[1.1] lg:mt-4 lg:text-[min(2.3vw,28px)]" : "mt-5 sm:text-[26px]"}`}>
+            {name} Coman
+          </figcaption>
+        </figure>
+      ))}
+    </>
+  )
+}
+
+export function WelcomeStrip({ children }: { children: ReactNode }) {
+  const t = useTranslations("Welcome")
+  const [expanded, setExpanded] = useState(false)
+
+  return (
+    <section id="guide" className="alchemy-wrap alchemy-section lg:pb-[90px]">
+      <div className="flex flex-wrap items-center gap-10 lg:gap-16">
+        <div className="flex min-w-0 flex-[1_1_540px] gap-6 p-2.5 sm:gap-9">
+          <GuidePortraits />
+        </div>
+        <div className="max-w-[540px] flex-[1_1_420px]">
+          <h2 className="alchemy-title">{t("heading")}</h2>
+          <p className="alchemy-body mt-[22px] leading-[1.7]">{t("body1")}</p>
+          <p className="alchemy-body mt-4 leading-[1.7]">{t("body2")}</p>
+          <p className="alchemy-body mt-4 leading-[1.7]">{t("certified")}</p>
+          <button
+            type="button"
+            aria-expanded={expanded}
+            aria-controls="guide-bios"
+            onClick={() => setExpanded(!expanded)}
+            className="alchemy-link mt-6 cursor-pointer text-[17px]"
+          >
+            {expanded ? t("collapse") : t("link")}
+          </button>
+        </div>
       </div>
+      <div hidden={!expanded} id="guide-bios" className="home-cream alchemy-extra">{children}</div>
     </section>
   )
 }

@@ -54,11 +54,11 @@ export default async function BlogIndexPage({
     <div className="home-cream isolate overflow-x-hidden">
       <Header />
       {preview && (
-        <div className="fixed top-20 left-0 right-0 z-40 bg-amber-500 px-4 py-2 text-center text-sm font-semibold text-black">
+        <div className="fixed top-(--header-height) left-0 right-0 z-40 bg-amber-500 px-4 py-2 text-center text-sm font-semibold text-black">
           {t("previewBanner")}
         </div>
       )}
-      <main id="main-content" tabIndex={-1} className={`relative min-h-screen bg-[url('/images/art/starry-rhone-gogh.jpg')] bg-cover bg-fixed bg-center pt-20 ${preview ? "mt-9" : ""}`}>
+      <main id="main-content" tabIndex={-1} className={`relative min-h-screen bg-[url('/images/art/starry-rhone-gogh.jpg')] bg-cover bg-fixed bg-center pt-(--header-height) ${preview ? "mt-9" : ""}`}>
         <div className="absolute inset-0 -z-0 bg-gradient-to-b from-background/[0.86] via-background/[0.9] to-background/[0.94]" />
 
         <div className="relative z-10">
