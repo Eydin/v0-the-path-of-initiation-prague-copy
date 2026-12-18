@@ -40,9 +40,8 @@ export default async function SpecialtyHealings({
   // each card links to its own page and opens its Cal.com booking popup
   const specialtyCards: {
     price: string
-    detailsHref?: string
-    bookSlug?: string
-    bookOptions?: Healing["bookOptions"]
+    detailsHref: string
+    bookSlug: string
     format?: Healing["format"]
   }[] = [
     { bookSlug: "kshm-auric-region", detailsHref: "/kshm-auric-region", price: "85.500 CZK", format: "inPerson" },
@@ -53,16 +52,6 @@ export default async function SpecialtyHealings({
     { bookSlug: "hermetic-rebalancing", detailsHref: "/hermetic-rebalancing", price: "8.600 CZK" },
     { bookSlug: "etheric-reconstruction", detailsHref: "/etheric-reconstruction", price: "7.777 CZK" },
     { bookSlug: "celestial-code-etheric-reconstruction", detailsHref: "/celestial-code-etheric-reconstruction", price: "9.888 CZK" },
-    {
-      bookOptions: [
-        { slug: "compassion-summoning", labelKey: "bookInPerson" },
-        { slug: "compassion-summoning-remote", labelKey: "bookRemote" },
-      ],
-      detailsHref: "/compassion-summoning",
-      price: "2.444 CZK",
-      format: "both",
-    },
-    { bookSlug: "space-realignment", detailsHref: "/space-realignment", price: "4.900 CZK" },
     { bookSlug: "baby-blessing-consultation", detailsHref: "/baby-blessing", price: "53.888 CZK" },
     { bookSlug: "chronos-reading", detailsHref: "/chronos-reading", price: "6.150 CZK" },
   ]

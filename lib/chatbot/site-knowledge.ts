@@ -1105,6 +1105,10 @@ Starseed Healing
 A standalone healing with crystals, chimes and a tuning fork to clear mental clutter. No previous session is needed.
 Unified Chakra Healing
 This healing works with the full system of 2,418 chakra points, beyond the seven main chakras. No previous session is needed.
+Compassion Summoning
+The archangels are summoned for you, for soothing, protection, clarity and guidance.
+Space Realignment
+Helps you find your place and live comfortably at the centre of your own space, life and universe — for times when you feel lost or scattered.
 Remote Healings
 Receive healing from wherever you are, anywhere in the world.
 Readings & Guidance
@@ -2636,10 +2640,6 @@ Etheric Reconstruction
 Rebuilds and repairs the etheric body across its layers, mending energetic damage held over long periods of time.
 Celestial Code Etheric Reconstruction
 Clears the seeds of core issues and deep patterns from the Celestial Code region of your etheric field.
-Compassion Summoning
-The archangels are summoned for you, for soothing, protection, clarity and guidance.
-Space Realignment
-Helps you find your place and live comfortably at the centre of your own space, life and universe — for times when you feel lost or scattered.
 Baby Blessing
 A sacred blessing to welcome a newborn — calling in protection, light and a blessed beginning.
 Chronos Reading
@@ -3672,6 +3672,12 @@ starseed-healing
 /starseed-healing
 unified-chakra-healing
 /unified-chakra-healing
+2.444 CZK
+compassion-summoning
+compassion-summoning-remote
+/compassion-summoning
+space-realignment
+/space-realignment
 life-purpose-reading
 /life-purpose-reading
 intuitive-crystal-reading

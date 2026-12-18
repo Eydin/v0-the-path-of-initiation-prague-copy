@@ -835,7 +835,9 @@
           { "name": "Lebensfunke — Fernheilung", "description": "Eine Fernheilung, die dir wiederherstellende Energie über jede Entfernung hinweg bringt." },
           { "name": "Isis-Heilung", "description": "Eine heilige Zeremonie mit der Energie der Göttin Isis, die alten emotionalen Ballast löst und eine Wiedergeburt deines Emotionalkörpers unterstützt." },
           { "name": "Sternenkind-Heilung", "description": "Eine eigenständige Heilsitzung mit Kristallen, Klangspiel und Stimmgabel, um den Kopf freizubekommen. Du brauchst keine vorherige Sitzung." },
-          { "name": "Vereinte Chakra-Heilung", "description": "Diese Heilung bezieht alle 2.418 Chakrenpunkte ein, nicht nur die sieben Hauptchakren. Du brauchst keine vorherige Sitzung." }
+          { "name": "Vereinte Chakra-Heilung", "description": "Diese Heilung bezieht alle 2.418 Chakrenpunkte ein, nicht nur die sieben Hauptchakren. Du brauchst keine vorherige Sitzung." },
+          { "name": "Herbeirufung des Mitgefühls", "description": "Die Erzengel werden für dich herbeigerufen, für Trost, Schutz, Klarheit und Führung." },
+          { "name": "Raum-Neuausrichtung", "description": "Hilft dir, deinen Platz zu finden und entspannt in der Mitte deines eigenen Raumes, Lebens und Universums zu leben — für Zeiten, in denen du dich verloren oder zerstreut fühlst." }
         ]
       },
       "remote": {
@@ -881,8 +883,6 @@
       { "name": "Hermetischer Neuausgleich", "tag": "Spezial", "description": "Richtet Körper, Geist und Seele durch die hermetischen Gesetze neu aus und stellt ein tiefes inneres Gleichgewicht wieder her, wo das Leben dich aus der Balance gebracht hat." },
       { "name": "Ätherische Rekonstruktion", "tag": "Spezial", "description": "Baut den ätherischen Körper in all seinen Schichten wieder auf und repariert ihn, heilt energetische Schäden, die über lange Zeiträume gehalten wurden." },
       { "name": "Himmlische-Code-Ätherrekonstruktion", "tag": "Spezial", "description": "Klärt die Saat von Kernthemen und tiefe Muster aus der Region des Himmlischen Codes in deinem Ätherfeld." },
-      { "name": "Herbeirufung des Mitgefühls", "description": "Die Erzengel werden für dich herbeigerufen, für Trost, Schutz, Klarheit und Führung." },
-      { "name": "Raum-Neuausrichtung", "description": "Hilft dir, deinen Platz zu finden und entspannt in der Mitte deines eigenen Raumes, Lebens und Universums zu leben — für Zeiten, in denen du dich verloren oder zerstreut fühlst." },
       { "name": "Babysegnung", "description": "Ein heiliger Segen, um ein Neugeborenes willkommen zu heißen — ruft Schutz, Licht und einen gesegneten Anfang herbei." },
       { "name": "Chronos-Lesung", "description": "Führung von Chronos zu den Gaben, mit denen du geboren wurdest, und zu den Lebensbereichen, in denen du mit einem Nachteil gestartet bist." }
     ],

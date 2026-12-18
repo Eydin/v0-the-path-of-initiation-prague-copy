@@ -835,7 +835,9 @@
           { "name": "Scânteia vieții — vindecare la distanță", "description": "O vindecare la distanță care îți aduce energie restauratoare de la orice distanță." },
           { "name": "Vindecarea Isis", "description": "O ceremonie sacră cu energia zeiței Isis, care eliberează vechiul bagaj emoțional și sprijină renașterea corpului tău emoțional." },
           { "name": "Vindecarea Semințelor Stelare", "description": "O ședință de sine stătătoare cu cristale, clopoței și diapazon pentru a liniști mintea. Nu ai nevoie de o ședință anterioară." },
-          { "name": "Vindecarea Unificată a Chakrelor", "description": "Această vindecare lucrează cu întregul sistem de 2.418 puncte energetice, dincolo de cele șapte chakre principale. Nu ai nevoie de o ședință anterioară." }
+          { "name": "Vindecarea Unificată a Chakrelor", "description": "Această vindecare lucrează cu întregul sistem de 2.418 puncte energetice, dincolo de cele șapte chakre principale. Nu ai nevoie de o ședință anterioară." },
+          { "name": "Invocarea Compasiunii", "description": "Arhanghelii sunt invocați pentru tine, pentru alinare, protecție, claritate și îndrumare." },
+          { "name": "Realinierea Spațiului", "description": "Te ajută să-ți găsești locul și să trăiești liniștit în centrul propriului tău spațiu, al vieții tale și al universului tău — pentru momentele în care te simți pierdut(ă) sau risipit(ă)." }
         ]
       },
       "remote": {
@@ -881,8 +883,6 @@
       { "name": "Reechilibrare Hermetică", "tag": "Specializată", "description": "Realiniază corpul, mintea și spiritul prin legile hermetice, restabilind un echilibru interior profund acolo unde viața te-a scos din echilibru." },
       { "name": "Reconstrucție Eterică", "tag": "Specializată", "description": "Reconstruiește și repară corpul eteric pe toate straturile sale, vindecând daunele energetice acumulate pe perioade lungi de timp." },
       { "name": "Reconstrucție Eterică prin Coduri Celeste", "tag": "Specializată", "description": "Curăță semințele problemelor de fond și ale tiparelor adânci din regiunea Codurilor Celeste a câmpului tău eteric." },
-      { "name": "Invocarea Compasiunii", "description": "Arhanghelii sunt invocați pentru tine, pentru alinare, protecție, claritate și îndrumare." },
-      { "name": "Realinierea Spațiului", "description": "Te ajută să-ți găsești locul și să trăiești liniștit în centrul propriului tău spațiu, al vieții tale și al universului tău — pentru momentele în care te simți pierdut(ă) sau risipit(ă)." },
       { "name": "Binecuvântarea Bebelușului", "description": "O binecuvântare sacră pentru a întâmpina un nou-născut — invocând protecție, lumină și un început binecuvântat." },
       { "name": "Lectura Chronos", "description": "Îndrumare de la Chronos despre darurile cu care te-ai născut și despre ariile vieții în care ai pornit cu un dezavantaj." }
     ],

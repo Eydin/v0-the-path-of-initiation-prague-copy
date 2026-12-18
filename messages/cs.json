@@ -835,7 +835,9 @@
           { "name": "Jiskra života — dálkové léčení", "description": "Dálkové léčení, které k vám na jakoukoli vzdálenost přináší obnovující energii." },
           { "name": "Léčení Isis", "description": "Posvátný obřad s energií bohyně Isis, který uvolňuje staré emoční zátěže a podporuje znovuzrození vašeho emočního těla." },
           { "name": "Léčení hvězdného semene", "description": "Samostatné léčení pomocí krystalů, zvonkohry a ladičky, které pomáhá zklidnit zahlcenou mysl. Předchozí sezení není nutné." },
-          { "name": "Sjednocené léčení čaker", "description": "Léčení pracuje s celým systémem 2 418 čakrových bodů, nejen se sedmi hlavními čakrami. Předchozí sezení není nutné." }
+          { "name": "Sjednocené léčení čaker", "description": "Léčení pracuje s celým systémem 2 418 čakrových bodů, nejen se sedmi hlavními čakrami. Předchozí sezení není nutné." },
+          { "name": "Vzývání soucitu", "description": "Archandělé jsou vzýváni pro vás, aby vám přinesli útěchu, ochranu, jasnost a vedení." },
+          { "name": "Přeladění prostoru", "description": "Pomáhá vám najít své místo a žít pohodlně uprostřed vlastního prostoru, života a vesmíru — pro chvíle, kdy se cítíte ztracení nebo roztříštění." }
         ]
       },
       "remote": {
@@ -881,8 +883,6 @@
       { "name": "Hermetické znovuvyvážení", "tag": "Speciální", "description": "Znovu sladí tělo, mysl a ducha prostřednictvím hermetických zákonů a obnovuje hlubokou vnitřní rovnováhu tam, kde vás život vychýlil." },
       { "name": "Éterická rekonstrukce", "tag": "Speciální", "description": "Obnovuje a opravuje éterické tělo napříč jeho vrstvami a hojí energetické poškození držené po dlouhou dobu." },
       { "name": "Éterická rekonstrukce nebeských kódů", "tag": "Speciální", "description": "Čistí semínka klíčových témat a hlubokých vzorců z oblasti nebeských kódů ve vašem éterickém poli." },
-      { "name": "Vzývání soucitu", "description": "Archandělé jsou vzýváni pro vás, aby vám přinesli útěchu, ochranu, jasnost a vedení." },
-      { "name": "Přeladění prostoru", "description": "Pomáhá vám najít své místo a žít pohodlně uprostřed vlastního prostoru, života a vesmíru — pro chvíle, kdy se cítíte ztracení nebo roztříštění." },
       { "name": "Požehnání dítěte", "description": "Posvátné požehnání na uvítanou novorozence — vzývá ochranu, světlo a požehnaný začátek." },
       { "name": "Čtení Chronos", "description": "Vedení od Chronose o darech, se kterými jste se narodili, a o oblastech života, ve kterých jste začínali s nevýhodou." }
     ],

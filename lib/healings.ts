@@ -37,7 +37,10 @@ export async function getHealingGroups(locale?: string) {
   ]
 
   // where each one takes place
-  const auraFormat: Healing["format"][] = ["inPerson", "inPerson", "inPerson", "inPerson", "both", "both", "inPerson", "inPerson", "inPerson", "remote", "inPerson", "inPerson", "inPerson"]
+  const auraFormat: Healing["format"][] = [
+    "inPerson", "inPerson", "inPerson", "inPerson", "both", "both", "inPerson", "inPerson",
+    "inPerson", "remote", "inPerson", "inPerson", "inPerson", "both", "inPerson",
+  ]
 
   const auraEnergy: Healing[] = auraFormat.map((format, i) => ({
     name: i === 0 ? t("groups.auraEnergy.items.0.name", { brand: BRAND.sacredGeometry }) : t(`groups.auraEnergy.items.${i}.name`),
@@ -76,11 +79,18 @@ export async function getHealingGroups(locale?: string) {
     ...(i === 10 ? { price: "6.150 CZK", bookSlug: "isis-healing", detailsHref: "/isis-healing" } : {}),
     ...(i === 11 ? { price: "4.900 CZK", bookSlug: "starseed-healing", detailsHref: "/starseed-healing" } : {}),
     ...(i === 12 ? { price: "4.900 CZK", bookSlug: "unified-chakra-healing", detailsHref: "/unified-chakra-healing" } : {}),
+    ...(i === 13
+      ? {
+          price: "2.444 CZK",
+          bookOptions: [
+            { slug: "compassion-summoning", labelKey: "bookInPerson" as const },
+            { slug: "compassion-summoning-remote", labelKey: "bookRemote" as const },
+          ],
+          detailsHref: "/compassion-summoning",
+        }
+      : {}),
+    ...(i === 14 ? { price: "4.900 CZK", bookSlug: "space-realignment", detailsHref: "/space-realignment" } : {}),
   }))
-
-  // The remote-capable sessions also appear in "Aura & Energy" above — same cards, so the two never drift apart.
-  // (Ensofic Reiki, Treating of Negative Habits, Spark of Life)
-  const remote: Healing[] = [4, 5, 9].map((i) => auraEnergy[i])
 
   const readings: Healing[] = [0, 1, 2].map((i) => ({
     name: t(`groups.readings.items.${i}.name`),
@@ -106,5 +116,6 @@ export async function getHealingGroups(locale?: string) {
     format: "inPerson" as const,
   }))
 
+  const remote = auraEnergy.filter(({ format }) => format === "both" || format === "remote")
   return { activations, auraEnergy, remote, readings, bodyWork }
 }
