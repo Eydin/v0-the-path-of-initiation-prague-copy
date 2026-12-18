@@ -14,7 +14,7 @@ Think of it this way: [Life Activation](/life-activation) switches on your origi
 
 ### Duration & Price
 
-Both sessions here in Prague run for roughly **two hours** and are offered at the same **8,500 CZK** price. What differs is not the clock, but the depth of what happens inside that window — and, just as importantly, what you'll want to do with your time *afterward*.
+Both sessions in Prague last about **two hours**. [Compare current prices for individual sessions](/get-started).
 
 ### Supplementary Procedures
 

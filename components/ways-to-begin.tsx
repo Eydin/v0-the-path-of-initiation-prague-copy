@@ -2,7 +2,9 @@ import Image from "next/image"
 import { useTranslations } from "next-intl"
 import { Link } from "@/i18n/navigation"
 import { BRAND } from "@/lib/brand-names"
-import { AWAKENING_PRICE, LIFE_ACTIVATION_PRICE } from "@/lib/healings"
+import { AWAKENING_PRICE } from "@/lib/healings"
+import { LIFE_ACTIVATION_PRICE } from "@/lib/session-pricing"
+import { SessionOfferPrice } from "./session-offer"
 import { SCHEDULE } from "@/lib/schedule"
 import { BookLink } from "./book-link"
 
@@ -30,7 +32,8 @@ export function WaysToBegin() {
               <p className="text-[15px] font-bold text-gold">{t("start")}</p>
               <h3 className="alchemy-title mt-2.5 lg:text-[52px]">{BRAND.lifeActivation}</h3>
               <p className="alchemy-body mt-[18px] text-[#ecdfc8]">{t("activationBody")}</p>
-              <p className="mt-[22px] text-[#ecdfc8]">{t("activationMeta")} <strong className="text-[#fbf6ee]">{LIFE_ACTIVATION_PRICE}</strong></p>
+              <p className="mt-[22px] text-[#ecdfc8]">{t("activationMeta")}</p>
+              <p className="mt-3 text-[#fbf6ee]"><SessionOfferPrice offer={LIFE_ACTIVATION_PRICE} /></p>
               <div className="mt-[30px] flex flex-wrap items-center gap-3">
                 <BookLink slug="life-activation" className="alchemy-button">{shared("CTA.bookLifeActivation")}</BookLink>
                 <Link href="/life-activation" className="alchemy-link px-2 py-[15px] text-gold-light">

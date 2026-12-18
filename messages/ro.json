@@ -407,6 +407,12 @@
     "errorGeneric": "Ceva nu a mers bine. Te rugăm să încerci din nou sau să ne contactezi direct.",
     "footnote": "Te poți dezabona oricând."
   },
+  "SessionOffer": {
+    "mostFrequentlyBooked": "Cea mai rezervată ședință",
+    "individualOnly": "Doar pentru rezervări individuale",
+    "regular": "Preț obișnuit",
+    "current": "Preț redus"
+  },
   "LifeActivation": {
     "heroEyebrow": "Modern Mystery School · Linia regelui Solomon",
     "heroSubtitle": "Trezește darurile cu care te-ai născut",
@@ -4127,7 +4133,6 @@
     },
     "lifeActivation": {
       "duration": "2 ore, în persoană",
-      "price": "8.500 CZK",
       "text": "Activează 22 dintre cele 24 de spirale ale ADN-ului tău, ca să poți primi mai multă Lumină și să pășești în cel mai înalt potențial al tău. Pentru cei mai mulți, primul pas."
     },
     "negativeEnergy": {

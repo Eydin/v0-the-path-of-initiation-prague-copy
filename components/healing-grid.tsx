@@ -6,6 +6,8 @@ import { Link } from "@/i18n/navigation"
 import { ScrollReveal } from "./scroll-reveal"
 import { waLink } from "./modality"
 import { BookLink } from "./book-link"
+import { SessionOfferPrice } from "./session-offer"
+import type { SessionOffer } from "@/lib/session-pricing"
 
 export type Healing = {
   name: string
@@ -14,7 +16,7 @@ export type Healing = {
   tag?: string
   /** When any of these are set, the card shows a price and/or booking and
    *  details buttons instead of the default single "inquire" link. */
-  price?: string
+  price?: string | SessionOffer
   /** Cal.com event type slug — renders a button that opens its booking popup. */
   bookSlug?: string
   /** Sessions with separate Cal.com events per format (in person / remote): one Book button each, instead of `bookSlug`. */
@@ -73,7 +75,9 @@ function HealingCard({ healing }: { healing: Healing }) {
         <FormatBadge format={healing.format} />
         <p className="mt-2.5 flex-1 text-sm leading-relaxed text-muted-foreground">{healing.description}</p>
         {healing.price && (
-          <p className="mt-4 font-serif text-base tracking-wide text-foreground">{healing.price}</p>
+          <p className="mt-4 font-serif text-base tracking-wide text-foreground">
+            {typeof healing.price === "string" ? healing.price : <SessionOfferPrice offer={healing.price} />}
+          </p>
         )}
         {healing.externalHref && (
           <p className="mt-4 text-sm font-semibold leading-relaxed text-primary">{t("mmsUkNote")}</p>

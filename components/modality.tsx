@@ -472,7 +472,7 @@ export function BookingBlock({
   title?: string
   eyebrow?: string
   location?: string
-  investment?: string
+  investment?: ReactNode
   duration?: string
   inquiry: string
   /** When set, shows the next two upcoming dates for this class. */

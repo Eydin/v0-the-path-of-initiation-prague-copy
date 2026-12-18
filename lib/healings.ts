@@ -1,12 +1,11 @@
 import { getLocale, getTranslations } from "next-intl/server"
 import { BRAND } from "@/lib/brand-names"
+import { LIFE_ACTIVATION_PRICE } from "@/lib/session-pricing"
 import { MMS_UK_CALENDAR_URL } from "@/components/modality"
 import type { Healing } from "@/components/healing-grid"
 
-export const LIFE_ACTIVATION_PRICE = "8.500 CZK"
 export const AWAKENING_PRICE = "1.333 CZK"
 
-// The homepage and /healings share the Life Activation and starting prices above.
 export async function getHealingGroups(locale?: string) {
   const t = await getTranslations({ locale: locale ?? (await getLocale()), namespace: "Healings" })
 

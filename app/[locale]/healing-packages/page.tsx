@@ -4,6 +4,7 @@ import { getTranslations } from "next-intl/server"
 import { ArrowRight, Check } from "lucide-react"
 import { BRAND } from "@/lib/brand-names"
 import { HEALING_PACKAGE_PRICING } from "@/lib/package-pricing"
+import { LIFE_ACTIVATION_PRICE } from "@/lib/session-pricing"
 import { BookLink } from "@/components/book-link"
 import { PackageBooking } from "@/components/package-booking"
 import { HostPortraits } from "@/components/guide-portrait"
@@ -54,7 +55,7 @@ export default async function HealingPackages({ params }: { params: Promise<{ lo
 
   const itemsByPackage = {
     activation: [
-      { name: BRAND.lifeActivation, price: 8500, href: "/life-activation" },
+      { name: BRAND.lifeActivation, price: LIFE_ACTIVATION_PRICE.current, href: "/life-activation" },
       { name: BRAND.fullSpiritActivation, price: 8500, href: "/full-spirit-activation" },
     ],
     emotional: [isis, crystal, habits],

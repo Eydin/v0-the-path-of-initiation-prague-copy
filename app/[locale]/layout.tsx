@@ -7,6 +7,7 @@ import { Analytics } from '@vercel/analytics/next'
 import { BookingDialogBoundary } from '@/components/calcom-popup-loader'
 import { ChatWidget } from '@/components/chat-widget'
 import { routing } from '@/i18n/routing'
+import { LIFE_ACTIVATION_PRICE } from '@/lib/session-pricing'
 import '../globals.css'
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
@@ -286,7 +287,7 @@ export default async function LocaleLayout({
         "areaServed": "Prague, Czech Republic",
         "offers": {
           "@type": "Offer",
-          "price": "8500",
+          "price": String(LIFE_ACTIVATION_PRICE.current),
           "priceCurrency": "CZK",
           "availability": "https://schema.org/InStock"
         }
@@ -333,7 +334,7 @@ export default async function LocaleLayout({
             "name": "What is Life Activation and how much does it cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Life Activation is a spiritual practice designed to awaken your innate gifts and reconnect you with your potential. The session lasts about 2 hours and the price is 8,500 CZK."
+              "text": `Life Activation is a spiritual practice designed to awaken your innate gifts and reconnect you with your potential. The session lasts about 2 hours and costs ${LIFE_ACTIVATION_PRICE.current.toLocaleString("en-US")} CZK when booked individually.`
             }
           },
           {

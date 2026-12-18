@@ -17,6 +17,8 @@ import {
 } from "lucide-react"
 import { Link } from "@/i18n/navigation"
 import { BRAND } from "@/lib/brand-names"
+import { LIFE_ACTIVATION_PRICE } from "@/lib/session-pricing"
+import { SessionOfferPrice } from "@/components/session-offer"
 import {
   ModalityShell,
   ImageHero,
@@ -91,7 +93,7 @@ export default async function LifeActivation({
       <BookingBlock
         kind="healing"
         title={t("bookingTitle")}
-        investment="8.500 CZK"
+        investment={<SessionOfferPrice offer={LIFE_ACTIVATION_PRICE} />}
         duration={t("duration")}
         location={t("bookingLocation")}
         inquiry={inquiry}
