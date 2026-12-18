@@ -1582,7 +1582,9 @@ The Modern Mystery School
 The Lineage of King Salomon
 How do the teachings pass from one generation to the next, and who carries them today?
 What is a living lineage?
-In a living lineage, you learn a practice from a teacher who received it in the same way.
+In a living lineage, knowledge passes directly from teacher to student. Alongside spiritual practices, you learn about life, the universe, God and what it means to be human.
+Your teacher helps you understand what you learn and apply it in everyday life, from the decisions you make to the way you relate to others.
+Before anyone can teach a subject, they must spend many years applying what they’ve learned in their own life. Only when they fully understand it through experience do they receive permission to pass it on.
 The Modern Mystery School traces this tradition of teaching and initiation back to King Salomon.
 As above,
 so below

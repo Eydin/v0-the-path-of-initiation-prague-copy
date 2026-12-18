@@ -82,8 +82,10 @@ export default async function LineagePage() {
               </h2>
               <div className="flex flex-col gap-6 text-lg leading-relaxed text-muted-foreground">
                 <p>{t("whatIsLineageBody1")}</p>
+                <p>{t("whatIsLineageBody2")}</p>
+                <p>{t("whatIsLineageBody3")}</p>
                 <p>
-                  {t.rich("whatIsLineageBody2", {
+                  {t.rich("whatIsLineageBody4", {
                     mms: (chunks) => (
                       <a
                         href="https://modernmysteryschoolint.com/"
