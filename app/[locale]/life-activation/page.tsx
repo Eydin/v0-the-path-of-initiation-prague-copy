@@ -93,7 +93,7 @@ export default async function LifeActivation({
       <BookingBlock
         kind="healing"
         title={t("bookingTitle")}
-        investment={<SessionOfferPrice offer={LIFE_ACTIVATION_PRICE} />}
+        investment={<SessionOfferPrice offer={LIFE_ACTIVATION_PRICE} featured />}
         duration={t("duration")}
         location={t("bookingLocation")}
         inquiry={inquiry}

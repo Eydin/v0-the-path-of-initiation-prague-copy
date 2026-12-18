@@ -514,10 +514,10 @@ export function BookingBlock({
 
   if (hosts) {
     return (
-      <section id={sectionId} tabIndex={-1} aria-labelledby={title ? `${sectionId}-title` : undefined} className="relative py-10 lg:py-14">
+      <section id={sectionId} tabIndex={-1} aria-labelledby={title ? `${sectionId}-title` : undefined} className="relative py-10 has-[.featured-offer]:pt-16 lg:py-14">
         <div className="mx-auto max-w-[944px] px-4 sm:px-6">
           <ScrollReveal>
-            <div className="home-box grid rounded-[13px] border border-primary/60 py-6 text-center md:grid-cols-[40%_minmax(0,1fr)] md:py-[30px] md:text-left min-[59rem]:grid-cols-[380px_minmax(0,1fr)]">
+            <div className="home-box relative grid rounded-[13px] border border-primary/60 py-6 text-center max-md:has-[.featured-offer]:pt-10 md:grid-cols-[40%_minmax(0,1fr)] md:py-[30px] md:text-left min-[59rem]:grid-cols-[380px_minmax(0,1fr)]">
               <div className="relative flex min-w-0 flex-col items-center justify-center gap-5 px-5 pb-5 text-[#f8ebd3] md:pb-0">
                 <HostPortraits hosts={hosts} />
                 {slug && <UpcomingDates slug={slug} compact />}
