@@ -194,6 +194,7 @@ export default async function FullSpiritActivation({
         investment={PRICE}
         duration={t("duration")}
         location={t("inPerson")}
+        note={t("heroTagline")}
         inquiry={inquiry}
         bookHref={`${CAL_ORIGIN}/all/${SLUG}`}
         bookCalEmbed={{ link: `all/${SLUG}`, namespace: SLUG }}

@@ -176,7 +176,7 @@ export async function HealingSessionPage({ locale, config }: { locale: string; c
       <Panel>
         <Lead>{t("introLead")}</Lead>
         <Body>{t("introBody1")}</Body>
-        <Body>{t("introBody2")}</Body>
+        {has("introBody2") && <Body>{t("introBody2")}</Body>}
       </Panel>
 
       {/* optional short origin story, in the espresso box so it reads as a story apart */}

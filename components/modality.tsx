@@ -197,6 +197,7 @@ export function ImageHero({
   title,
   subtitle,
   tagline,
+  description,
   cta,
   secondary,
 }: {
@@ -210,6 +211,7 @@ export function ImageHero({
   title: string
   subtitle?: string
   tagline?: string
+  description?: string
   cta?: { href: string; label: string; external?: boolean; calEmbed?: CalEmbed }
   /** quiet text link beside the button, e.g. "ask a question first" */
   secondary?: { href: string; label: string; external?: boolean }
@@ -259,6 +261,11 @@ export function ImageHero({
             {tagline && (
               <p className="mt-3 max-w-xl font-serif text-base leading-relaxed italic text-[#f2d883] md:text-lg">
                 {tagline}
+              </p>
+            )}
+            {description && (
+              <p className="mt-4 max-w-xl text-base leading-relaxed text-pretty text-[#f4ecdb]">
+                {description}
               </p>
             )}
             {(cta || secondary) && (

@@ -48,7 +48,7 @@ export async function generateMetadata({
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: "LifeActivation" })
   const title = `${BRAND.lifeActivation} | The Path of Initiation Prague`
-  const description = t("heroTagline")
+  const description = t("heroDescription")
   return {
     title,
     description,
@@ -83,6 +83,7 @@ export default async function LifeActivation({
         title={BRAND.lifeActivation}
         subtitle={t("heroSubtitle")}
         tagline={t("heroTagline")}
+        description={t("heroDescription")}
         cta={{ href: BOOKING_URL, label: tModality("bookNow"), external: true, calEmbed: CAL_EMBED }}
       />
 
@@ -92,11 +93,14 @@ export default async function LifeActivation({
         title={t("bookingTitle")}
         investment="8.500 CZK"
         duration={t("duration")}
+        location={t("bookingLocation")}
         inquiry={inquiry}
         bookHref={BOOKING_URL}
         bookCalEmbed={CAL_EMBED}
         note={t("bookingNote")}
-      />
+      >
+        <p className="text-center text-[14.5px] leading-[1.5] text-pretty text-[#ecdfca] md:text-left">{t("bookingSession")}</p>
+      </BookingBlock>
 
       {/* what it is, in plain words, beside the DNA picture */}
       <PhotoStory
