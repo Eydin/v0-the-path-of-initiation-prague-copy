@@ -24,8 +24,8 @@ export function WaysToBegin() {
         <div className="alchemy-wrap">
           <h2 className="alchemy-title max-w-[720px]">{t("heading")}</h2>
           <p className="alchemy-body mt-[18px] max-w-[620px]">{t("intro")}</p>
-          <article className="relative mt-10 grid overflow-hidden rounded-[36px] border border-gold/40 bg-[#3a2314] text-[#fbf6ee] lg:mt-14 lg:grid-cols-2">
-            <div className="relative aspect-video lg:aspect-auto lg:min-h-[380px]">
+          <article className="relative mt-16 grid rounded-[36px] border border-gold/40 bg-[#3a2314] text-[#fbf6ee] lg:grid-cols-2">
+            <div className="relative aspect-video overflow-hidden rounded-t-[35px] lg:aspect-auto lg:min-h-[380px] lg:rounded-tr-none lg:rounded-bl-[35px]">
               <Image src="/images/prague-home/life-activation.jpg" alt={t("activationAlt")} fill sizes="(min-width: 1024px) 46vw, 100vw" className="object-cover" />
             </div>
             <div className="flex min-w-0 flex-col justify-center px-6 py-8 sm:p-12 lg:pt-16">

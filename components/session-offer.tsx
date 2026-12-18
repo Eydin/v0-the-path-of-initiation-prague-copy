@@ -7,7 +7,7 @@ export function SessionOfferPrice({ offer, featured = false }: { offer: SessionO
   return (
     <span className="inline-flex max-w-full flex-col gap-1.5 align-middle font-sans tracking-normal">
       <span className={featured
-        ? "absolute top-0 right-0 z-10 flex max-w-full items-center gap-2 rounded-tr-[35px] rounded-bl-3xl bg-gold py-3 pr-7 pl-5 text-sm font-extrabold text-[#2a190e] shadow-[inset_0_0_0_2px_#fff6bf,inset_0_0_12px_#fff1a8,0_0_8px_#ffdf78,0_0_22px_3px_#ffbd3880] sm:text-base"
+        ? "absolute -top-px right-4 z-10 flex max-w-[calc(100%-2rem)] -translate-y-[70%] items-center gap-2 rounded-full bg-gold px-5 py-3 text-center text-sm font-extrabold text-[#2a190e] shadow-[inset_0_0_0_2px_#fff6bf,inset_0_0_12px_#fff1a8,0_0_8px_#ffdf78,0_0_22px_3px_#ffbd3880] sm:right-8 sm:text-base"
         : "w-fit rounded-full border border-current/40 px-3 py-1 text-xs font-semibold leading-snug"
       }>
         {featured && <span aria-hidden="true">✦</span>}
