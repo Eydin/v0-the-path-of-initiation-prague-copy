@@ -19,6 +19,8 @@ export type ScheduledClass = {
   location: string
   /** Default start time shown on the calendar. */
   time: string
+  /** For two consecutive days with the same hours, dates holds only the bookable first day. */
+  twoDayEndTime?: string
   /** Optional duration tag, e.g. "2-Day Initiation". */
   duration?: string
   /** Verified Cal.com event for direct reservations. Other events link to their own page. */
@@ -49,6 +51,7 @@ export const SCHEDULE: ScheduledClass[] = [
     price: "36.500 CZK",
     location: "Vršovice, Prague",
     time: "9:30",
+    twoDayEndTime: "19:00",
     duration: "2-Day Initiation",
     dates: [
       "2026-08-29",
@@ -314,6 +317,24 @@ export function parseLocalDate(dateStr: string): Date {
   return new Date(Date.UTC(y, m - 1, d))
 }
 
+export function calendarDates(event: ClassEvent, locale: string) {
+  const start = parseLocalDate(event.date)
+  if (!event.twoDayEndTime) return { start }
+  const end = new Date(start)
+  end.setUTCDate(start.getUTCDate() + 1)
+  const dates = new Intl.DateTimeFormat(locale === "en" ? "en-GB" : locale, {
+    dateStyle: "long", timeZone: "UTC",
+  })
+  return {
+    start,
+    range: {
+      end,
+      label: dates.formatRange(start, end),
+      hours: `${event.time.padStart(5, "0")}–${event.twoDayEndTime}`,
+    },
+  }
+}
+
 /** Today's calendar date (in the visitor's/server's local timezone), anchored at UTC midnight — safe to compare against parseLocalDate(). */
 function startOfToday(): Date {
   const now = new Date()
@@ -365,6 +386,7 @@ export function getAllUpcomingEvents(today = startOfToday()): ClassEvent[] {
           category: cls.category,
           location: cls.location,
           time: timeFor(cls, date),
+          twoDayEndTime: cls.twoDayEndTime,
           duration: cls.duration,
           bookSlug: cls.bookSlug,
           price: cls.price,

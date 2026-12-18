@@ -252,7 +252,7 @@
     "intro": "Nu există un singur punct de plecare potrivit pentru toată lumea. Poate te atrage o ședință de vindecare, îți stârnește curiozitatea o anumită învățătură sau simți că a venit momentul să explorezi calea inițierii.",
     "start": "Aici încep cei mai mulți",
     "activationAlt": "Fire luminoase de ADN",
-    "activationBody": "În tine există mai mult decât ai descoperit până acum. Life Activation este o practică spirituală străveche menită să îți trezească darurile înnăscute și să te reconecteze cu propriul potențial.",
+    "activationBody": "Life Activation este o străveche ședință de vindecare spirituală din linia lui King Salomon. Include o citire personală și sprijin timp de una până la trei luni după ședință.",
     "activationMeta": "Ședință individuală cu Radu sau Diana, aproximativ 2 ore.",
     "readMore": "Citește mai mult",
     "appointment": "Cu programare",
@@ -842,11 +842,11 @@
       },
       "readings": {
         "title": "Lecturi și îndrumare",
-        "blurb": "Perspectivă asupra scopului tău, a sufletului tău și a căii tale.",
+        "blurb": "Vino cu o întrebare concretă la o Lectură intuitivă cu cristal. Alege Lectura Chronos pentru a-ți explora punctele forte sau Lectura Scopului Vieții pentru a descoperi în ce direcție vrei să le folosești. Pentru Lectura Chronos și Lectura Scopului Vieții este necesară o ședință de Life Activation în prealabil.",
         "items": [
-          { "name": "Lectura Scopului Vieții (al 11-lea Codon)", "description": "O lectură a scopului tău divin, a liniei sufletului tău și a darurilor pe care le porți, cunoscută și ca Lectura celui de-al 11-lea Codon. Urmează după o Life Activation." },
-          { "name": "Lectură intuitivă cu cristal", "description": "O lectură cu un cristal, care deschide accesul la înțelepciunea Sinelui tău Superior și a călăuzelor." },
-          { "name": "Lectura Chronos", "description": "Îndrumare de la Chronos despre darurile cu care te-ai născut și despre ariile vieții în care ai pornit cu un dezavantaj." }
+          { "name": "Lectura Scopului Vieții (al 11-lea Codon)", "description": "Explorează legătura dintre darurile tale, originea sufletului tău și scopul tău spiritual." },
+          { "name": "Lectură intuitivă cu cristal", "description": "Explorează o întrebare sau o decizie cu ajutorul cristalelor gemene. Nu ai nevoie de o ședință anterioară." },
+          { "name": "Lectura Chronos", "description": "Descoperă cum să îți folosești calitățile înnăscute și să depășești dificultățile care te însoțesc de la începutul vieții." }
         ]
       },
       "bodyWork": {
@@ -1401,9 +1401,7 @@
       "scheduleLead": "Vezi programul internațional aici:",
       "scheduleLinkLabel": "Calendar - Modern Mystery School UK și Europa"
     },
-    "ctaEyebrow": "Începe cu o conversație",
     "ctaHeading": "Alătură-te cercului",
-    "ctaBody": "Dacă simți chemarea de a afla mai multe despre întâlnirile noastre viitoare, de a obține detalii logistice precise sau de a explora modul în care această comunitate îți poate susține călătoria personală, contactează-l direct pe Radu.",
     "ctaButton": "Contactează comunitatea",
     "badgeInPerson": "În persoană · Vršovice, Praga 10",
     "badgeFree": "Serile de rugăciune sunt gratuite",
@@ -1481,7 +1479,7 @@
     "packButton": "Întreabă despre pachet",
     "packInquiry": "Bună, aș dori să cumpăr pachetul de 4 seri de meditație.",
     "newHereHeading": "Ești nou aici?",
-    "newHereBody": "Ești binevenit(ă) la orice seară de rugăciune sau de meditație. După prima vizită, serile noastre de socializare îți sunt deschise și ție.",
+    "newHereBody": "Începe cu o seară de meditație sau de rugăciune. Serile de socializare sunt deschise celor care au mai fost la noi.",
     "newHereCta": "Vezi serile",
     "returningOnly": "Deschis pentru tine după prima vizită",
     "singleLabel": "O singură seară",
@@ -1548,16 +1546,11 @@
       ]
     },
     "moreJourneys": "Mai multe călătorii ale studenților",
-    "ctaHeading": "Călătoria ta poate începe și ea",
-    "ctaBody": "Fiecare poveste de mai sus a început la fel cum poate începe și a ta — cu un singur prim pas. Ușa este deschisă celor care simt chemarea.",
-    "ctaButton": "Începe-ți călătoria"
+    "ctaButton": "Rezervă un Life Activation"
   },
   "CertificationsPage": {
     "heading": "Certificări",
-    "subheading": "Radu și Diana sunt aici să te sprijine în crearea unei vieți pentru care merită să te trezești",
-    "everyMorning": "În fiecare dimineață",
-    "introLead": "Certificările pentru cursurile, inițierile și ședințele de vindecare pe care le oferă Radu și Diana provin de la <mms>Modern Mystery School International</mms>.",
-    "introBody": "Amândoi au trecut prin numeroase inițieri și pregătiri pentru a se pregăti și pentru a putea susține energia necesară transformării studenților lor.",
+    "introLead": "Diana și Radu sunt profesori, vindecători și practicieni Life Activation certificați de <mms>Modern Mystery School</mms>. Radu este și Ghid certificat și conduce inițierile Empower Thyself la Praga.",
     "certifiedAlt": "Certificat de Modern Mystery School — The Path of Initiation Prague",
     "qualificationsHeading": "Calificările lui Radu",
     "qualifications": [
@@ -1581,11 +1574,10 @@
     "metaDescription": "De ce facem această muncă, ce oferim și principiile și standardele după care ne ghidăm: vindecare spirituală și dezvoltare spirituală în Praga cu Diana și Radu Coman, în linia regelui Solomon.",
     "heroEyebrow": "The Path of Initiation · Praga",
     "heroHeading": "<emphasis>Misiunea</emphasis> noastră",
-    "intro": "The Path of Initiation este o practică de vindecare spirituală și dezvoltare spirituală din Praga, condusă de Diana și Radu Coman. Suntem vindecători și profesori certificați ai <mms>Modern Mystery School</mms> și lucrăm în <lineage>linia regelui Solomon</lineage>. Îi învățăm pe oameni să gestioneze și să folosească puterile aurei, sufletului și spiritului lor, astfel încât să se înțeleagă pe ei înșiși, să facă alegeri clare și să trăiască o viață cu sens.",
+    "intro": "Suntem Diana și Radu Coman, vindecători și profesori certificați de <mms>Modern Mystery School</mms>. La Praga, împărtășim învățăturile și practicile din <lineage>linia lui King Salomon</lineage>.",
     "why": {
       "heading": "De ce facem asta",
       "body1": "Majoritatea oamenilor învață cum să gestioneze lumea exterioară: o carieră, banii, o gospodărie. Foarte puțini învață cum să gestioneze ceea ce se întâmplă în interior: aura, sufletul, spiritul și tiparele care stau la baza deciziilor lor. Acest gol îi costă pe oameni sănătatea, relațiile și simțul direcției.",
-      "body2": "Școlile misterelor predau aceste abilități de foarte mult timp. Rolul nostru este să facem această pregătire accesibilă într-o formă care se potrivește cu o viață profesională activă într-un oraș modern. Nu vedem această muncă drept o evadare dintr-o viață obișnuită și ambițioasă. O vedem ca pe ceea ce face o astfel de viață sustenabilă.",
       "measure": "Ne măsurăm succesul după un singur lucru: dacă oamenii cu care lucrăm devin mai capabili să-și conducă propria viață."
     },
     "what": {
@@ -1614,7 +1606,7 @@
         },
         {
           "title": "Instrumente, nu dependență",
-          "body": "Ne judecăm munca după cât de bine se descurcă clienții pe cont propriu. Fiecare ședință și fiecare curs se încheie cu ceva ce poți face singur."
+          "body": "După fiecare ședință sau curs rămâi cu ceva ce poți aplica pe cont propriu."
         },
         {
           "title": "Responsabilitatea rămâne la tine",
@@ -1680,7 +1672,7 @@
     },
     "working": {
       "heading": "Cum lucrăm împreună",
-      "body1": "Primul pas este o scurtă convorbire de consultare. Te întrebăm ce te aduce la noi, îți explicăm opțiunile potrivite și îți răspundem la întrebări despre conținut, program și cost. Dacă o ședință sau un curs este următorul pas potrivit, îl programăm atunci. Dacă nu, îți spunem și asta și te îndrumăm spre ceea ce ți se potrivește mai bine.",
+      "body1": "Poți face o rezervare direct. Dacă nu știi ce ședință sau curs ți se potrivește, te putem ajuta să alegi într-o discuție gratuită de 30 de minute.",
       "body2": "Pentru a stabili o convorbire, scrie-ne pe WhatsApp la +420 792 908 296 sau folosește formularul de contact de pe acest site.",
       "whatsappButton": "Scrie-ne pe WhatsApp",
       "contactButton": "Formular de contact",
@@ -1786,11 +1778,12 @@
   },
   "CalendarPage": {
     "eyebrow": "Calea din față",
-    "heading": "Calendarul cursurilor",
-    "gatheringsCount": "{count, plural, one {# Întâlnire} few {# Întâlniri} other {# de Întâlniri}} · Următoarele 6 luni",
-    "intro": "Fiecare activare, inițiere, atelier și întâlnire de comunitate organizată în Praga și în alte locații internaționale în sezonul care urmează. Urmează calea pas cu pas.",
+    "heading": "Cursuri și întâlniri",
+    "upcomingCount": "{count, plural, =0 {Niciun eveniment viitor} one {# eveniment viitor} few {# evenimente viitoare} other {# de evenimente viitoare}}",
+    "intro": "Găsești aici ateliere, inițieri și seri ale comunității din Praga, precum și câteva programe din străinătate. Orele sunt cele locale ale fiecărui eveniment.",
     "empty": "Se programează date noi. Te rugăm să revii în curând.",
-    "classCount": "{count, plural, one {# curs} few {# cursuri} other {# de cursuri}}",
+    "eventCount": "{count, plural, one {# eveniment} few {# evenimente} other {# de evenimente}}",
+    "bothDays": "{hours} în ambele zile",
     "categories": {
       "Activation": "Activare",
       "Initiation": "Inițiere",
@@ -2684,14 +2677,11 @@
     "maxDescription": "Un sistem ghidat care combină tehnica yoghină străveche cu o metodă modernă pentru a elibera stresul și a restabili vitalitatea.",
     "heroEyebrow": "Liniște și devoțiune",
     "heroTitle": "Meditație și rugăciune",
-    "heroSubtitle": "Practici de liniște, rugăciune și comuniune",
-    "heroTagline": "Meditează, roagă-te și adună-te cu alții pe cale",
-    "introLead": "Fă loc liniștii",
-    "introBody": "Fie că vii să-ți liniștești mintea, să te rogi sau pur și simplu să fii printre inimi înrudite, aici vei găsi un loc.",
+    "heroSubtitle": "Ești la început cu meditația? Vino la o seară de Max Meditation.",
+    "introLead": "Dacă vrei să înveți o practică pe care să o poți repeta acasă, alege Sanctuary Meditation Class.",
+    "introBody": "Cunoști deja tehnica de la <sanctuary>curs</sanctuary> sau de la Empower Thyself? Vino la <practice>meditația ghidată de o oră</practice>.",
     "sectionTitle": "Practici",
-    "sectionBlurb": "Meditații ghidate, rugăciune și seri comunitare la Praga.",
     "sanctuaryDescription": "O meditație ghidată de o oră, prin care te întorci la sanctuarul tău și îți întâlnești Sinele Superior. Pentru cei care au urmat cursul complet sau au participat la Empower Thyself.",
-    "communityDescription": "Seri regulate de rugăciune, meditație și comuniune, deschise studenților, inițiaților și oricui altcuiva interesat.",
     "ctaHeading": "Nu ești sigur(ă) de unde să începi?",
     "ctaBody": "Contactează-ne și te vom ajuta să găsești practica potrivită pentru locul în care te afli acum.",
     "inquiry": "Bună, aș dori să aflu mai multe despre meditație și rugăciune."
@@ -4131,7 +4121,7 @@
       "name": "Apel de consultare gratuit",
       "duration": "30 de minute, pe Zoom",
       "price": "Gratuit",
-      "text": "Un spațiu în care să te conectezi cu noi, să ne spui unde te afli și ce cauți și să găsim împreună următorul pas potrivit pentru tine. Fie că ești curios(oasă) despre această muncă, fie că cauți claritate într-un domeniu al vieții tale, acest apel este pentru tine."
+      "text": "Nu știi dacă să alegi o ședință de vindecare, o lectură sau un curs? Diana și Radu te ajută să compari opțiunile înainte de a face o rezervare."
     },
     "lifeActivation": {
       "duration": "2 ore, în persoană",

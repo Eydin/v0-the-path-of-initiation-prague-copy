@@ -92,6 +92,9 @@ export default async function MissionPage({
               <h1 className="mb-8 font-serif text-4xl leading-tight tracking-wide text-foreground md:text-6xl lg:text-7xl text-balance">
                 {t.rich("heroHeading", { emphasis: (chunks) => <span className="text-primary">{chunks}</span> })}
               </h1>
+              <p className="mx-auto mb-6 max-w-2xl font-serif text-xl leading-relaxed text-balance text-foreground italic md:text-2xl">
+                {t("why.measure")}
+              </p>
               <p className="mx-auto max-w-3xl text-lg leading-relaxed text-muted-foreground">
                 {t.rich("intro", {
                   mms: (chunks) => (
@@ -116,13 +119,7 @@ export default async function MissionPage({
           <div className="relative z-10 mx-auto max-w-3xl px-6">
             <ScrollReveal>
               <SectionHeading>{t("why.heading")}</SectionHeading>
-              <div className="flex flex-col gap-6 text-lg leading-relaxed text-muted-foreground">
-                <p>{t("why.body1")}</p>
-                <p>{t("why.body2")}</p>
-                <p className="border-l-2 border-primary/60 pl-6 font-serif text-xl italic text-foreground">
-                  {t("why.measure")}
-                </p>
-              </div>
+              <p className="text-lg leading-relaxed text-muted-foreground">{t("why.body1")}</p>
             </ScrollReveal>
           </div>
         </section>
