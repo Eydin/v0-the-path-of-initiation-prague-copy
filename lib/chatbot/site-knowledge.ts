@@ -1101,6 +1101,14 @@ Spark of Life — Distance Healing
 A remote healing that carries restorative energy to you across any distance.
 Isis Healing
 A sacred ceremony with the energy of the Goddess Isis that releases old emotional baggage and supports a rebirth of your emotional body.
+Starseed Healing
+A standalone healing with crystals, chimes and a tuning fork to clear mental clutter. No previous session is needed.
+Unified Chakra Healing
+This healing works with the full system of 2,418 chakra points, beyond the seven main chakras. No previous session is needed.
+Compassion Summoning
+The archangels are summoned for you, for soothing, protection, clarity and guidance.
+Space Realignment
+Helps you find your place and live comfortably at the centre of your own space, life and universe — for times when you feel lost or scattered.
 Remote Healings
 Receive healing from wherever you are, anywhere in the world.
 Readings & Guidance
@@ -1351,18 +1359,18 @@ A clearer mind and calmer thoughts
 Stronger intuition
 An easier connection with the angelic forces
 Inner strength
-Do I need previous sessions?
-Yes. A Life Activation and Empower Thyself are recommended before you begin. Ask us and we will help you find the right path.
+What do I need to complete before the series starts?
+You must receive Life Activation before your first appointment. Empower Thyself is also required, but you can attend it during the series if you haven’t already.
 Can I book a single session?
 No. The Auric Region is one complete process of ten sessions, and once you begin, it is completed as a whole.
 What is the King Salomon Healing Modality?
 A system of healing from the lineage of King Salomon, worked through in regions: the Physical, the Mind and the Auric Region. Each region is a series of sessions.
-Begin with a single session
+A standalone alternative: Starseed Healing
 Starseed Healing, the first session of the King Salomon Healing Modality, can also be received on its own.
 Explore Starseed Healing
-Begin the Journey
+Book the full Auric Region series
 10 × 2 Hours
-This books the first of your ten 2-hour sessions, the consultation, in person in Prague (Vršovice), at the full programme price. We'll schedule the nine healing sessions together with you when you meet.
+Life Activation is required before you begin. You must also attend Empower Thyself, either before or during the series. You pay for all ten appointments when you book the consultation in Prague (Vršovice). Radu will arrange the nine healing sessions with you then.
 Hello, I am interested in the King Salomon Healing Modality — Auric Region.
 
 ## PAGE: /laser-light-healing
@@ -1569,24 +1577,20 @@ Gudni GED Gudnason
 Hideto REI Nakagome
 Dave THOR Lanyon
 The Lineage of King Salomon | The Path of Initiation Prague
-Over 3,000 years of unbroken lineage. Discover the Modern Mystery School, the King Salomon Lineage, and the three Lineage Holders of the Third Order — Gudni Gudnason, Hideto Nakagome, and Dave Lanyon.
+How the Modern Mystery School describes its lineage and the role of its three lineage holders: Gudni Gudnason, Hideto Nakagome and Dave Lanyon.
 The Modern Mystery School
 The Lineage of King Salomon
-Over 3,000 years of history and lineage. An unbroken chain of teacher to student, affirmed by the holy process of initiation — preserving the keys to true spiritual power since the beginning of time.
-What is Lineage?
-The measure of an authentic Mystery School
-Lineage is a key and important factor in determining the legitimacy, integrity and authority that an authentic Mystery School holds. By definition, lineage means a lineal descent from an ancestor — an ancestry, a pedigree.
-The Modern Mystery School has persisted through time an ancient tradition of sharing knowledge from teacher to student, affirmed by the holy process of initiation. This direct transfer of information has preserved the virtue and honour of the mystery school tradition, which has held the secrets of God, the universe, and the keys to true spiritual power since the beginning of time.
-This wisdom and power is available to all who truly seek it and are willing to honour its sacred nature by walking the Path of Initiation.
+How do the teachings pass from one generation to the next, and who carries them today?
+What is a living lineage?
+In a living lineage, you learn a practice from a teacher who received it in the same way.
+The Modern Mystery School traces this tradition of teaching and initiation back to King Salomon.
 As above,
 so below
 Hermes Trismegistus
 Hermes Trismegistus · Floor of Siena Cathedral, c. 1488
-Over 3,000 Years
 The King Salomon Lineage
-The lineage of the Modern Mystery School dates back to the time of King Salomon and therefore carries over 3,000 years of history and lineage. While the mystery school tradition is far older, the lineage of the MMS and its teachings can be verified and traced directly to the teachings of King Salomon himself.
-The mystery school tradition itself is older still, its wisdom always passed by word of mouth from teacher to student. Initiation, combined with this unbroken lineage, empowers the Adept to engage in the Great Work: creating a better world and living in accordance with their true potential and life purpose.
-The great masters have all walked upon the Path of Initiation in the mystery school tradition — the very path that led them to fulfill their promise to God while here on this earth.
+According to the Modern Mystery School , teachers in this lineage have passed on their teachings by word of mouth for over 3,000 years.
+In this tradition, initiation marks the beginning of what the school calls the Great Work: living in accordance with your purpose and helping to create a better world.
 The Third Order
 The Three Lineage Holders
 All lineages have main key holders — individuals who hold and anchor the lineage on the planet, with the authority to keep the door of the Mystery School open to those who seek the Light. In this lineage they are titled the Third Order, and in union they maintain the purity of the lineage and its teachings. The Third Order was initiated in 2017.
@@ -1651,8 +1655,8 @@ Learn & Practise
 Classes & Workshops
 Group classes and programs in the lineage
 Hands-on teaching of the mystery school's practices — all classes and workshops are taught in English
-Learn the practices of the lineage, step by step
-Choose a workshop to learn one practice in depth, or a program for a deeper, longer path. Below you will find the price and the next date for each — and a full page with everything you need to know.
+Which workshop should I start with?
+To create a sacred space at home, start with Sacred Geometry I . To explore how you sense a situation, try Spiritual Intuition . Both workshops are taught in English and welcome beginners.
 Focused classes, each dedicated to one practice.
 Programs & Initiations
 Deeper paths of the Modern Mystery School.
@@ -2610,21 +2614,13 @@ Hello, I would like to learn more about Spark of Life distance healing.
 The King Salomon Healing Modality
 Specialty Healings
 The deep healings of a 3,000-year lineage
-For those ready to go beyond the foundational sessions
+Individual healings and complete programmes in Prague
 What is the King Salomon Healing Modality?
 Over three thousand years ago, King Salomon gathered the greatest healers, shamans, prophets and alchemists of the world and brought their wisdom into one living system of healing. That system — the King Salomon Healing Modality — has been kept and passed down, teacher to student, in an unbroken lineage ever since.
-These are not foundational sessions. They are the deeper, specialised healings of the tradition — precise work on the etheric, mental and auric bodies for those who are ready to go further. Each is offered one-to-one. If you feel drawn to any of them, reach out and we will find the right starting point for you.
-King Salomon Healing Modalities Sessions
-Core healings of the modality. Mastering all of its branches takes many years of dedicated training.
-Starseed Healing
-An energetic cleanse of your whole system with crystals and sound, clearing the clutter of the mind and connecting you to all living things.
-Unified Chakra Healing
-Unifies and awakens a chakra system of 2,418 points, far beyond the seven main chakras.
-King Salomon Healing Modality — Auric Region
-Specialty
-A ten-session series of deep purification and restoration of your aura, your energetic shield and meeting point with the world.
 Specialty Sessions
-Deeper, specialised work of the tradition — each offered one-to-one.
+You can book Fire Soul Infusion as a single session. The Auric Region is offered only as a complete series.
+King Salomon Healing Modality — Auric Region
+A consultation and nine healing sessions with Radu to purify and restore your aura. Life Activation is required before you begin. You must also attend Empower Thyself, either before or during the series.
 Advanced Ensofic Ray Healing
 Three 90-minute sessions in person, about a week apart: a deep transformation of body, mind and soul that seals the Ensofic Ray in your energy field for about ten months.
 Fire Soul Infusion
@@ -2634,15 +2630,12 @@ Strengthens your core will — the inner seat of personal power, resolve and dir
 Archangel Michael Interstellar Tube of Light
 Calls on Archangel Michael to surround you in a column of protective light, clearing and shielding your energy field.
 Hermetic Rebalancing
+Specialty
 Realigns body, mind and spirit through the Hermetic laws, restoring deep inner equilibrium where life has pulled you out of balance.
 Etheric Reconstruction
 Rebuilds and repairs the etheric body across its layers, mending energetic damage held over long periods of time.
 Celestial Code Etheric Reconstruction
 Clears the seeds of core issues and deep patterns from the Celestial Code region of your etheric field.
-Compassion Summoning
-The archangels are summoned for you, for soothing, protection, clarity and guidance.
-Space Realignment
-Helps you find your place and live comfortably at the centre of your own space, life and universe — for times when you feel lost or scattered.
 Baby Blessing
 A sacred blessing to welcome a newborn — calling in protection, light and a blessed beginning.
 Chronos Reading
@@ -3002,8 +2995,8 @@ Learn & Practise
 Classes & Workshops
 Group classes and programs in the lineage
 Hands-on teaching of the mystery school's practices — all classes and workshops are taught in English
-Learn the practices of the lineage, step by step
-Choose a workshop to learn one practice in depth, or a program for a deeper, longer path. Below you will find the price and the next date for each — and a full page with everything you need to know.
+Which workshop should I start with?
+To create a sacred space at home, start with Sacred Geometry I . To explore how you sense a situation, try Spiritual Intuition . Both workshops are taught in English and welcome beginners.
 Focused classes, each dedicated to one practice.
 Programs & Initiations
 Deeper paths of the Modern Mystery School.
@@ -3671,6 +3664,16 @@ spark-of-life
 /spark-of-life
 isis-healing
 /isis-healing
+starseed-healing
+/starseed-healing
+unified-chakra-healing
+/unified-chakra-healing
+2.444 CZK
+compassion-summoning
+compassion-summoning-remote
+/compassion-summoning
+space-realignment
+/space-realignment
 life-purpose-reading
 /life-purpose-reading
 intuitive-crystal-reading

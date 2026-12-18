@@ -833,7 +833,11 @@
           { "name": "Sacred Geometry Sacred Rites Healing", "description": "Léčení krystaly a posvátnými zpěvy, které uzdravuje staré i nové rány a otevírá cestu štěstí." },
           { "name": "Hermetický návrat duše", "description": "Získává zpět a znovu integruje ztracené fragmenty já do celistvosti." },
           { "name": "Jiskra života — dálkové léčení", "description": "Dálkové léčení, které k vám na jakoukoli vzdálenost přináší obnovující energii." },
-          { "name": "Léčení Isis", "description": "Posvátný obřad s energií bohyně Isis, který uvolňuje staré emoční zátěže a podporuje znovuzrození vašeho emočního těla." }
+          { "name": "Léčení Isis", "description": "Posvátný obřad s energií bohyně Isis, který uvolňuje staré emoční zátěže a podporuje znovuzrození vašeho emočního těla." },
+          { "name": "Léčení hvězdného semene", "description": "Samostatné léčení pomocí krystalů, zvonkohry a ladičky, které pomáhá zklidnit zahlcenou mysl. Předchozí sezení není nutné." },
+          { "name": "Sjednocené léčení čaker", "description": "Léčení pracuje s celým systémem 2 418 čakrových bodů, nejen se sedmi hlavními čakrami. Předchozí sezení není nutné." },
+          { "name": "Vzývání soucitu", "description": "Archandělé jsou vzýváni pro vás, aby vám přinesli útěchu, ochranu, jasnost a vedení." },
+          { "name": "Přeladění prostoru", "description": "Pomáhá vám najít své místo a žít pohodlně uprostřed vlastního prostoru, života a vesmíru — pro chvíle, kdy se cítíte ztracení nebo roztříštění." }
         ]
       },
       "remote": {
@@ -865,20 +869,13 @@
     "heroEyebrow": "Léčebná modalita krále Šalomouna",
     "heroTitle": "Speciální léčení",
     "heroSubtitle": "Hluboká léčení tříletisícileté linie",
-    "heroTagline": "Pro ty, kdo jsou připraveni jít za hranice základních sezení",
+    "heroTagline": "Jednotlivá léčení a ucelené programy v Praze",
     "introLead": "Co je léčebná modalita krále Šalomouna?",
     "introBody1": "Před více než třemi tisíci lety shromáždil král Šalomoun největší léčitele, šamany, proroky a alchymisty světa a spojil jejich moudrost do jednoho živého léčebného systému. Tento systém — léčebná modalita krále Šalomouna — je od té doby uchováván a předáván z učitele na žáka v nepřerušené linii.",
-    "introBody2": "Toto nejsou základní sezení. Jsou to hlubší, specializovaná léčení tradice — přesná práce na éterickém, mentálním a aurickém těle pro ty, kdo jsou připraveni jít dál. Každé je nabízeno individuálně. Pokud vás některé z nich přitahuje, ozvěte se nám a najdeme pro vás ten správný výchozí bod.",
-    "kshmGroupTitle": "Sezení léčebných modalit krále Šalomouna",
-    "kshmGroupBlurb": "Základní léčení modality. Zvládnutí všech jejích větví vyžaduje mnoho let oddaného výcviku.",
-    "kshmSessions": [
-      { "name": "Léčení hvězdného semene", "description": "Energetická očista celého vašeho systému pomocí krystalů a zvuku, která vyčistí zahlcenou mysl a propojí vás se vším živým." },
-      { "name": "Sjednocené léčení čaker", "description": "Sjednocuje a probouzí systém čaker o 2 418 bodech, daleko za hranicí sedmi hlavních čaker." },
-      { "name": "King Salomon Healing Modality — aurická oblast", "tag": "Speciální", "description": "Série deseti sezení hluboké očisty a obnovy vaší aury, vašeho energetického štítu a místa, kde se setkáváte se světem." }
-    ],
     "specialtyGroupTitle": "Speciální sezení",
-    "specialtyGroupBlurb": "Hlubší, specializovaná práce tradice — každé nabízeno individuálně.",
+    "specialtyGroupBlurb": "Vlévání ohně duše si můžete rezervovat jako samostatné sezení. Léčení aurické oblasti nabízíme pouze jako ucelenou sérii.",
     "specialtySessions": [
+      { "name": "King Salomon Healing Modality — aurická oblast", "description": "Radu vás provede konzultací a devíti léčebnými sezeními zaměřenými na očistu a obnovu vaší aury. Před zahájením série je nutné absolvovat Life Activation. Povinný je také kurz Empower Thyself, který můžete absolvovat před sérií nebo v jejím průběhu." },
       { "name": "Pokročilé léčení paprskem Ensof", "description": "Tři 90minutová sezení osobně, zhruba s týdenním odstupem: hluboká proměna těla, mysli i duše, která zapečetí paprsek Ensof ve vašem energetickém poli zhruba na deset měsíců." },
       { "name": "Vlévání ohně duše", "description": "Znovu zapaluje vnitřní oheň duše a obnovuje vášeň, hnací sílu a životní energii tam, kde se cítíte vyčerpáni." },
       { "name": "Vlévání jádra vůle", "description": "Posiluje vaše jádro vůle — vnitřní sídlo osobní síly, odhodlání a směřování." },
@@ -886,8 +883,6 @@
       { "name": "Hermetické znovuvyvážení", "tag": "Speciální", "description": "Znovu sladí tělo, mysl a ducha prostřednictvím hermetických zákonů a obnovuje hlubokou vnitřní rovnováhu tam, kde vás život vychýlil." },
       { "name": "Éterická rekonstrukce", "tag": "Speciální", "description": "Obnovuje a opravuje éterické tělo napříč jeho vrstvami a hojí energetické poškození držené po dlouhou dobu." },
       { "name": "Éterická rekonstrukce nebeských kódů", "tag": "Speciální", "description": "Čistí semínka klíčových témat a hlubokých vzorců z oblasti nebeských kódů ve vašem éterickém poli." },
-      { "name": "Vzývání soucitu", "description": "Archandělé jsou vzýváni pro vás, aby vám přinesli útěchu, ochranu, jasnost a vedení." },
-      { "name": "Přeladění prostoru", "description": "Pomáhá vám najít své místo a žít pohodlně uprostřed vlastního prostoru, života a vesmíru — pro chvíle, kdy se cítíte ztracení nebo roztříštění." },
       { "name": "Požehnání dítěte", "description": "Posvátné požehnání na uvítanou novorozence — vzývá ochranu, světlo a požehnaný začátek." },
       { "name": "Čtení Chronos", "description": "Vedení od Chronose o darech, se kterými jste se narodili, a o oblastech života, ve kterých jste začínali s nevýhodou." }
     ],
@@ -1683,26 +1678,22 @@
   },
   "LineagePage": {
     "metaTitle": "Linie krále Šalomouna | Cesta iniciace Praha",
-    "metaDescription": "Více než 3000 let nepřerušené linie. Objevte Modern Mystery School, linii krále Šalomouna a tři nositele linie Třetího řádu — Gudniho Gudnasona, Hideta Nakagomeho a Davea Lanyona.",
+    "metaDescription": "Jak Modern Mystery School popisuje svou linii a úlohu jejích tří nositelů: Gudniho Gudnasona, Hideta Nakagomeho a Davea Lanyona.",
     "heroEyebrow": "Modern Mystery School",
     "heroHeading": "Linie <emphasis>krále Šalomouna</emphasis>",
-    "heroBody": "Více než 3000 let historie a linie. Nepřerušený řetěz od učitele k žákovi, potvrzený posvátným procesem iniciace — uchovávající klíče ke skutečné duchovní síle od počátku věků.",
-    "whatIsLineageEyebrow": "Co je linie?",
-    "whatIsLineageHeading": "Měřítko autentické mysterijní školy",
-    "whatIsLineageBody1": "Linie je klíčovým a důležitým faktorem při určování legitimity, integrity a autority, kterou drží autentická mysterijní škola. Podle definice linie znamená přímé pokolení od předka — původ, rodokmen.",
-    "whatIsLineageBody2": "<mms>Modern Mystery School</mms> po celou dobu udržuje starobylou tradici předávání poznání od učitele k žákovi, potvrzenou posvátným procesem iniciace. Tento přímý přenos informací zachoval ctnost a čest mysterijní školní tradice, která od počátku věků drží tajemství Boha, vesmíru a klíče ke skutečné duchovní síle.",
-    "whatIsLineageBody3": "Tato moudrost a síla je dostupná všem, kdo ji skutečně hledají a jsou ochotni ctít její posvátnou povahu tím, že kráčejí po Cestě iniciace.",
+    "heroBody": "Jak se učení předává z generace na generaci a kdo ho předává dnes?",
+    "whatIsLineageHeading": "Co je živá linie?",
+    "whatIsLineageBody1": "V živé linii se učíte duchovní praxi od učitele, který si ji sám osvojil stejným způsobem.",
+    "whatIsLineageBody2": "<mms>Modern Mystery School</mms> odvozuje tuto tradici výuky a iniciace od krále Šalomouna.",
     "quote": {
       "text": "Jak nahoře,",
       "emphasis": "tak dole",
       "attribution": "Hermes Trismegistos",
       "caption": "Hermes Trismegistos · Podlaha katedrály v Sieně, kolem 1488"
     },
-    "ksLineageEyebrow": "Více než 3000 let",
     "ksLineageHeading": "Linie krále Šalomouna",
-    "ksLineageBody1": "Linie <mms>Modern Mystery School</mms> sahá až do doby krále Šalomouna, a nese tak více než 3000 let historie a linie. Zatímco tradice mysterijní školy je mnohem starší, linii MMS a její učení lze ověřit a vysledovat přímo k učení samotného krále Šalomouna.",
-    "ksLineageBody2": "Samotná tradice mysterijní školy je ještě starší a její moudrost se vždy předávala ústně od učitele k žákovi. Iniciace, spolu s touto nepřerušenou linií, opravňuje Adepta zapojit se do Velkého díla: vytváření lepšího světa a žití v souladu se svým skutečným potenciálem a životním posláním.",
-    "ksLineageBody3": "Všichni velcí mistři kráčeli po Cestě iniciace v tradici mysterijní školy — právě po té cestě, která je dovedla k naplnění jejich slibu Bohu zde na zemi.",
+    "ksLineageBody1": "Podle <mms>Modern Mystery School</mms> předávají učitelé této linie své učení ústně už více než 3 000 let.",
+    "ksLineageBody2": "V této tradici je iniciace začátkem toho, co škola nazývá Velkým dílem: žít v souladu se svým posláním a pomáhat vytvářet lepší svět.",
     "thirdOrderEyebrow": "Třetí řád",
     "thirdOrderHeading": "Tři nositelé linie",
     "thirdOrderBody": "Všechny linie mají hlavní nositele klíčů — jednotlivce, kteří drží a ukotvují linii na planetě, s pravomocí udržovat dveře mysterijní školy otevřené těm, kdo hledají Světlo. V této linii se nazývají Třetím řádem a společně udržují čistotu linie a jejího učení. Třetí řád byl iniciován v roce 2017.",
@@ -2570,8 +2561,8 @@
     "heroTitle": "Kurzy a workshopy",
     "heroSubtitle": "Skupinové kurzy a programy linie",
     "heroTagline": "Praktická výuka praxí mystérijní školy — všechny kurzy a workshopy se vyučují v angličtině",
-    "introLead": "Naučte se praxe linie krok za krokem",
-    "introBody": "Vyberte si workshop, ve kterém se hlouběji naučíte jednu praxi, nebo program pro hlubší a delší cestu. Níže najdete u každého cenu a nejbližší termín — a celou stránku se vším, co potřebujete vědět.",
+    "introLead": "Kterým workshopem začít?",
+    "introBody": "Chcete-li si doma vytvořit posvátný prostor, začněte workshopem <geometry>Sacred Geometry I</geometry>. Pokud vás zajímá, jak intuitivně vnímáte různé situace, vyzkoušejte workshop <intuition>Duchovní intuice</intuition>. Oba workshopy probíhají v angličtině a jsou vhodné i pro začátečníky.",
     "workshopsTitle": "Workshopy",
     "workshopsBlurb": "Zaměřené kurzy, každý věnovaný jedné praxi.",
     "programsTitle": "Programy a zasvěcení",
@@ -4019,8 +4010,8 @@
     ],
     "faq": [
       {
-        "q": "Potřebuji předchozí sezení?",
-        "a": "Ano. Než začnete, doporučujeme Life Activation a Empower Thyself. Zeptejte se nás a pomůžeme vám najít správnou cestu."
+        "q": "Co musím absolvovat před zahájením série?",
+        "a": "Před první schůzkou musíte absolvovat Life Activation. Kurz Empower Thyself je také povinný, ale můžete ho absolvovat i v průběhu série."
       },
       {
         "q": "Mohu si objednat jen jedno sezení?",
@@ -4031,12 +4022,12 @@
         "a": "Léčebný systém z linie krále Šalomouna, kterým se prochází po oblastech: fyzická oblast, oblast mysli a aurická oblast. Každá oblast je sérií sezení."
       }
     ],
-    "relatedHeading": "Začněte jedním sezením",
+    "relatedHeading": "Samostatná alternativa: Léčení hvězdného semene",
     "relatedBody": "Léčení hvězdného semene, první sezení léčebné modality krále Šalomouna, můžete přijmout i samostatně.",
     "relatedCta": "Prozkoumat léčení hvězdného semene",
-    "bookingTitle": "Vydejte se na cestu",
+    "bookingTitle": "Rezervace celé série léčení aurické oblasti",
     "duration": "10 × 2 hodiny",
-    "bookingNote": "Tímto rezervujete první z deseti dvouhodinových sezení, konzultaci, osobně v Praze (Vršovice), za plnou cenu programu. Devět léčebných sezení naplánujeme společně s vámi při setkání.",
+    "bookingNote": "Před zahájením série je nutné absolvovat Life Activation. Povinný je také kurz Empower Thyself, který můžete absolvovat před sérií nebo v jejím průběhu. Při rezervaci úvodní konzultace v Praze (Vršovicích) zaplatíte za všech deset setkání. Termíny devíti léčebných sezení s vámi Radu domluví při konzultaci.",
     "inquiry": "Dobrý den, mám zájem o aurickou oblast King Salomon Healing Modality."
   },
   "PackagesPage": {

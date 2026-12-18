@@ -833,7 +833,11 @@
           { "name": "Sacred Geometry Sacred Rites Healing", "description": "O vindecare cu cristale și cântări sacre care vindecă răni vechi și noi și deschide calea norocului." },
           { "name": "Recuperarea hermetică a sufletului", "description": "Recuperează și reintegrează fragmentele pierdute ale sinelui în întregime." },
           { "name": "Scânteia vieții — vindecare la distanță", "description": "O vindecare la distanță care îți aduce energie restauratoare de la orice distanță." },
-          { "name": "Vindecarea Isis", "description": "O ceremonie sacră cu energia zeiței Isis, care eliberează vechiul bagaj emoțional și sprijină renașterea corpului tău emoțional." }
+          { "name": "Vindecarea Isis", "description": "O ceremonie sacră cu energia zeiței Isis, care eliberează vechiul bagaj emoțional și sprijină renașterea corpului tău emoțional." },
+          { "name": "Vindecarea Semințelor Stelare", "description": "O ședință de sine stătătoare cu cristale, clopoței și diapazon pentru a liniști mintea. Nu ai nevoie de o ședință anterioară." },
+          { "name": "Vindecarea Unificată a Chakrelor", "description": "Această vindecare lucrează cu întregul sistem de 2.418 puncte energetice, dincolo de cele șapte chakre principale. Nu ai nevoie de o ședință anterioară." },
+          { "name": "Invocarea Compasiunii", "description": "Arhanghelii sunt invocați pentru tine, pentru alinare, protecție, claritate și îndrumare." },
+          { "name": "Realinierea Spațiului", "description": "Te ajută să-ți găsești locul și să trăiești liniștit în centrul propriului tău spațiu, al vieții tale și al universului tău — pentru momentele în care te simți pierdut(ă) sau risipit(ă)." }
         ]
       },
       "remote": {
@@ -865,20 +869,13 @@
     "heroEyebrow": "Modalitatea de vindecare a regelui Solomon",
     "heroTitle": "Vindecări speciale",
     "heroSubtitle": "Vindecările profunde ale unei linii de 3.000 de ani",
-    "heroTagline": "Pentru cei pregătiți să meargă dincolo de ședințele fundamentale",
+    "heroTagline": "Ședințe individuale de vindecare și programe complete la Praga",
     "introLead": "Ce este Modalitatea de Vindecare a Regelui Solomon?",
     "introBody1": "Cu peste trei mii de ani în urmă, regele Solomon a adunat cei mai mari vindecători, șamani, profeți și alchimiști ai lumii și a adus înțelepciunea lor într-un singur sistem viu de vindecare. Acel sistem — Modalitatea de Vindecare a Regelui Solomon — a fost păstrat și transmis, de la profesor la elev, într-o linie neîntreruptă de atunci.",
-    "introBody2": "Acestea nu sunt ședințe fundamentale. Sunt vindecările mai profunde, specializate, ale tradiției — o lucrare precisă asupra corpurilor eteric, mental și auric pentru cei pregătiți să meargă mai departe. Fiecare este oferită individual. Dacă te simți atras de oricare dintre ele, contactează-ne și vom găsi punctul de plecare potrivit pentru tine.",
-    "kshmGroupTitle": "Ședințe ale Modalităților de Vindecare ale Regelui Solomon",
-    "kshmGroupBlurb": "Vindecările de bază ale modalității. Stăpânirea tuturor ramurilor sale necesită mulți ani de pregătire dedicată.",
-    "kshmSessions": [
-      { "name": "Vindecarea Semințelor Stelare", "description": "O curățare energetică a întregului tău sistem, cu cristale și sunet, care limpezește aglomerația din minte și te conectează cu tot ce este viu." },
-      { "name": "Vindecarea Unificată a Chakrelor", "description": "Unifică și trezește un sistem de chakre cu 2.418 puncte, mult dincolo de cele șapte chakre principale." },
-      { "name": "King Salomon Healing Modality — Regiunea Aurică", "tag": "Specializată", "description": "O serie de zece ședințe de purificare și refacere profundă a aurei tale, scutul tău energetic și locul în care te întâlnești cu lumea." }
-    ],
     "specialtyGroupTitle": "Ședințe speciale",
-    "specialtyGroupBlurb": "Lucrare mai profundă, specializată a tradiției — fiecare oferită individual.",
+    "specialtyGroupBlurb": "Poți rezerva o singură ședință de Infuzie a Focului Sufletului. Programul pentru Regiunea Aurică este disponibil doar ca serie completă.",
     "specialtySessions": [
+      { "name": "King Salomon Healing Modality — Regiunea Aurică", "description": "O consultație și nouă ședințe de vindecare cu Radu pentru purificarea și refacerea aurei tale. Înainte de a începe seria, trebuie să primești Life Activation. Participarea la Empower Thyself este și ea obligatorie, fie înainte de serie, fie pe parcursul ei." },
       { "name": "Vindecare avansată cu raza Ensofică", "description": "Trei ședințe de 90 de minute în persoană, la aproximativ o săptămână distanță: o transformare profundă a trupului, minții și sufletului care sigilează Raza Ensofică în câmpul tău energetic pentru aproximativ zece luni." },
       { "name": "Infuzie a Focului Sufletului", "description": "Reaprinde focul interior al sufletului, restabilind pasiunea, motivația și forța vitală acolo unde te simți epuizat." },
       { "name": "Infuzie a Voinței de Bază", "description": "Îți întărește voința de bază — sediul interior al puterii personale, hotărârii și direcției." },
@@ -886,8 +883,6 @@
       { "name": "Reechilibrare Hermetică", "tag": "Specializată", "description": "Realiniază corpul, mintea și spiritul prin legile hermetice, restabilind un echilibru interior profund acolo unde viața te-a scos din echilibru." },
       { "name": "Reconstrucție Eterică", "tag": "Specializată", "description": "Reconstruiește și repară corpul eteric pe toate straturile sale, vindecând daunele energetice acumulate pe perioade lungi de timp." },
       { "name": "Reconstrucție Eterică prin Coduri Celeste", "tag": "Specializată", "description": "Curăță semințele problemelor de fond și ale tiparelor adânci din regiunea Codurilor Celeste a câmpului tău eteric." },
-      { "name": "Invocarea Compasiunii", "description": "Arhanghelii sunt invocați pentru tine, pentru alinare, protecție, claritate și îndrumare." },
-      { "name": "Realinierea Spațiului", "description": "Te ajută să-ți găsești locul și să trăiești liniștit în centrul propriului tău spațiu, al vieții tale și al universului tău — pentru momentele în care te simți pierdut(ă) sau risipit(ă)." },
       { "name": "Binecuvântarea Bebelușului", "description": "O binecuvântare sacră pentru a întâmpina un nou-născut — invocând protecție, lumină și un început binecuvântat." },
       { "name": "Lectura Chronos", "description": "Îndrumare de la Chronos despre darurile cu care te-ai născut și despre ariile vieții în care ai pornit cu un dezavantaj." }
     ],
@@ -1683,26 +1678,22 @@
   },
   "LineagePage": {
     "metaTitle": "Linia Regelui Solomon | Calea Inițierii Praga",
-    "metaDescription": "Peste 3.000 de ani de linie neîntreruptă. Descoperă Modern Mystery School, Linia Regelui Solomon și cei trei Deținători ai Liniei din Al Treilea Ordin — Gudni Gudnason, Hideto Nakagome și Dave Lanyon.",
+    "metaDescription": "Cum își descrie Modern Mystery School linia și rolul celor trei deținători ai ei: Gudni Gudnason, Hideto Nakagome și Dave Lanyon.",
     "heroEyebrow": "Modern Mystery School",
     "heroHeading": "Linia lui <emphasis>Regele Solomon</emphasis>",
-    "heroBody": "Peste 3.000 de ani de istorie și linie. Un lanț neîntrerupt de la profesor la elev, confirmat prin sfântul proces al inițierii — păstrând cheile adevăratei puteri spirituale de la începutul timpurilor.",
-    "whatIsLineageEyebrow": "Ce este linia?",
-    "whatIsLineageHeading": "Măsura unei Școli a Misterelor autentice",
-    "whatIsLineageBody1": "Linia este un factor cheie și important în determinarea legitimității, integrității și autorității pe care o deține o Școală a Misterelor autentică. Prin definiție, linia înseamnă o descendență liniară dintr-un strămoș — o ascendență, un pedigree.",
-    "whatIsLineageBody2": "<mms>Modern Mystery School</mms> a perpetuat de-a lungul timpului o tradiție străveche de transmitere a cunoașterii de la profesor la elev, confirmată prin sfântul proces al inițierii. Acest transfer direct de informație a păstrat virtutea și onoarea tradiției școlii misterelor, care deține secretele lui Dumnezeu, ale universului și cheile adevăratei puteri spirituale de la începutul timpurilor.",
-    "whatIsLineageBody3": "Această înțelepciune și putere este disponibilă tuturor celor care o caută cu adevărat și sunt dispuși să-i onoreze natura sacră pășind pe Calea Inițierii.",
+    "heroBody": "Cum se transmit învățăturile de la o generație la alta și cine le duce mai departe astăzi?",
+    "whatIsLineageHeading": "Ce este o linie vie?",
+    "whatIsLineageBody1": "Într-o linie vie, înveți o practică de la un profesor care a învățat-o la rândul său în același fel.",
+    "whatIsLineageBody2": "<mms>Modern Mystery School</mms> își leagă tradiția de predare și inițiere de regele Solomon.",
     "quote": {
       "text": "Precum sus,",
       "emphasis": "așa și jos",
       "attribution": "Hermes Trismegistus",
       "caption": "Hermes Trismegistus · Pardoseala Catedralei din Siena, cca. 1488"
     },
-    "ksLineageEyebrow": "Peste 3.000 de ani",
     "ksLineageHeading": "Linia Regelui Solomon",
-    "ksLineageBody1": "Linia <mms>Modern Mystery School</mms> datează din vremea regelui Solomon și, prin urmare, poartă peste 3.000 de ani de istorie și linie. Deși tradiția școlii misterelor este mult mai veche, linia MMS și învățăturile sale pot fi verificate și urmărite direct până la învățăturile regelui Solomon însuși.",
-    "ksLineageBody2": "Tradiția școlii misterelor în sine este și mai veche, iar înțelepciunea ei a fost transmisă întotdeauna prin viu grai, de la profesor la elev. Inițierea, combinată cu această linie neîntreruptă, îl împuternicește pe Adept să se angajeze în Marea Lucrare: crearea unei lumi mai bune și trăirea în acord cu adevăratul său potențial și scop de viață.",
-    "ksLineageBody3": "Toți marii maeștri au pășit pe Calea Inițierii în tradiția școlii misterelor — chiar calea care i-a condus la împlinirea promisiunii lor față de Dumnezeu aici, pe acest pământ.",
+    "ksLineageBody1": "Potrivit <mms>Modern Mystery School</mms>, profesorii acestei linii transmit învățăturile prin viu grai de peste 3.000 de ani.",
+    "ksLineageBody2": "În această tradiție, inițierea marchează începutul a ceea ce școala numește Marea Lucrare: să trăiești în acord cu scopul tău și să contribui la crearea unei lumi mai bune.",
     "thirdOrderEyebrow": "Al Treilea Ordin",
     "thirdOrderHeading": "Cei trei Deținători ai Liniei",
     "thirdOrderBody": "Toate liniile au deținători principali ai cheii — persoane care dețin și ancorează linia pe planetă, cu autoritatea de a menține deschisă ușa Școlii Misterelor pentru cei care caută Lumina. În această linie, ei sunt numiți Al Treilea Ordin, iar împreună mențin puritatea liniei și a învățăturilor sale. Al Treilea Ordin a fost inițiat în 2017.",
@@ -2570,8 +2561,8 @@
     "heroTitle": "Cursuri și ateliere",
     "heroSubtitle": "Cursuri de grup și programe ale liniei",
     "heroTagline": "Predare practică a practicilor școlii misterelor — toate cursurile și atelierele se țin în limba engleză",
-    "introLead": "Învață practicile liniei pas cu pas",
-    "introBody": "Alege un atelier pentru a învăța o practică în profunzime sau un program pentru un drum mai profund și mai lung. Mai jos găsești pentru fiecare prețul și următoarea dată — și o pagină completă cu tot ce trebuie să știi.",
+    "introLead": "Cu ce atelier să încep?",
+    "introBody": "Pentru a crea un spațiu sacru acasă, începe cu <geometry>Sacred Geometry I</geometry>. Pentru a explora felul în care percepi intuitiv o situație, încearcă atelierul de <intuition>Intuiție spirituală</intuition>. Ambele ateliere se desfășoară în limba engleză și sunt deschise începătorilor.",
     "workshopsTitle": "Ateliere",
     "workshopsBlurb": "Cursuri concentrate, fiecare dedicat unei practici.",
     "programsTitle": "Programe și inițieri",
@@ -4019,8 +4010,8 @@
     ],
     "faq": [
       {
-        "q": "Am nevoie mai întâi de alte ședințe?",
-        "a": "Da. Înainte să începi, sunt recomandate Life Activation și Empower Thyself. Întreabă-ne și te ajutăm să găsești drumul potrivit."
+        "q": "Ce trebuie să fac înainte de a începe seria?",
+        "a": "Trebuie să primești Life Activation înainte de prima întâlnire. Participarea la Empower Thyself este obligatorie, dar poți urma cursul și pe parcursul seriei."
       },
       {
         "q": "Pot programa o singură ședință?",
@@ -4031,12 +4022,12 @@
         "a": "Un sistem de vindecare din linia regelui Solomon, parcurs pe regiuni: Regiunea Fizică, Regiunea Minții și Regiunea Aurică. Fiecare regiune este o serie de ședințe."
       }
     ],
-    "relatedHeading": "Începe cu o singură ședință",
+    "relatedHeading": "O alternativă într-o singură ședință: Vindecarea Semințelor Stelare",
     "relatedBody": "Vindecarea Semințelor Stelare, prima ședință din Modalitatea de Vindecare a Regelui Solomon, poate fi primită și separat.",
     "relatedCta": "Descoperă Vindecarea Semințelor Stelare",
-    "bookingTitle": "Începe călătoria",
+    "bookingTitle": "Rezervă seria completă pentru Regiunea Aurică",
     "duration": "10 × 2 ore",
-    "bookingNote": "Aceasta rezervă prima dintre cele zece ședințe de 2 ore, consultația, în persoană la Praga (Vršovice), la prețul integral al programului. Cele nouă ședințe de vindecare le vom programa împreună cu tine când ne întâlnim.",
+    "bookingNote": "Înainte de a începe seria, trebuie să primești Life Activation. Participarea la Empower Thyself este și ea obligatorie, fie înainte de serie, fie pe parcursul ei. Achită toate cele zece întâlniri când rezervi consultația la Praga (Vršovice). La consultație vei stabili cu Radu datele celor nouă ședințe de vindecare.",
     "inquiry": "Bună, sunt interesat(ă) de Regiunea Aurică King Salomon Healing Modality."
   },
   "PackagesPage": {

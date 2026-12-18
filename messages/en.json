@@ -833,7 +833,11 @@
           { "name": "Sacred Geometry Sacred Rites Healing", "description": "A healing with crystals and sacred chants that heals old and new wounds and opens the way for good fortune." },
           { "name": "Hermetic Soul Retrieval", "description": "Recovers and reintegrates lost fragments of the self into wholeness." },
           { "name": "Spark of Life — Distance Healing", "description": "A remote healing that carries restorative energy to you across any distance." },
-          { "name": "Isis Healing", "description": "A sacred ceremony with the energy of the Goddess Isis that releases old emotional baggage and supports a rebirth of your emotional body." }
+          { "name": "Isis Healing", "description": "A sacred ceremony with the energy of the Goddess Isis that releases old emotional baggage and supports a rebirth of your emotional body." },
+          { "name": "Starseed Healing", "description": "A standalone healing with crystals, chimes and a tuning fork to clear mental clutter. No previous session is needed." },
+          { "name": "Unified Chakra Healing", "description": "This healing works with the full system of 2,418 chakra points, beyond the seven main chakras. No previous session is needed." },
+          { "name": "Compassion Summoning", "description": "The archangels are summoned for you, for soothing, protection, clarity and guidance." },
+          { "name": "Space Realignment", "description": "Helps you find your place and live comfortably at the centre of your own space, life and universe — for times when you feel lost or scattered." }
         ]
       },
       "remote": {
@@ -865,20 +869,13 @@
     "heroEyebrow": "The King Salomon Healing Modality",
     "heroTitle": "Specialty Healings",
     "heroSubtitle": "The deep healings of a 3,000-year lineage",
-    "heroTagline": "For those ready to go beyond the foundational sessions",
+    "heroTagline": "Individual healings and complete programmes in Prague",
     "introLead": "What is the King Salomon Healing Modality?",
     "introBody1": "Over three thousand years ago, King Salomon gathered the greatest healers, shamans, prophets and alchemists of the world and brought their wisdom into one living system of healing. That system — the King Salomon Healing Modality — has been kept and passed down, teacher to student, in an unbroken lineage ever since.",
-    "introBody2": "These are not foundational sessions. They are the deeper, specialised healings of the tradition — precise work on the etheric, mental and auric bodies for those who are ready to go further. Each is offered one-to-one. If you feel drawn to any of them, reach out and we will find the right starting point for you.",
-    "kshmGroupTitle": "King Salomon Healing Modalities Sessions",
-    "kshmGroupBlurb": "Core healings of the modality. Mastering all of its branches takes many years of dedicated training.",
-    "kshmSessions": [
-      { "name": "Starseed Healing", "description": "An energetic cleanse of your whole system with crystals and sound, clearing the clutter of the mind and connecting you to all living things." },
-      { "name": "Unified Chakra Healing", "description": "Unifies and awakens a chakra system of 2,418 points, far beyond the seven main chakras." },
-      { "name": "King Salomon Healing Modality — Auric Region", "tag": "Specialty", "description": "A ten-session series of deep purification and restoration of your aura, your energetic shield and meeting point with the world." }
-    ],
     "specialtyGroupTitle": "Specialty Sessions",
-    "specialtyGroupBlurb": "Deeper, specialised work of the tradition — each offered one-to-one.",
+    "specialtyGroupBlurb": "You can book Fire Soul Infusion as a single session. The Auric Region is offered only as a complete series.",
     "specialtySessions": [
+      { "name": "King Salomon Healing Modality — Auric Region", "description": "A consultation and nine healing sessions with Radu to purify and restore your aura. Life Activation is required before you begin. You must also attend Empower Thyself, either before or during the series." },
       { "name": "Advanced Ensofic Ray Healing", "description": "Three 90-minute sessions in person, about a week apart: a deep transformation of body, mind and soul that seals the Ensofic Ray in your energy field for about ten months." },
       { "name": "Fire Soul Infusion", "description": "Reignites the inner fire of the soul, restoring passion, drive and life-force where you feel depleted." },
       { "name": "Core Will Infusion", "description": "Strengthens your core will — the inner seat of personal power, resolve and direction." },
@@ -886,8 +883,6 @@
       { "name": "Hermetic Rebalancing", "tag": "Specialty", "description": "Realigns body, mind and spirit through the Hermetic laws, restoring deep inner equilibrium where life has pulled you out of balance." },
       { "name": "Etheric Reconstruction", "tag": "Specialty", "description": "Rebuilds and repairs the etheric body across its layers, mending energetic damage held over long periods of time." },
       { "name": "Celestial Code Etheric Reconstruction", "tag": "Specialty", "description": "Clears the seeds of core issues and deep patterns from the Celestial Code region of your etheric field." },
-      { "name": "Compassion Summoning", "description": "The archangels are summoned for you, for soothing, protection, clarity and guidance." },
-      { "name": "Space Realignment", "description": "Helps you find your place and live comfortably at the centre of your own space, life and universe — for times when you feel lost or scattered." },
       { "name": "Baby Blessing", "description": "A sacred blessing to welcome a newborn — calling in protection, light and a blessed beginning." },
       { "name": "Chronos Reading", "description": "Guidance from Chronos on the gifts you were born with, and on the areas of life where you started at a disadvantage." }
     ],
@@ -1683,26 +1678,22 @@
   },
   "LineagePage": {
     "metaTitle": "The Lineage of King Salomon | The Path of Initiation Prague",
-    "metaDescription": "Over 3,000 years of unbroken lineage. Discover the Modern Mystery School, the King Salomon Lineage, and the three Lineage Holders of the Third Order — Gudni Gudnason, Hideto Nakagome, and Dave Lanyon.",
+    "metaDescription": "How the Modern Mystery School describes its lineage and the role of its three lineage holders: Gudni Gudnason, Hideto Nakagome and Dave Lanyon.",
     "heroEyebrow": "The Modern Mystery School",
     "heroHeading": "The Lineage of <emphasis>King Salomon</emphasis>",
-    "heroBody": "Over 3,000 years of history and lineage. An unbroken chain of teacher to student, affirmed by the holy process of initiation — preserving the keys to true spiritual power since the beginning of time.",
-    "whatIsLineageEyebrow": "What is Lineage?",
-    "whatIsLineageHeading": "The measure of an authentic Mystery School",
-    "whatIsLineageBody1": "Lineage is a key and important factor in determining the legitimacy, integrity and authority that an authentic Mystery School holds. By definition, lineage means a lineal descent from an ancestor — an ancestry, a pedigree.",
-    "whatIsLineageBody2": "<mms>The Modern Mystery School</mms> has persisted through time an ancient tradition of sharing knowledge from teacher to student, affirmed by the holy process of initiation. This direct transfer of information has preserved the virtue and honour of the mystery school tradition, which has held the secrets of God, the universe, and the keys to true spiritual power since the beginning of time.",
-    "whatIsLineageBody3": "This wisdom and power is available to all who truly seek it and are willing to honour its sacred nature by walking the Path of Initiation.",
+    "heroBody": "How do the teachings pass from one generation to the next, and who carries them today?",
+    "whatIsLineageHeading": "What is a living lineage?",
+    "whatIsLineageBody1": "In a living lineage, you learn a practice from a teacher who received it in the same way.",
+    "whatIsLineageBody2": "The <mms>Modern Mystery School</mms> traces this tradition of teaching and initiation back to King Salomon.",
     "quote": {
       "text": "As above,",
       "emphasis": "so below",
       "attribution": "Hermes Trismegistus",
       "caption": "Hermes Trismegistus · Floor of Siena Cathedral, c. 1488"
     },
-    "ksLineageEyebrow": "Over 3,000 Years",
     "ksLineageHeading": "The King Salomon Lineage",
-    "ksLineageBody1": "The lineage of the <mms>Modern Mystery School</mms> dates back to the time of King Salomon and therefore carries over 3,000 years of history and lineage. While the mystery school tradition is far older, the lineage of the MMS and its teachings can be verified and traced directly to the teachings of King Salomon himself.",
-    "ksLineageBody2": "The mystery school tradition itself is older still, its wisdom always passed by word of mouth from teacher to student. Initiation, combined with this unbroken lineage, empowers the Adept to engage in the Great Work: creating a better world and living in accordance with their true potential and life purpose.",
-    "ksLineageBody3": "The great masters have all walked upon the Path of Initiation in the mystery school tradition — the very path that led them to fulfill their promise to God while here on this earth.",
+    "ksLineageBody1": "According to the <mms>Modern Mystery School</mms>, teachers in this lineage have passed on their teachings by word of mouth for over 3,000 years.",
+    "ksLineageBody2": "In this tradition, initiation marks the beginning of what the school calls the Great Work: living in accordance with your purpose and helping to create a better world.",
     "thirdOrderEyebrow": "The Third Order",
     "thirdOrderHeading": "The Three Lineage Holders",
     "thirdOrderBody": "All lineages have main key holders — individuals who hold and anchor the lineage on the planet, with the authority to keep the door of the Mystery School open to those who seek the Light. In this lineage they are titled the Third Order, and in union they maintain the purity of the lineage and its teachings. The Third Order was initiated in 2017.",
@@ -2570,8 +2561,8 @@
     "heroTitle": "Classes & Workshops",
     "heroSubtitle": "Group classes and programs in the lineage",
     "heroTagline": "Hands-on teaching of the mystery school's practices — all classes and workshops are taught in English",
-    "introLead": "Learn the practices of the lineage, step by step",
-    "introBody": "Choose a workshop to learn one practice in depth, or a program for a deeper, longer path. Below you will find the price and the next date for each — and a full page with everything you need to know.",
+    "introLead": "Which workshop should I start with?",
+    "introBody": "To create a sacred space at home, start with <geometry>Sacred Geometry I</geometry>. To explore how you sense a situation, try <intuition>Spiritual Intuition</intuition>. Both workshops are taught in English and welcome beginners.",
     "workshopsTitle": "Workshops",
     "workshopsBlurb": "Focused classes, each dedicated to one practice.",
     "programsTitle": "Programs & Initiations",
@@ -4019,8 +4010,8 @@
     ],
     "faq": [
       {
-        "q": "Do I need previous sessions?",
-        "a": "Yes. A Life Activation and Empower Thyself are recommended before you begin. Ask us and we will help you find the right path."
+        "q": "What do I need to complete before the series starts?",
+        "a": "You must receive Life Activation before your first appointment. Empower Thyself is also required, but you can attend it during the series if you haven’t already."
       },
       {
         "q": "Can I book a single session?",
@@ -4031,12 +4022,12 @@
         "a": "A system of healing from the lineage of King Salomon, worked through in regions: the Physical, the Mind and the Auric Region. Each region is a series of sessions."
       }
     ],
-    "relatedHeading": "Begin with a single session",
+    "relatedHeading": "A standalone alternative: Starseed Healing",
     "relatedBody": "Starseed Healing, the first session of the King Salomon Healing Modality, can also be received on its own.",
     "relatedCta": "Explore Starseed Healing",
-    "bookingTitle": "Begin the Journey",
+    "bookingTitle": "Book the full Auric Region series",
     "duration": "10 × 2 Hours",
-    "bookingNote": "This books the first of your ten 2-hour sessions, the consultation, in person in Prague (Vršovice), at the full programme price. We'll schedule the nine healing sessions together with you when you meet.",
+    "bookingNote": "Life Activation is required before you begin. You must also attend Empower Thyself, either before or during the series. You pay for all ten appointments when you book the consultation in Prague (Vršovice). Radu will arrange the nine healing sessions with you then.",
     "inquiry": "Hello, I am interested in the King Salomon Healing Modality — Auric Region."
   },
   "PackagesPage": {

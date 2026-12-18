@@ -77,9 +77,6 @@ export default async function LineagePage() {
           <div className="absolute inset-0 bg-muted/40" />
           <div className="relative z-10 mx-auto max-w-3xl px-6">
             <ScrollReveal>
-              <p className="mb-3 text-center font-serif text-sm uppercase tracking-[0.3em] text-primary">
-                {t("whatIsLineageEyebrow")}
-              </p>
               <h2 className="mb-10 text-center font-serif text-3xl tracking-wide text-foreground md:text-4xl text-balance">
                 {t("whatIsLineageHeading")}
               </h2>
@@ -98,9 +95,6 @@ export default async function LineagePage() {
                       </a>
                     ),
                   })}
-                </p>
-                <p className="font-serif text-xl italic text-foreground">
-                  {t("whatIsLineageBody3")}
                 </p>
               </div>
             </ScrollReveal>
@@ -124,9 +118,6 @@ export default async function LineagePage() {
         <section className="relative py-24 lg:py-32">
           <div className="mx-auto max-w-3xl px-6">
             <ScrollReveal>
-              <p className="mb-3 text-center font-serif text-sm uppercase tracking-[0.3em] text-primary">
-                {t("ksLineageEyebrow")}
-              </p>
               <h2 className="mb-10 text-center font-serif text-3xl tracking-wide text-foreground md:text-4xl text-balance">
                 {t("ksLineageHeading")}
               </h2>
@@ -146,7 +137,6 @@ export default async function LineagePage() {
                   })}
                 </p>
                 <p>{t("ksLineageBody2")}</p>
-                <p>{t("ksLineageBody3")}</p>
               </div>
             </ScrollReveal>
           </div>
