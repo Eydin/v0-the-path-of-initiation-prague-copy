@@ -1,20 +1,24 @@
 import { useTranslations } from "next-intl"
 import type { SessionOffer } from "@/lib/session-pricing"
 
-export function SessionOfferPrice({ offer }: { offer: SessionOffer }) {
+export function SessionOfferPrice({ offer, featured = false }: { offer: SessionOffer; featured?: boolean }) {
   const t = useTranslations("SessionOffer")
 
   return (
     <span className="inline-flex max-w-full flex-col gap-1.5 align-middle font-sans tracking-normal">
-      <span className="w-fit rounded-full border border-current/40 px-3 py-1 text-xs font-semibold leading-snug">
+      <span className={featured
+        ? "absolute top-0 right-0 z-10 flex max-w-full items-center gap-2 rounded-bl-3xl bg-gold py-3 pr-7 pl-5 text-sm font-extrabold text-[#2a190e] shadow-md sm:text-base"
+        : "w-fit rounded-full border border-current/40 px-3 py-1 text-xs font-semibold leading-snug"
+      }>
+        {featured && <span aria-hidden="true">✦</span>}
         {t(offer.badgeKey)}
       </span>
       <span className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
         <span className="sr-only">{t("regular")}:</span>
-        <s className="whitespace-nowrap text-base font-normal line-through decoration-2">
+        <s className={`whitespace-nowrap line-through decoration-2 ${featured ? "text-xl font-semibold decoration-[#ff4545] sm:text-2xl" : "text-base font-normal"}`}>
           {offer.regular.toLocaleString("de-DE")} CZK
         </s>
-        <strong className="whitespace-nowrap text-xl font-bold">
+        <strong className={`whitespace-nowrap font-bold ${featured ? "text-2xl text-gold sm:text-3xl" : "text-xl"}`}>
           <span className="sr-only">{t("current")}: </span>
           {offer.current.toLocaleString("de-DE")} CZK
         </strong>

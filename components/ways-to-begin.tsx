@@ -24,16 +24,15 @@ export function WaysToBegin() {
         <div className="alchemy-wrap">
           <h2 className="alchemy-title max-w-[720px]">{t("heading")}</h2>
           <p className="alchemy-body mt-[18px] max-w-[620px]">{t("intro")}</p>
-          <article className="mt-10 grid overflow-hidden rounded-[36px] border border-gold/40 bg-[#3a2314] text-[#fbf6ee] lg:mt-14 lg:grid-cols-2">
+          <article className="relative mt-10 grid overflow-hidden rounded-[36px] border border-gold/40 bg-[#3a2314] text-[#fbf6ee] lg:mt-14 lg:grid-cols-2">
             <div className="relative aspect-video lg:aspect-auto lg:min-h-[380px]">
               <Image src="/images/prague-home/life-activation.jpg" alt={t("activationAlt")} fill sizes="(min-width: 1024px) 46vw, 100vw" className="object-cover" />
             </div>
-            <div className="flex flex-col justify-center px-6 py-8 sm:p-12">
-              <p className="text-[15px] font-bold text-gold">{t("start")}</p>
-              <h3 className="alchemy-title mt-2.5 lg:text-[52px]">{BRAND.lifeActivation}</h3>
+            <div className="flex min-w-0 flex-col justify-center px-6 py-8 sm:p-12 lg:pt-16">
+              <h3 className="alchemy-title lg:text-[52px]">{BRAND.lifeActivation}</h3>
               <p className="alchemy-body mt-[18px] text-[#ecdfc8]">{t("activationBody")}</p>
               <p className="mt-[22px] text-[#ecdfc8]">{t("activationMeta")}</p>
-              <p className="mt-3 text-[#fbf6ee]"><SessionOfferPrice offer={LIFE_ACTIVATION_PRICE} /></p>
+              <p className="mt-3"><SessionOfferPrice offer={LIFE_ACTIVATION_PRICE} featured /></p>
               <div className="mt-[30px] flex flex-wrap items-center gap-3">
                 <BookLink slug="life-activation" className="alchemy-button">{shared("CTA.bookLifeActivation")}</BookLink>
                 <Link href="/life-activation" className="alchemy-link px-2 py-[15px] text-gold-light">

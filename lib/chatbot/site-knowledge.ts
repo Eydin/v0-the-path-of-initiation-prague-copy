@@ -3583,7 +3583,6 @@ astral-travel
 initiation
 Where to begin
 There is no single starting point that suits everyone. You may feel drawn to a healing session, curious about a particular teaching, or ready to explore the path of initiation.
-Where most people begin
 Glowing DNA strands
 Life Activation is an ancient spiritual healing session in the lineage of King Salomon. It includes a personal reading and one to three months of follow-up support.
 One-to-one with Radu or Diana, about 2 hours.
