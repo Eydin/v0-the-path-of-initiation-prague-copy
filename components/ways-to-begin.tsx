@@ -22,10 +22,18 @@ export function WaysToBegin() {
     <>
       <section id="first-steps" className="alchemy-section bg-linear-to-b from-[#f1e0b8] to-[#e6cc96] lg:py-[110px]">
         <div className="alchemy-wrap">
-          <h2 className="alchemy-title max-w-[720px]">{t("heading")}</h2>
-          <p className="alchemy-body mt-[18px] max-w-[620px]">
-            {t.rich("intro", { strong: (chunks) => <strong>{chunks}</strong> })}
-          </p>
+          <div className="grid gap-5 lg:grid-cols-[1fr_1.7fr] lg:gap-12 xl:gap-16">
+            <div>
+              <h2 className="alchemy-title text-balance">{t("heading")}</h2>
+              <p className="mt-[18px] text-xl leading-normal text-balance text-muted-foreground lg:text-[22px]">
+                {t("introQuestion")}
+              </p>
+            </div>
+            <div className="alchemy-body space-y-4 text-pretty lg:pt-1">
+              <p>{t.rich("intro", { strong: (chunks) => <strong className="whitespace-nowrap">{chunks}</strong> })}</p>
+              <p>{t("introAlternatives")}</p>
+            </div>
+          </div>
           <article className="relative mt-16 grid rounded-[36px] border border-gold/40 bg-[#3a2314] text-[#fbf6ee] lg:grid-cols-2">
             <div className="relative aspect-video overflow-hidden rounded-t-[35px] lg:aspect-auto lg:min-h-[380px] lg:rounded-tr-none lg:rounded-bl-[35px]">
               <Image src="/images/prague-home/life-activation.jpg" alt={t("activationAlt")} fill sizes="(min-width: 1024px) 46vw, 100vw" className="object-cover" />
