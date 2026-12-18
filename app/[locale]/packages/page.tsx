@@ -5,17 +5,9 @@ import { ArrowRight, Check } from "lucide-react"
 import { BookLink } from "@/components/book-link"
 import { HostPortraits } from "@/components/guide-portrait"
 import { BRAND } from "@/lib/brand-names"
+import { PACKAGE_PRICING } from "@/lib/package-pricing"
 import { ModalityShell, WhatsAppButton } from "@/components/modality"
 import { ScrollReveal } from "@/components/scroll-reveal"
-
-// Three bundles of our main sessions and classes, each about 10% below the separate prices
-// (the saving shows on the cards; the text speaks of commitment and the journey, not the discount).
-// Prices come from the session and class pages; keep them in step if those change.
-// Every item counts at its own price in the "separately" total (Life Activation included).
-// Modern layout: a split hero with the engraved sun, a two-column "why", and pricing cards
-// with the middle one set apart in espresso and gold.
-
-type Item = { name: string; price: number }
 
 const czk = (n: number) => `${n.toLocaleString("de-DE")} CZK`
 const SUN = "/images/art/sun-engraving.jpg"
@@ -41,33 +33,17 @@ export default async function Packages({ params }: { params: Promise<{ locale: s
   const t = await getTranslations({ locale, namespace: "PackagesPage" })
   const title = async (ns: string) => (await getTranslations({ locale, namespace: ns }))("heroTitle")
 
-  const core: Item[] = [
-    { name: BRAND.lifeActivation, price: 8500 },
-    // in a package, the two are given together as one session
-    { name: `${await title("NegativeEnergyRemoval")} + ${await title("EmotionalCordCutting")}`, price: 3669 },
-    { name: BRAND.fullSpiritActivation, price: 8500 },
-    { name: t("empowerItem", { brand: BRAND.empowerThyself }), price: 36500 },
-  ]
-
-  const packages: { key: string; price: number; items: Item[]; featured?: boolean }[] = [
-    { key: "awaken", price: 51400, items: core },
-    {
-      key: "alchemy",
-      price: 64500,
-      featured: true,
-      items: [
-        ...core,
-        { name: await title("IsisHealing"), price: 6150 },
-        { name: BRAND.sacredGeometryI, price: 4200 },
-        { name: await title("AstralTravelPage"), price: 4200 },
-      ],
-    },
-    {
-      key: "transformation",
-      price: 128400,
-      items: [...core, { name: t("kshmItem", { name: await title("KshmAuricRegion") }), price: 85500 }],
-    },
-  ]
+  const itemNames = {
+    lifeActivation: BRAND.lifeActivation,
+    negativeEnergyRemoval: await title("NegativeEnergyRemoval"),
+    emotionalCordCutting: await title("EmotionalCordCutting"),
+    fullSpiritActivation: BRAND.fullSpiritActivation,
+    empowerThyself: t("empowerItem", { brand: BRAND.empowerThyself }),
+    isisHealing: await title("IsisHealing"),
+    sacredGeometryI: BRAND.sacredGeometryI,
+    astralTravel: await title("AstralTravelPage"),
+    auricRegion: t("kshmItem", { name: await title("KshmAuricRegion") }),
+  }
 
   return (
     <ModalityShell bg="sun-engraving.jpg" position="center">
@@ -122,9 +98,8 @@ export default async function Packages({ params }: { params: Promise<{ locale: s
       {/* ── The three packages ── */}
       <section id="packages" className="relative scroll-mt-24 py-12 md:py-20 lg:py-6">
         <div className="mx-auto grid max-w-6xl items-stretch gap-6 px-6 lg:grid-cols-3">
-          {packages.map((p, i) => {
-            const value = p.items.reduce((sum, it) => sum + it.price, 0)
-            const dark = p.featured
+          {PACKAGE_PRICING.map((p, i) => {
+            const dark = p.key === "alchemy"
             return (
               <ScrollReveal key={p.key} delay={i * 0.08} className="h-full">
                 <div
@@ -142,20 +117,20 @@ export default async function Packages({ params }: { params: Promise<{ locale: s
                   <div className="mt-6 lg:mt-4">
                     <p className={`font-serif text-4xl md:text-5xl lg:text-4xl ${dark ? "text-[#e7c667]" : "text-primary"}`}>{czk(p.price)}</p>
                     <p className={`mt-2 flex flex-wrap items-center gap-2 text-sm ${dark ? "text-[#efe7d7]/70" : "text-muted-foreground"}`}>
-                      <span className="line-through">{czk(value)}</span>
+                      <span className="line-through">{czk(p.total)}</span>
                       <span
                         className={`rounded-full px-2.5 py-0.5 font-semibold ${
                           dark ? "bg-[#e7c667]/15 text-[#e7c667]" : "bg-primary/10 text-primary"
                         }`}
                       >
-                        {t("save", { amount: czk(value - p.price) })}
+                        {t("save", { amount: czk(p.savings) })}
                       </span>
                     </p>
                   </div>
 
                   <ul className={`mt-8 space-y-5 border-t pt-7 lg:mt-5 lg:space-y-3.5 lg:pt-5 lg:text-[15px] ${dark ? "border-[#e7c667]/25" : "border-primary/15"}`}>
                     {p.items.map((it) => (
-                      <li key={it.name} className="flex gap-3">
+                      <li key={it.key} className="flex gap-3">
                         <span
                           className={`mt-1 flex h-5 w-5 shrink-0 lg:mt-0 items-center justify-center rounded-full ${
                             dark ? "bg-[#e7c667]/20 text-[#e7c667]" : "bg-primary/10 text-primary"
@@ -164,9 +139,11 @@ export default async function Packages({ params }: { params: Promise<{ locale: s
                           <Check className="h-3 w-3" />
                         </span>
                         <span className={`leading-relaxed lg:leading-snug ${dark ? "text-[#f4ecdb]" : "text-foreground"}`}>
-                          {it.name}{" "}
-                          <span className={`whitespace-nowrap ${dark ? "text-[#efe7d7]/65" : "text-muted-foreground"}`}>
-                            ({czk(it.price)})
+                          {itemNames[it.key]}{" "}
+                          <span className={dark ? "text-[#efe7d7]/65" : "text-muted-foreground"}>
+                            {it.key === "lifeActivation"
+                              ? `(${t("includedInEmpower", { brand: BRAND.empowerThyself })})`
+                              : <span className="whitespace-nowrap">({czk(it.price)})</span>}
                           </span>
                         </span>
                       </li>
@@ -191,6 +168,7 @@ export default async function Packages({ params }: { params: Promise<{ locale: s
             )
           })}
         </div>
+        <p className="mx-auto mt-6 max-w-3xl px-6 text-center text-sm text-muted-foreground">{t("pricingNote")}</p>
       </section>
 
       {/* ── A package made for you: a banner with the sun ── */}

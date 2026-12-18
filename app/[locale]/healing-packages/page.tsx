@@ -12,7 +12,7 @@ import { ScrollReveal } from "@/components/scroll-reveal"
 
 // Healing packages. The Activation Path (Life Activation + Full Spirit Activation, about 550 €) comes
 // first and is set apart in espresso and gold: it is where most people begin. The three healing
-// packages are each about 10% below the separate prices (rounded down to the hundred, like /packages).
+// packages are each about 10% below the separate prices (rounded down to the hundred).
 // Prices come from the session pages; keep them in step if those change. Euros are shown as an
 // approximation at EUR_RATE, rounded to 5 €. Packages are booked through WhatsApp (the Cal.com events
 // charge the full session prices); the free 30-minute call is offered below the cards.

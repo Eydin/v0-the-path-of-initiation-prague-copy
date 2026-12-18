@@ -2035,6 +2035,7 @@ A clear path of healing and self-mastery, walked as one journey
 Why Choose a Package?
 Our packages are created for those who feel ready to commit fully to their journey. They bring together powerful sessions and classes in an order that has proven itself again and again, so that each step prepares you for the next. If you are serious about your healing and your self-mastery, a package is the most supportive way to begin your transformation.
 When you give yourself a clear path, the shifts go deeper: a stronger sense of purpose, a clearer sense of who you are, and a new way of being, with more joy, abundance and Light in your life.
+We take 10% off the total of the individual prices, then round the package price up to the nearest 100 CZK. The savings shown reflect the final price.
 Let's Get Started
 The beginning
 Awaken
