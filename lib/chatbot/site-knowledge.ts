@@ -3556,7 +3556,6 @@ Sacred space and living temples.
 
 ## PAGE: (component) session-offer.tsx
 Most frequently booked
-Individual bookings only
 Regular price
 Sale price
 

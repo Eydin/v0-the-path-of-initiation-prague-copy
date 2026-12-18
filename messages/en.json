@@ -408,7 +408,6 @@
   },
   "SessionOffer": {
     "mostFrequentlyBooked": "Most frequently booked",
-    "individualOnly": "Individual bookings only",
     "regular": "Regular price",
     "current": "Sale price"
   },
