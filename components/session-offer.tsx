@@ -5,9 +5,9 @@ export function SessionOfferPrice({ offer, featured = false }: { offer: SessionO
   const t = useTranslations("SessionOffer")
 
   return (
-    <span className="inline-flex max-w-full flex-col gap-1.5 align-middle font-sans tracking-normal">
+    <span className={`inline-flex max-w-full flex-col gap-1.5 align-middle font-sans tracking-normal ${featured ? "text-[#fbf6ee]" : ""}`}>
       <span className={featured
-        ? "absolute -top-px right-4 z-10 flex max-w-[calc(100%-2rem)] -translate-y-[70%] items-center gap-2 rounded-full bg-[#841F3D] px-5 py-3 text-center text-sm font-extrabold text-[#fff9ed] shadow-[inset_0_0_0_2px_#ffe5a0,inset_0_0_12px_#fff1a833,0_0_8px_#ffdf78,0_0_22px_3px_#ffbd3880] sm:right-8 sm:text-base"
+        ? "featured-offer absolute -top-px right-4 z-10 flex max-w-[calc(100%-2rem)] -translate-y-[70%] items-center gap-2 rounded-full bg-[#841F3D] px-5 py-3 text-center text-sm font-extrabold text-[#fff9ed] shadow-[inset_0_0_0_2px_#fff0a2,inset_0_0_9px_#ffad3270,0_0_5px_2px_#ffe868,0_0_15px_5px_#ffba20d9,0_0_29px_6px_#ff970075] sm:right-8 sm:text-base"
         : "w-fit rounded-full border border-current/40 px-3 py-1 text-xs font-semibold leading-snug"
       }>
         {featured && <span aria-hidden="true" className="text-gold-light">✦</span>}
