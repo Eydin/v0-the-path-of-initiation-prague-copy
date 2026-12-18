@@ -1,5 +1,4 @@
 import type { Metadata } from "next"
-import Image from "next/image"
 import { getTranslations } from "next-intl/server"
 import {
   ModalityShell,
@@ -17,7 +16,7 @@ import { MedicalDisclaimer, ModalityFaq, type FaqItem } from "@/components/modal
 import { Link } from "@/i18n/navigation"
 import { LinkedText } from "@/components/linked-text"
 import { CalcomPopupLoader } from "@/components/calcom-popup-loader"
-import type { BookingHosts } from "@/components/guide-portrait"
+import { getHostNames, GuidePortrait, type BookingHosts } from "@/components/guide-portrait"
 
 type SessionConfig = {
   /** Root namespace in messages/*.json */
@@ -140,39 +139,6 @@ export async function HealingSessionPage({ locale, config }: { locale: string; c
         )}
       </BookingBlock>
 
-      {/* who will be with you: Diana and Radu (or just Radu), smiling — answers "who is leading me?" */}
-      <Panel>
-        <div className="flex flex-col items-center gap-6 text-center sm:flex-row sm:text-left">
-          <div className="flex shrink-0 -space-x-4">
-            {!raduOnly && (
-              <Image
-                src="/images/diana-smiling-avatar.jpg"
-                alt="Diana Coman"
-                width={112}
-                height={112}
-                className="h-24 w-24 rounded-full border-2 border-primary/50 object-cover sm:h-28 sm:w-28"
-              />
-            )}
-            <Image
-              src="/images/Radu2.jpg"
-              alt="Radu Coman"
-              width={112}
-              height={112}
-              className="h-24 w-24 rounded-full border-2 border-primary/50 object-cover object-[50%_35%] sm:h-28 sm:w-28"
-            />
-          </div>
-          <div>
-            <p className="mb-1 font-serif text-xs uppercase tracking-[0.25em] text-primary">{tShared("hostsEyebrow")}</p>
-            <h2 className="font-serif text-2xl tracking-wide text-foreground">
-              {tShared(raduOnly ? "hostsHeadingRadu" : "hostsHeading")}
-            </h2>
-            <p className="mt-2 leading-relaxed text-muted-foreground">
-              {tShared(raduOnly ? "hostsBodyRadu" : "hostsBody")}
-            </p>
-          </div>
-        </div>
-      </Panel>
-
       <Panel>
         <Lead>{t("introLead")}</Lead>
         <Body>{t("introBody1")}</Body>
@@ -234,6 +200,27 @@ export async function HealingSessionPage({ locale, config }: { locale: string; c
           <BenefitList items={tools} />
         </Panel>
       )}
+
+      <Panel>
+        <div className="flex flex-col items-center gap-6 text-center sm:flex-row sm:text-left">
+          <div className="flex shrink-0 -space-x-4">
+            {getHostNames(config.hosts).map((name) => (
+              <div key={name} className="relative size-24 overflow-hidden rounded-full border-2 border-primary/50 sm:size-28">
+                <GuidePortrait name={name} alt={`${name} Coman`} sizes="(min-width: 640px) 112px, 96px" closeUp />
+              </div>
+            ))}
+          </div>
+          <div>
+            <p className="mb-1 font-serif text-xs uppercase tracking-[0.25em] text-primary">{tShared("hostsEyebrow")}</p>
+            <h2 className="font-serif text-2xl tracking-wide text-foreground">
+              {tShared(raduOnly ? "hostsHeadingRadu" : "hostsHeading")}
+            </h2>
+            <p className="mt-2 leading-relaxed text-muted-foreground">
+              {tShared(raduOnly ? "hostsBodyRadu" : "hostsBody")}
+            </p>
+          </div>
+        </div>
+      </Panel>
 
       {faq.length > 0 ? <ModalityFaq items={faq} /> : <MedicalDisclaimer />}
 

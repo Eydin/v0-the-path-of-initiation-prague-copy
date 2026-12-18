@@ -23,11 +23,14 @@ export function GuidePortrait({ name, alt, sizes, eager = false, closeUp = false
 
 export type BookingHosts = "both" | "radu"
 
-export function HostPortraits({ hosts = "both" }: { hosts?: BookingHosts }) {
-  const names: Guide[] = hosts === "radu" ? ["Radu"] : ["Diana", "Radu"]
+export function getHostNames(hosts: BookingHosts = "both"): Guide[] {
+  return hosts === "radu" ? ["Radu"] : ["Diana", "Radu"]
+}
+
+export function HostPortraits({ hosts }: { hosts?: BookingHosts }) {
   return (
     <div className="flex w-full justify-center gap-5 px-1 text-center">
-      {names.map((name) => (
+      {getHostNames(hosts).map((name) => (
         <figure key={name} className="w-28 min-w-0 sm:w-[146px]">
           <div className="relative aspect-square overflow-hidden rounded-full ring-[3px] ring-background outline outline-offset-[3px] outline-[#dfbc6e]">
             <GuidePortrait name={name} alt="" sizes="(min-width: 640px) 146px, 112px" closeUp />
