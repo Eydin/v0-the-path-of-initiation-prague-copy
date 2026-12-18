@@ -408,7 +408,6 @@
   },
   "SessionOffer": {
     "mostFrequentlyBooked": "Nejčastěji rezervované sezení",
-    "individualOnly": "Pouze při samostatné rezervaci",
     "regular": "Běžná cena",
     "current": "Zvýhodněná cena"
   },

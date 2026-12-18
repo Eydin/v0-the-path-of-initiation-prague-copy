@@ -408,7 +408,6 @@
   },
   "SessionOffer": {
     "mostFrequentlyBooked": "Cea mai rezervată ședință",
-    "individualOnly": "Doar pentru rezervări individuale",
     "regular": "Preț obișnuit",
     "current": "Preț redus"
   },

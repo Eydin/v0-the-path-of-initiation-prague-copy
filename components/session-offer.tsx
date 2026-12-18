@@ -23,7 +23,6 @@ export function SessionOfferPrice({ offer, featured = false }: { offer: SessionO
           {offer.current.toLocaleString("de-DE")} CZK
         </strong>
       </span>
-      <span className="text-sm font-normal leading-snug">{t("individualOnly")}</span>
     </span>
   )
 }

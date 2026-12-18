@@ -408,7 +408,6 @@
   },
   "SessionOffer": {
     "mostFrequentlyBooked": "Am häufigsten gebucht",
-    "individualOnly": "Nur bei Einzelbuchung",
     "regular": "Regulärer Preis",
     "current": "Aktionspreis"
   },
