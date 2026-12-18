@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { getFormatter, getTranslations } from "next-intl/server"
+import { Link } from "@/i18n/navigation"
 import { BRAND } from "@/lib/brand-names"
 import { SCHEDULE, getUpcomingDates, parseLocalDate } from "@/lib/schedule"
 import { ModalityShell, ModalityHero, GuideIntro, Body, WhatsAppButton, EmailButton } from "@/components/modality"
@@ -123,7 +124,12 @@ export default async function Workshops({
       />
 
       <GuideIntro lead={t("introLead")}>
-        <Body>{t("introBody")}</Body>
+        <Body>
+          {t.rich("introBody", {
+            geometry: (text) => <Link href="/sacred-geometry" className="text-primary underline underline-offset-4">{text}</Link>,
+            intuition: (text) => <Link href="/spiritual-intuition" className="text-primary underline underline-offset-4">{text}</Link>,
+          })}
+        </Body>
       </GuideIntro>
 
       {renderGroup(t("workshopsTitle"), t("workshopsBlurb"), workshopCards)}

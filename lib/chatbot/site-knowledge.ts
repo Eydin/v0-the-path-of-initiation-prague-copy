@@ -1577,24 +1577,20 @@ Gudni GED Gudnason
 Hideto REI Nakagome
 Dave THOR Lanyon
 The Lineage of King Salomon | The Path of Initiation Prague
-Over 3,000 years of unbroken lineage. Discover the Modern Mystery School, the King Salomon Lineage, and the three Lineage Holders of the Third Order — Gudni Gudnason, Hideto Nakagome, and Dave Lanyon.
+How the Modern Mystery School describes its lineage and the role of its three lineage holders: Gudni Gudnason, Hideto Nakagome and Dave Lanyon.
 The Modern Mystery School
 The Lineage of King Salomon
-Over 3,000 years of history and lineage. An unbroken chain of teacher to student, affirmed by the holy process of initiation — preserving the keys to true spiritual power since the beginning of time.
-What is Lineage?
-The measure of an authentic Mystery School
-Lineage is a key and important factor in determining the legitimacy, integrity and authority that an authentic Mystery School holds. By definition, lineage means a lineal descent from an ancestor — an ancestry, a pedigree.
-The Modern Mystery School has persisted through time an ancient tradition of sharing knowledge from teacher to student, affirmed by the holy process of initiation. This direct transfer of information has preserved the virtue and honour of the mystery school tradition, which has held the secrets of God, the universe, and the keys to true spiritual power since the beginning of time.
-This wisdom and power is available to all who truly seek it and are willing to honour its sacred nature by walking the Path of Initiation.
+How do the teachings pass from one generation to the next, and who carries them today?
+What is a living lineage?
+In a living lineage, you learn a practice from a teacher who received it in the same way.
+The Modern Mystery School traces this tradition of teaching and initiation back to King Salomon.
 As above,
 so below
 Hermes Trismegistus
 Hermes Trismegistus · Floor of Siena Cathedral, c. 1488
-Over 3,000 Years
 The King Salomon Lineage
-The lineage of the Modern Mystery School dates back to the time of King Salomon and therefore carries over 3,000 years of history and lineage. While the mystery school tradition is far older, the lineage of the MMS and its teachings can be verified and traced directly to the teachings of King Salomon himself.
-The mystery school tradition itself is older still, its wisdom always passed by word of mouth from teacher to student. Initiation, combined with this unbroken lineage, empowers the Adept to engage in the Great Work: creating a better world and living in accordance with their true potential and life purpose.
-The great masters have all walked upon the Path of Initiation in the mystery school tradition — the very path that led them to fulfill their promise to God while here on this earth.
+According to the Modern Mystery School , teachers in this lineage have passed on their teachings by word of mouth for over 3,000 years.
+In this tradition, initiation marks the beginning of what the school calls the Great Work: living in accordance with your purpose and helping to create a better world.
 The Third Order
 The Three Lineage Holders
 All lineages have main key holders — individuals who hold and anchor the lineage on the planet, with the authority to keep the door of the Mystery School open to those who seek the Light. In this lineage they are titled the Third Order, and in union they maintain the purity of the lineage and its teachings. The Third Order was initiated in 2017.
@@ -1659,8 +1655,8 @@ Learn & Practise
 Classes & Workshops
 Group classes and programs in the lineage
 Hands-on teaching of the mystery school's practices — all classes and workshops are taught in English
-Learn the practices of the lineage, step by step
-Choose a workshop to learn one practice in depth, or a program for a deeper, longer path. Below you will find the price and the next date for each — and a full page with everything you need to know.
+Which workshop should I start with?
+To create a sacred space at home, start with Sacred Geometry I . To explore how you sense a situation, try Spiritual Intuition . Both workshops are taught in English and welcome beginners.
 Focused classes, each dedicated to one practice.
 Programs & Initiations
 Deeper paths of the Modern Mystery School.
@@ -2999,8 +2995,8 @@ Learn & Practise
 Classes & Workshops
 Group classes and programs in the lineage
 Hands-on teaching of the mystery school's practices — all classes and workshops are taught in English
-Learn the practices of the lineage, step by step
-Choose a workshop to learn one practice in depth, or a program for a deeper, longer path. Below you will find the price and the next date for each — and a full page with everything you need to know.
+Which workshop should I start with?
+To create a sacred space at home, start with Sacred Geometry I . To explore how you sense a situation, try Spiritual Intuition . Both workshops are taught in English and welcome beginners.
 Focused classes, each dedicated to one practice.
 Programs & Initiations
 Deeper paths of the Modern Mystery School.
