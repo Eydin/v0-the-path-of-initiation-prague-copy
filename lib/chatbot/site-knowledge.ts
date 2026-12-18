@@ -1582,7 +1582,9 @@ The Modern Mystery School
 The Lineage of King Salomon
 How do the teachings pass from one generation to the next, and who carries them today?
 What is a living lineage?
-In a living lineage, you learn a practice from a teacher who received it in the same way.
+In a living lineage, knowledge passes directly from teacher to student. Alongside spiritual practices, you learn about life, the universe, God and what it means to be human.
+Your teacher helps you understand what you learn and apply it in everyday life, from the decisions you make to the way you relate to others.
+Before anyone can teach a subject, they must spend many years applying what they’ve learned in their own life. Only when they fully understand it through experience do they receive permission to pass it on.
 The Modern Mystery School traces this tradition of teaching and initiation back to King Salomon.
 As above,
 so below
@@ -1593,7 +1595,7 @@ According to the Modern Mystery School , teachers in this lineage have passed on
 In this tradition, initiation marks the beginning of what the school calls the Great Work: living in accordance with your purpose and helping to create a better world.
 The Third Order
 The Three Lineage Holders
-All lineages have main key holders — individuals who hold and anchor the lineage on the planet, with the authority to keep the door of the Mystery School open to those who seek the Light. In this lineage they are titled the Third Order, and in union they maintain the purity of the lineage and its teachings. The Third Order was initiated in 2017.
+All lineages have main key holders — individuals who hold and anchor the lineage on the planet, with the authority to keep the door of the Mystery School open to those who seek the Light. In this lineage they are titled the Third Order, and in union they maintain the purity of the lineage and its teachings. The Third Order was formed in 2017.
 Today, these three lineage holders carry the great responsibility of maintaining the purity of the teachings — working in collaboration with the Council of Twelve women and the wider leadership, stewarding the lineage of King Salomon into the modern age.
 Sovereign Ipsissimus & Hierophant
 Founder of the Modern Mystery School
