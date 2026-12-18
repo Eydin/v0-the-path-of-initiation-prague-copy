@@ -409,8 +409,9 @@
   },
   "LifeActivation": {
     "heroEyebrow": "Modern Mystery School · Linie von König Salomon",
-    "heroSubtitle": "Aktiviere die angeborenen Gaben, die in deiner DNA ruhen",
-    "heroTagline": "Erwecke deinen göttlichen Bauplan, löse Muster, die du über deine Familienlinie geerbt hast, und tritt in dein höchstes Potenzial ein",
+    "heroSubtitle": "Wecke die Gaben, mit denen du geboren bist",
+    "heroTagline": "Was, wenn einige deiner größten Talente, Stärken und Fähigkeiten noch darauf warten, von dir entdeckt zu werden?",
+    "heroDescription": "Life Activation ist eine uralte spirituelle Heilsitzung aus der Linie von King Salomon. Sie soll dein angeborenes Potenzial wecken, deine Verbindung zu deinem Höheren Selbst stärken und dir helfen, überlieferte familiäre Muster zu überwinden, die dich vielleicht zurückhalten.",
     "proceduresHeading": "Deine Sitzung im Detail",
     "proceduresLead": "Zusätzlich zur eigentlichen Aktivierung umfasst die Sitzung ergänzende Verfahren, die den Körper im Einklang mit den neu aktivierten Informationen aus der DNA ausgleichen und stimulieren sollen.",
     "procedures": [
@@ -452,9 +453,11 @@
     "exploreBody2": "In der Modern Mystery School dient diese Aktivierung als Tor zur spirituellen Evolution und zur Entdeckung des wahren Selbst auf zutiefst transformierende Weise. Du kannst diese Reise mit den Kursen und der Initiation fortsetzen, die die Mystery School anbietet.",
     "certTitle": "{brand} – DNA-Aktivierung",
     "certBody": "Dies ist eine bahnbrechende Methode für <i>innere Verwandlung und die Entfaltung deines persönlichen Potenzials</i>. Sie verbindet uraltes Wissen mit modernen Energien, um dir beim Wachsen und Weiterentwickeln zu helfen. Diese Technik wird von der <mms>Modern Mystery School</mms> durch zertifizierte Life-Activation-Praktizierende angeboten. Sie dient als <bold>Tor zu höherem Bewusstsein und spiritueller Erweiterung.</bold>",
-    "bookingTitle": "Begegne deiner authentischen Kraft und deinem höheren Selbst!",
+    "bookingTitle": "Entdecke mehr darüber, wer du wirklich bist",
     "duration": "2 Stunden",
-    "bookingNote": "Einzelsitzung, persönlich in Prag (Vršovice). Wähle einen Termin und bezahle sicher online — deine Buchung wird sofort per E-Mail bestätigt.",
+    "bookingLocation": "Einzelsitzung vor Ort in Prag (Vršovice)",
+    "bookingSession": "In deiner Einzelsitzung arbeiten wir mit deinem Energiefeld, bringen deine Chakren ins Gleichgewicht und führen die Life Activation durch. Zum Abschluss erhältst du ein persönliches Reading, das dir Einblicke in unbewusste Muster und Orientierung für deine nächsten Schritte gibt.",
+    "bookingNote": "Deine Erfahrung endet nicht mit der Sitzung. In den folgenden ein bis drei Monaten bleiben wir mit dir in Kontakt und unterstützen dich dabei, die Veränderungen in deinen Alltag zu integrieren.",
     "inquiry": "Hallo, ich möchte gerne mehr über die {brand} erfahren.",
     "awakenHeading": "Erwecke mehr von dem, wer du wirklich bist",
     "awakenAlt": "Ein leuchtender DNA-Strang mit Punkten aus goldenem Licht",
@@ -686,7 +689,7 @@
   "FullSpiritActivation": {
     "heroEyebrow": "Modern Mystery School · Linie von König Salomon",
     "heroSubtitle": "Erwecke und verankere Seele und Geist im Körper",
-    "heroTagline": "Öffne deine Seele für Wunder",
+    "heroTagline": "Die Full Spirit Activation folgt auf die Life Activation. Wähle einen Termin frühestens sechs Wochen und spätestens drei Monate nach deiner Life Activation. Wenn sie länger zurückliegt, melde dich bitte zuerst bei uns.",
     "introLead": "{brand} — nach der Life Activation empfangen",
     "introBody1": "Unter dem Schleier unserer physischen Existenz liegt eine weite und komplexe Welt des Bewusstseins, die, einmal erweckt und aktiviert, die Art und Weise, wie wir Realität wahrnehmen und erleben, radikal verändern kann. Full Spirit Activation ist ein kraftvoller Prozess, der Licht und Klarheit in unser gesamtes Sein bringt, uns tieferen Ebenen des Bewusstseins öffnet und uns wieder mit unserem göttlichen Wesen verbindet.",
     "introBody2": "Während die Life Activation dich mit deinem ursprünglichen Bauplan und deinem Höheren Selbst verbindet, wirkt die Full Spirit Activation als Portal zu deinem wahren Wesen — sie erweckt und verankert Seele und Geist im physischen Körper und schafft eine kraftvolle Brücke zwischen dem Göttlichen und der menschlichen Erfahrung.",
@@ -712,7 +715,7 @@
       { "label": "Erweckung des Baums des Lebens:", "text": "Ausrichtung auf die lebendige Landkarte der Schöpfung in dir." },
       { "label": "Purificato & Crystalis:", "text": "Ein Set spagyrischer Energiesprays, in deiner Sitzung enthalten, zur Unterstützung des Prozesses und einer sanften Entgiftung." }
     ],
-    "proceduresClosing": "Nach einer so intensiven Sitzung wird empfohlen, sich Zeit zu nehmen, um die Transformationen vollständig zu integrieren. Um die Vorteile zu maximieren, absolviere zuerst die Life Activation — mindestens sechs Wochen und höchstens drei Monate vorher.",
+    "proceduresClosing": "Nimm dir nach der Sitzung Zeit, das Erlebte in deinen Alltag zu integrieren.",
     "bookingTitle": "Entdecke dein Potenzial, ein göttliches Wesen zu sein",
     "duration": "2 Stunden",
     "inPerson": "Persönlich · Prag",
@@ -2047,9 +2050,8 @@
     "heroTitle": "Entfernung negativer Energie",
     "heroSubtitle": "Wenn die Negativität anderer auf dir lastet",
     "heroTagline": "Eine Reinigung, die dir hilft, dich wieder leicht, klar und wie du selbst zu fühlen",
-    "introLead": "Hast du dich je schwer gefühlt, nachdem du mit jemandem zusammen warst, ohne zu wissen warum?",
-    "introBody1": "Worte und Gedanken tragen Energie. Wenn dich jemand beneidet, dir etwas nachträgt oder dir Schlechtes wünscht, auch wenn er es nie laut sagt, kannst du es spüren. Es kann wie eine graue Wolke auf dir liegen: Deine Gedanken werden neblig, die Dinge fließen nicht mehr, du schläfst schlecht und beginnst, an dir zu zweifeln.",
-    "introBody2": "In dieser Sitzung reinigen wir diese negativen Gedanken, Worte und Absichten aus deiner Energie, ob sie von einer Person kamen oder sich über die Jahre still angesammelt haben. Die meisten gehen leichter, klarer und wieder mehr sie selbst nach Hause.",
+    "introLead": "Manchmal beschäftigt dich eine schwierige Begegnung noch lange, nachdem sie vorüber ist.",
+    "introBody1": "Wir sprechen darüber, was dich belastet, und führen dich anschließend durch ein Reinigungsritual.",
     "signsHeading": "Anzeichen, dass du sie brauchen könntest",
     "signs": [
       "In der Nähe bestimmter Menschen oder an belebten Orten fühlst du dich ausgelaugt",
@@ -2144,8 +2146,8 @@
   "EnsoficReiki": {
     "heroEyebrow": "Energieheilung",
     "heroTitle": "Ensofic Reiki",
-    "heroSubtitle": "Der höchste, hellste Strahl der Schöpfung",
-    "heroTagline": "Ensofic Reiki für deinen Körper und dein Nervensystem",
+    "heroSubtitle": "Ensofic Reiki arbeitet mit dem Ensofischen Strahl, der in der Tradition der Mysterienschule als der erste Strahl der Schöpfung beschrieben wird.",
+    "heroTagline": "Die Sitzung soll Spannungen lösen, das Gleichgewicht wiederherstellen und tiefgreifende Heilung unterstützen.",
     "introLead": "Der erste Strahl der Schöpfung: rein, klar und direkt",
     "introBody1": "Der Ensofische Strahl ist der höchste, hellste und kraftvollste Strahl der Energie, der erste Strahl der Schöpfung. Er trägt Reinheit, Klarheit und gebündelte Konzentration in sich und geht deshalb direkt zum Kern.",
     "introBody2": "Ensofic Reiki ist eine Heilsitzung durch Handauflegen, die Schmerzen lindern und die eigene Fähigkeit deines Körpers zur Erholung unterstützen kann. Sie ist eine gute Wahl, wenn du dich von einer Verletzung, einer Krankheit oder einer Operation erholst, wenn du mit immer wiederkehrenden Schmerzen lebst oder wenn dein Körper erschöpft ist und sich nur langsam erholt. Viele gehen nach der Sitzung leichter und ruhiger nach Hause, mit weniger Schmerzen und besserem Schlaf. Du kannst vor Ort in Prag kommen oder die Sitzung aus der Ferne empfangen, wo immer du auf der Welt bist.",
@@ -2185,7 +2187,7 @@
       }
     ],
     "duration": "90 Minuten",
-    "bookingNote": "Wähle unten vor Ort in Prag (Vršovice) oder aus der Ferne, such dir einen Termin aus und bezahle sicher online — deine Buchung wird sofort per E-Mail bestätigt.",
+    "bookingNote": "Du kannst die Sitzung vor Ort in Prag oder aus der Ferne empfangen, wo immer du auf der Welt bist.",
     "inquiry": "Hallo, ich interessiere mich für Ensofic Reiki.",
     "relatedHeading": "Bereit, tiefer zu gehen?",
     "relatedBody": "Die Fortgeschrittene Ensofische Strahlenheilung ist eine Serie von drei Sitzungen vor Ort in Prag, die mit Körper, Seele und Geist zugleich arbeitet, für eine tiefere und dauerhafte Veränderung.",
@@ -2193,8 +2195,8 @@
     "protocolHeading": "Was in der Sitzung geschieht",
     "protocol": [
       {
-        "label": "Wir beginnen mit einem Gespräch:",
-        "text": "Du erzählst uns, was dich zu uns führt, und von Verletzungen, Operationen oder gesundheitlichen Beschwerden, besonders von allem, was dir das Liegen oder Sitzen unangenehm macht."
+        "label": "Damit du dich wohlfühlst:",
+        "text": "Sag uns bitte Bescheid, wenn du Verletzungen, Operationen oder gesundheitliche Beschwerden hattest, besonders wenn dir das Sitzen oder Liegen unangenehm ist. So können wir die Sitzung anpassen."
       },
       {
         "label": "Die Heilung:",
@@ -2894,7 +2896,7 @@
     "heroEyebrow": "Lesung",
     "heroTitle": "Chronos-Lesung",
     "heroSubtitle": "Führung von Chronos zu den Gaben, mit denen du geboren wurdest",
-    "heroTagline": "Erkenne deine natürlichen Stärken und lerne, mit den Bereichen umzugehen, in denen das Leben mehr von dir verlangt",
+    "heroTagline": "Für alle, die bereits eine Life Activation erhalten haben. In der 90-minütigen Chronos-Lesung erkundet Radu mit dir deine natürlichen Stärken und wie du sie in einer Situation einsetzen kannst, die dich gerade beschäftigt.",
     "introLead": "Jeder kommt mit Gaben auf die Welt, und mit ein paar Bereichen, die uns etwas mehr abverlangen.",
     "introBody1": "In einer Chronos-Lesung empfängt der Praktizierende Führung von Chronos, dem Hüter der Zeit, über dich. Die Lesung bringt Klarheit über die Eigenschaften und Talente, mit denen du geboren wurdest, und Rat, wie du sie in deinem Leben besser nutzen kannst.",
     "introBody2": "Sie betrachtet auch die Lebensbereiche, in denen du mit einem Nachteil gestartet bist, und gibt Rat, wie du das ausgleichen kannst. Es geht nicht darum, dich in eine Schublade zu stecken, sondern dir ein klareres Bild von dir selbst zu geben, damit du auf deinen Stärken aufbauen und dort wachsen kannst, wo es am meisten zählt.",
@@ -2945,7 +2947,7 @@
     "relatedHeading": "Beginne mit der Life Activation",
     "relatedBody": "Die Life Activation bereitet deine Energie auf die Chronos-Lesung vor und ist für sich allein schon ein kraftvoller erster Schritt.",
     "relatedCta": "Die Life Activation entdecken",
-    "bookingTitle": "Empfange deine Lesung",
+    "bookingTitle": "Eine Life Activation ist Voraussetzung für die Lesung",
     "duration": "90 Minuten",
     "inquiry": "Hallo, ich interessiere mich für eine Chronos-Lesung.",
     "bookingNote": "Einzelsitzung, persönlich in Prag (Vršovice). Wähle einen Termin und bezahle sicher online — deine Buchung wird sofort per E-Mail bestätigt."
@@ -4149,7 +4151,7 @@
     "fullSpirit": {
       "duration": "2 Stunden, persönlich",
       "price": "8.500 CZK",
-      "text": "Der nächste Schritt nach der Life Activation. Erweckt und verankert deine Seele und deinen Geist in deinem Körper."
+      "text": "Hast du schon eine Life Activation erhalten? Wähle für deine Full Spirit Activation einen Termin sechs Wochen bis drei Monate danach. Wenn es länger her ist, sprich vor der Buchung mit uns."
     },
     "packageHeading": "Hast du ein Paket gewählt?",
     "packageBody": "Schreib uns, welches Paket du gewählt hast. Wir planen deine Sitzungen und Kurse gemeinsam mit dir.",

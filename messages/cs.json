@@ -409,8 +409,9 @@
   },
   "LifeActivation": {
     "heroEyebrow": "Modern Mystery School · Linie krále Šalomouna",
-    "heroSubtitle": "Aktivujte vrozené dary, které přebývají ve vaší DNA",
-    "heroTagline": "Probuďte svůj božský plán, uvolněte vzorce zděděné po rodové linii a vykročte ke svému nejvyššímu potenciálu",
+    "heroSubtitle": "Probuďte dary, se kterými jste se narodili",
+    "heroTagline": "Co když některé z vašich největších talentů, silných stránek a schopností teprve čekají na objevení?",
+    "heroDescription": "Life Activation je starobylé sezení duchovního léčení z linie King Salomon. Jeho cílem je probudit váš vrozený potenciál, posílit spojení s vaším vyšším já a pomoci vám překonat zděděné vzorce, které vás možná brzdí.",
     "proceduresHeading": "Vaše sezení podrobněji",
     "proceduresLead": "Kromě samotné aktivace zahrnuje sezení doplňkové procedury navržené k vyvážení a stimulaci těla v souladu s nově aktivovanými informacemi z DNA.",
     "procedures": [
@@ -452,9 +453,11 @@
     "exploreBody2": "V Modern Mystery School slouží tato aktivace jako brána k duchovní evoluci a objevení pravého Já hluboce transformačním způsobem. V této cestě můžete pokračovat prostřednictvím kurzů a iniciace, které Mystery School nabízí.",
     "certTitle": "{brand} – Aktivace DNA",
     "certBody": "Toto je průlomová metoda pro <i>vnitřní proměnu a odemknutí vašeho osobního potenciálu</i>. Kombinuje starobylou moudrost s moderními energiemi, aby vám pomohla růst a vyvíjet se. Tuto techniku nabízí <mms>Modern Mystery School</mms> prostřednictvím certifikovaných praktiků Life Activation. Slouží jako <bold>brána k vyššímu vědomí a duchovní expanzi.</bold>",
-    "bookingTitle": "Poznejte svou autentickou sílu a vyšší já!",
+    "bookingTitle": "Poznejte lépe, kým skutečně jste",
     "duration": "2 hodiny",
-    "bookingNote": "Individuálně, osobně v Praze (Vršovice). Vyberte si termín a zaplaťte bezpečně online — vaše rezervace je okamžitě potvrzena e-mailem.",
+    "bookingLocation": "Individuálně, osobně v Praze (Vršovice)",
+    "bookingSession": "Během individuálního sezení pracujeme s vaším energetickým polem, harmonizujeme vaše čakry a provádíme Life Activation. Na závěr vám při osobním čtení nabídneme vhled do vašich podvědomých vzorců a doporučení pro další kroky.",
+    "bookingNote": "Sezením vaše zkušenost nekončí. Během následujícího jednoho až tří měsíců s vámi zůstáváme v kontaktu a pomáháme vám začlenit změny do každodenního života.",
     "inquiry": "Ahoj, rád(a) bych se dozvěděl(a) více o {brand}.",
     "awakenHeading": "Probuďte více z toho, kým skutečně jste",
     "awakenAlt": "Zářící vlákno DNA rozsvícené body zlatého světla",
@@ -686,7 +689,7 @@
   "FullSpiritActivation": {
     "heroEyebrow": "Modern Mystery School · Linie krále Šalomouna",
     "heroSubtitle": "Probuďte a ukotvěte duši a ducha v těle",
-    "heroTagline": "Otevřete svou duši zázrakům",
+    "heroTagline": "Full Spirit Activation navazuje na Life Activation. Zvolte si termín nejdříve šest týdnů a nejpozději tři měsíce po Life Activation. Pokud už uplynula delší doba, nejprve se nám ozvěte.",
     "introLead": "{brand} — přijímá se po Life Activation",
     "introBody1": "Pod závojem naší fyzické existence leží rozsáhlý a komplexní svět vědomí, který, jakmile je probuzen a aktivován, může radikálně proměnit způsob, jakým vnímáme a prožíváme realitu. Full Spirit Activation je silný proces, který přináší světlo a jasnost do celé naší bytosti, otevírá nás hlubším úrovním uvědomění a znovu nás spojuje s naší božskou podstatou.",
     "introBody2": "Zatímco Life Activation vás spojuje s vaším původním plánem a Vyšším Já, Full Spirit Activation funguje jako portál k vaší pravé podstatě — probouzí a ukotvuje duši a ducha do fyzického těla a vytváří mocný most mezi božským a lidským prožitkem.",
@@ -712,7 +715,7 @@
       { "label": "Probuzení stromu života:", "text": "Sladění s živou mapou stvoření uvnitř vás." },
       { "label": "Purificato & Crystalis:", "text": "Sada spagyrických energetických sprejů, která je součástí vašeho sezení, na podporu procesu a jemné detoxikace." }
     ],
-    "proceduresClosing": "Po tak intenzivním sezení se doporučuje dopřát si čas na plnou integraci proměn. Pro maximalizaci přínosů nejprve absolvujte Life Activation — nejméně šest týdnů a nejvýše tři měsíce předem.",
+    "proceduresClosing": "Po sezení si dopřejte čas, abyste mohli svou zkušenost začlenit do každodenního života.",
     "bookingTitle": "Objevte svůj potenciál být božskou bytostí",
     "duration": "2 hodiny",
     "inPerson": "Osobně · Praha",
@@ -2047,9 +2050,8 @@
     "heroTitle": "Odstranění negativní energie",
     "heroSubtitle": "Když na vás doléhá negativita druhých",
     "heroTagline": "Očista, která vám pomůže znovu se cítit lehce, jasně a sami sebou",
-    "introLead": "Cítili jste se někdy těžce po setkání s někým, aniž byste věděli proč?",
-    "introBody1": "Slova a myšlenky nesou energii. Když vám někdo závidí, zazlívá vám něco nebo vám přeje zlé, i když to nikdy neřekne nahlas, můžete to cítit. Může to na vás ležet jako šedý mrak: myšlenky se zamlží, věci přestanou plynout, špatně spíte a začnete o sobě pochybovat.",
-    "introBody2": "V tomto sezení tyto negativní myšlenky, slova a záměry z vaší energie vyčistíme, ať přišly od jednoho člověka, nebo se tiše nahromadily za léta. Většina lidí odchází lehčí, jasnější a znovu víc sama sebou.",
+    "introLead": "Někdy v nás náročné setkání doznívá ještě dlouho poté, co skončilo.",
+    "introBody1": "Promluvíme si o tom, co vás tíží, a pak vás provedeme očistným rituálem.",
     "signsHeading": "Známky, že to můžete potřebovat",
     "signs": [
       "V blízkosti určitých lidí nebo na rušných místech se cítíte vyčerpaní",
@@ -2144,8 +2146,8 @@
   "EnsoficReiki": {
     "heroEyebrow": "Energetické léčení",
     "heroTitle": "Ensofic Reiki",
-    "heroSubtitle": "Nejvyšší a nejjasnější paprsek stvoření",
-    "heroTagline": "Ensofic Reiki pro vaše tělo a nervový systém",
+    "heroSubtitle": "Ensofic Reiki pracuje s paprskem Ensof, který tradice školy mystérií popisuje jako první paprsek stvoření.",
+    "heroTagline": "Cílem sezení je uvolnit napětí, obnovit rovnováhu a podpořit hluboké léčení.",
     "introLead": "První paprsek stvoření: čistý, jasný a přímý",
     "introBody1": "Paprsek Ensof je nejvyšší, nejjasnější a nejmocnější paprsek energie, první paprsek stvoření. Nese čistotu, jasnost a soustředěnou koncentraci, a proto jde přímo k jádru.",
     "introBody2": "Ensofic Reiki je léčebné sezení vkládáním rukou, které může přinést úlevu od bolesti a podpořit vlastní schopnost vašeho těla zotavit se. Je vhodné, pokud se zotavujete ze zranění, nemoci nebo operace, pokud vás trápí bolest, která se stále vrací, nebo pokud je vaše tělo vyčerpané a pomalu se zotavuje. Mnoho lidí odchází ze sezení lehčích a klidnějších, s menší bolestí a lepším spánkem. Můžete přijít osobně v Praze nebo sezení přijmout na dálku, ať jste kdekoli na světě.",
@@ -2185,7 +2187,7 @@
       }
     ],
     "duration": "90 minut",
-    "bookingNote": "Vyberte si osobně v Praze (Vršovice) nebo na dálku níže, zvolte termín a zaplaťte bezpečně online — vaše rezervace je okamžitě potvrzena e-mailem.",
+    "bookingNote": "Sezení můžete absolvovat osobně v Praze nebo na dálku, ať jste kdekoli na světě.",
     "inquiry": "Ahoj, mám zájem o Ensofic Reiki.",
     "relatedHeading": "Chcete jít hlouběji?",
     "relatedBody": "Pokročilé léčení paprskem Ensof je série tří sezení osobně v Praze, která pracuje s tělem, duší i duchem zároveň pro hlubší a trvalou změnu.",
@@ -2193,8 +2195,8 @@
     "protocolHeading": "Co se během sezení děje",
     "protocol": [
       {
-        "label": "Začneme rozhovorem:",
-        "text": "Řekněte nám, co vás přivádí, a také o všech zraněních, operacích nebo zdravotních obtížích, zejména o všem, kvůli čemu je pro vás ležení nebo sezení nepohodlné."
+        "label": "Vaše pohodlí:",
+        "text": "Řekněte nám o případných zraněních, operacích nebo zdravotních obtížích, zvláště pokud je vám nepříjemné sedět či ležet. Sezení vám tak můžeme přizpůsobit."
       },
       {
         "label": "Léčení:",
@@ -2894,7 +2896,7 @@
     "heroEyebrow": "Čtení",
     "heroTitle": "Čtení Chronos",
     "heroSubtitle": "Vedení od Chronose o darech, se kterými jste se narodili",
-    "heroTagline": "Poznejte své přirozené silné stránky a naučte se pracovat s oblastmi, kde od vás život žádá víc",
+    "heroTagline": "Pro ty, kteří už absolvovali Life Activation. Během 90minutového čtení Chronos s vámi Radu prozkoumá vaše přirozené silné stránky a možnosti, jak je využít v situaci, kterou právě řešíte.",
     "introLead": "Každý přichází na svět s dary a s několika oblastmi, které od nás žádají o něco víc.",
     "introBody1": "Při čtení Chronos přijímá praktik o vás vedení od Chronose, strážce času. Čtení přináší jasnost ohledně vlastností a talentů, se kterými jste se narodili, a rady, jak je ve svém životě lépe využít.",
     "introBody2": "Zaměřuje se také na oblasti života, ve kterých jste začínali s nevýhodou, a dává rady, jak je napravit. Cílem není vás škatulkovat, ale dát vám jasnější obraz o sobě samých, abyste mohli stavět na svých silných stránkách a růst tam, kde na tom nejvíc záleží.",
@@ -2945,7 +2947,7 @@
     "relatedHeading": "Začněte s Life Activation",
     "relatedBody": "Life Activation připraví vaši energii na čtení Chronos a sama o sobě je silným prvním krokem.",
     "relatedCta": "Prozkoumat Life Activation",
-    "bookingTitle": "Přijměte své čtení",
+    "bookingTitle": "Před čtením je třeba absolvovat Life Activation",
     "duration": "90 minut",
     "inquiry": "Dobrý den, mám zájem o čtení Chronos.",
     "bookingNote": "Individuálně, osobně v Praze (Vršovice). Vyberte si termín a zaplaťte bezpečně online — vaše rezervace je okamžitě potvrzena e-mailem."
@@ -4149,7 +4151,7 @@
     "fullSpirit": {
       "duration": "2 hodiny, osobně",
       "price": "8.500 CZK",
-      "text": "Další krok po Life Activation. Probouzí a ukotvuje vaši duši a ducha ve vašem těle."
+      "text": "Máte už za sebou Life Activation? Zvolte si termín Full Spirit Activation šest týdnů až tři měsíce po Life Activation. Pokud uplynula delší doba, ozvěte se nám před rezervací."
     },
     "packageHeading": "Vybrali jste si balíček?",
     "packageBody": "Napište nám, který balíček jste si vybrali. Vaše sezení a kurzy naplánujeme společně s vámi.",

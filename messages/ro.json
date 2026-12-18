@@ -409,8 +409,9 @@
   },
   "LifeActivation": {
     "heroEyebrow": "Modern Mystery School · Linia regelui Solomon",
-    "heroSubtitle": "Activează darurile înnăscute care rezidă în ADN-ul tău",
-    "heroTagline": "Trezește-ți planul divin, eliberează tiparele moștenite prin linia familiei tale și pășește spre potențialul tău cel mai înalt",
+    "heroSubtitle": "Trezește darurile cu care te-ai născut",
+    "heroTagline": "Ce-ar fi dacă unele dintre cele mai mari talente, puncte forte și abilități ale tale încă ar aștepta să le descoperi?",
+    "heroDescription": "Life Activation este o străveche ședință de vindecare spirituală din linia lui King Salomon, menită să îți trezească potențialul înnăscut, să îți întărească legătura cu Sinele tău Superior și să te ajute să depășești tiparele moștenite care te pot ține pe loc.",
     "proceduresHeading": "Sesiunea ta, mai în detaliu",
     "proceduresLead": "Pe lângă activarea în sine, ședința include proceduri suplimentare concepute pentru a echilibra și stimula corpul în armonie cu informațiile nou activate din ADN.",
     "procedures": [
@@ -452,9 +453,11 @@
     "exploreBody2": "La Modern Mystery School, această activare servește drept poartă către evoluția spirituală și descoperirea adevăratului Sine într-un mod profund transformator. Poți continua această călătorie prin cursurile și inițierea oferite de Mystery School.",
     "certTitle": "{brand} – Activarea ADN-ului",
     "certBody": "Aceasta este o metodă revoluționară pentru <i>transformarea interioară și deblocarea potențialului tău personal</i>. Combină înțelepciunea străveche cu energii moderne pentru a te ajuta să crești și să evoluezi. Această tehnică este oferită de <mms>Modern Mystery School</mms> prin Practicieni Certificați de Life Activation. Servește drept <bold>poartă către o conștiință superioară și expansiune spirituală.</bold>",
-    "bookingTitle": "Întâlnește-ți puterea autentică și sinele superior!",
+    "bookingTitle": "Descoperă mai mult din cine ești cu adevărat",
     "duration": "2 ore",
-    "bookingNote": "Individual, în persoană la Praga (Vršovice). Alege o oră și plătește în siguranță online — programarea ta este confirmată imediat prin e-mail.",
+    "bookingLocation": "Ședință individuală, în persoană la Praga (Vršovice)",
+    "bookingSession": "În cadrul ședinței individuale lucrăm cu câmpul tău energetic, îți echilibrăm chakrele și realizăm Life Activation. Încheiem cu o citire personală, care îți oferă o perspectivă asupra tiparelor tale subconștiente și îndrumare pentru următorii pași.",
+    "bookingNote": "Experiența ta continuă și după ședință. Rămânem în legătură timp de una până la trei luni pentru a te sprijini să integrezi schimbările în viața de zi cu zi.",
     "inquiry": "Bună, aș dori să aflu mai multe despre {brand}.",
     "awakenHeading": "Trezește mai mult din cine ești cu adevărat",
     "awakenAlt": "O spirală de ADN strălucitoare, luminată de puncte de lumină aurie",
@@ -686,7 +689,7 @@
   "FullSpiritActivation": {
     "heroEyebrow": "Modern Mystery School · Linia regelui Solomon",
     "heroSubtitle": "Trezește și ancorează sufletul și spiritul în corp",
-    "heroTagline": "Deschide-ți sufletul spre miracole",
+    "heroTagline": "Full Spirit Activation urmează după Life Activation. Alege o dată la cel puțin șase săptămâni și cel mult trei luni după ședința de Life Activation. Dacă a trecut mai mult timp, contactează-ne înainte de programare.",
     "introLead": "{brand} — primită după Life Activation",
     "introBody1": "Sub vălul existenței noastre fizice se află o lume vastă și complexă a conștiinței care, odată trezită și activată, poate transforma radical modul în care percepem și trăim realitatea. Full Spirit Activation este un proces puternic care aduce lumină și claritate întregii noastre ființe, deschizându-ne către niveluri mai profunde de conștientizare și reconectându-ne cu esența noastră divină.",
     "introBody2": "În timp ce Life Activation te conectează la planul tău original și la Sinele Superior, Full Spirit Activation acționează ca un portal către adevărata ta esență — trezind și ancorând sufletul și spiritul în corpul fizic, creând o punte puternică între experiența divină și cea umană.",
@@ -712,7 +715,7 @@
       { "label": "Trezirea Arborelui Vieții:", "text": "Alinierea ta cu harta vie a creației dinăuntru." },
       { "label": "Purificato & Crystalis:", "text": "Un set de spray-uri energetice spagirice, incluse în ședința ta, pentru a susține procesul și o detoxifiere blândă." }
     ],
-    "proceduresClosing": "După o ședință atât de intensă, este recomandat să îți acorzi timp pentru a integra complet transformările. Pentru a maximiza beneficiile, finalizează mai întâi Life Activation — cu cel puțin șase săptămâni și cel mult trei luni înainte.",
+    "proceduresClosing": "După ședință, acordă-ți timp să integrezi experiența în viața de zi cu zi.",
     "bookingTitle": "Descoperă-ți potențialul de a fi o ființă divină",
     "duration": "2 ore",
     "inPerson": "În persoană · Praga",
@@ -2047,9 +2050,8 @@
     "heroTitle": "Eliminarea energiei negative",
     "heroSubtitle": "Când negativitatea celorlalți te apasă",
     "heroTagline": "O curățare după care te simți din nou ușor(ă), limpede și cu adevărat tu",
-    "introLead": "Te-ai simțit vreodată greu după ce ai stat cu cineva, fără să știi de ce?",
-    "introBody1": "Cuvintele și gândurile poartă energie. Când cineva te invidiază, îți poartă pică sau îți dorește răul, chiar dacă nu o spune niciodată cu voce tare, poți simți asta. Poate sta pe tine ca un nor cenușiu: gândurile ți se încețoșează, lucrurile nu mai curg, dormi prost și începi să te îndoiești de tine.",
-    "introBody2": "În această ședință curățăm aceste gânduri, cuvinte și intenții negative din energia ta, fie că au venit de la o singură persoană, fie că s-au adunat în tăcere de-a lungul anilor. Cei mai mulți oameni pleacă mai ușori, mai limpezi și din nou mai aproape de ei înșiși.",
+    "introLead": "Uneori, o întâlnire dificilă te preocupă mult timp după ce s-a încheiat.",
+    "introBody1": "Vorbim despre ce te apasă, apoi te ghidăm printr-un ritual de curățare energetică.",
     "signsHeading": "Semne că ai putea avea nevoie de ea",
     "signs": [
       "Te simți secătuit(ă) lângă anumite persoane sau în locuri aglomerate",
@@ -2144,8 +2146,8 @@
   "EnsoficReiki": {
     "heroEyebrow": "Vindecare energetică",
     "heroTitle": "Ensofic Reiki",
-    "heroSubtitle": "Cea mai înaltă și mai luminoasă rază a creației",
-    "heroTagline": "Ensofic Reiki pentru corpul și sistemul tău nervos",
+    "heroSubtitle": "Ensofic Reiki lucrează cu Raza Ensofică, descrisă în tradiția școlii de mistere drept prima rază a creației.",
+    "heroTagline": "Această ședință este menită să elibereze tensiunea, să restabilească echilibrul și să susțină vindecarea profundă.",
     "introLead": "Prima rază a creației: pură, clară și directă",
     "introBody1": "Raza Ensofică este cea mai înaltă, mai luminoasă și mai puternică rază de energie, prima rază a creației. Poartă puritate, claritate și concentrare focalizată, de aceea merge direct la esență.",
     "introBody2": "Ensofic Reiki este o ședință de vindecare cu punerea mâinilor, care poate aduce alinare în caz de durere și susține capacitatea proprie a corpului tău de a se reface. Este o alegere bună dacă te recuperezi după o accidentare, o boală sau o operație, dacă trăiești cu o durere care tot revine sau dacă îți simți corpul epuizat și lent în recuperare. Mulți oameni pleacă de la ședință mai ușori și mai calmi, cu mai puțină durere și cu un somn mai bun. Poți veni în persoană, la Praga, sau poți primi ședința la distanță, oriunde te-ai afla în lume.",
@@ -2185,7 +2187,7 @@
       }
     ],
     "duration": "90 de minute",
-    "bookingNote": "Alege mai jos în persoană la Praga (Vršovice) sau la distanță, alege o oră și plătește în siguranță online — programarea ta este confirmată imediat prin e-mail.",
+    "bookingNote": "Poți beneficia de această ședință în persoană la Praga sau la distanță, oriunde te-ai afla în lume.",
     "inquiry": "Bună, sunt interesat(ă) de Ensofic Reiki.",
     "relatedHeading": "Ești pregătit(ă) să mergi mai adânc?",
     "relatedBody": "Vindecarea avansată cu raza Ensofică este o serie de trei ședințe, în persoană, la Praga, care lucrează împreună cu corpul, sufletul și spiritul, pentru o schimbare mai profundă și de durată.",
@@ -2193,8 +2195,8 @@
     "protocolHeading": "Ce se întâmplă în ședință",
     "protocol": [
       {
-        "label": "Începem cu o discuție:",
-        "text": "Spune-ne ce te aduce la noi și despre orice accidentări, operații sau probleme de sănătate, mai ales despre orice îți face incomod să stai întins(ă) sau așezat(ă)."
+        "label": "Pentru confortul tău:",
+        "text": "Spune-ne despre eventuale accidentări, operații sau probleme de sănătate, mai ales dacă îți este greu să stai pe scaun sau întins(ă), ca să putem adapta ședința."
       },
       {
         "label": "Vindecarea:",
@@ -2894,7 +2896,7 @@
     "heroEyebrow": "Lectură",
     "heroTitle": "Lectura Chronos",
     "heroSubtitle": "Îndrumare de la Chronos despre darurile cu care te-ai născut",
-    "heroTagline": "Înțelege-ți punctele forte naturale și cum să lucrezi cu ariile în care viața îți cere mai mult",
+    "heroTagline": "Pentru cei care au făcut deja o ședință de Life Activation. În cele 90 de minute ale Lecturii Chronos, Radu explorează împreună cu tine punctele tale forte și felul în care le poți folosi într-o situație cu care te confrunți acum.",
     "introLead": "Fiecare dintre noi vine pe lume cu daruri și cu câteva arii care ne cer ceva mai mult.",
     "introBody1": "Într-o Lectură Chronos, practicianul primește îndrumare de la Chronos, păstrătorul timpului, despre tine. Lectura aduce claritate asupra calităților și talentelor cu care te-ai născut și sfaturi despre cum să le folosești mai bine în viața ta.",
     "introBody2": "Ea privește și ariile vieții în care ai pornit cu un dezavantaj și oferă sfaturi despre cum să le remediezi. Scopul nu este să te încadreze într-o categorie, ci să-ți ofere o imagine mai clară despre tine, ca să poți construi pe punctele tale forte și să crești acolo unde contează cel mai mult.",
@@ -2945,7 +2947,7 @@
     "relatedHeading": "Începe cu Life Activation",
     "relatedBody": "Life Activation îți pregătește energia pentru Lectura Chronos și este, în sine, un prim pas puternic.",
     "relatedCta": "Descoperă Life Activation",
-    "bookingTitle": "Primește-ți lectura",
+    "bookingTitle": "Înainte de lectură este necesară o ședință de Life Activation",
     "duration": "90 de minute",
     "inquiry": "Bună, sunt interesat(ă) de o Lectură Chronos.",
     "bookingNote": "Individual, în persoană la Praga (Vršovice). Alege o oră și plătește în siguranță online — programarea ta este confirmată imediat prin e-mail."
@@ -4149,7 +4151,7 @@
     "fullSpirit": {
       "duration": "2 ore, în persoană",
       "price": "8.500 CZK",
-      "text": "Următorul pas după Life Activation. Îți trezește și îți ancorează sufletul și spiritul în corp."
+      "text": "Ai făcut deja o ședință de Life Activation? Programează ședința de Full Spirit Activation la șase săptămâni până la trei luni după Life Activation. Dacă a trecut mai mult timp, vorbește cu noi înainte să alegi o dată."
     },
     "packageHeading": "Ți-ai ales un pachet?",
     "packageBody": "Scrie-ne ce pachet ai ales. Îți planificăm sesiunile și cursurile împreună.",

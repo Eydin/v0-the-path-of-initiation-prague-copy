@@ -322,7 +322,7 @@ as const, relatedHref:
 Reading
 Chronos Reading
 Guidance from Chronos on the gifts you were born with
-Understand your natural strengths, and how to work with the places where life asks more of you
+For people who have already received Life Activation. In a 90-minute Chronos Reading, Radu explores your natural strengths and how you might use them in a situation you’re facing.
 Everyone arrives with gifts, and with a few areas that ask a little more of us.
 In a Chronos Reading, the practitioner receives guidance from Chronos, the keeper of time, about you. The reading brings clarity on the qualities and talents you were born with, and advice on how to use them better in your life.
 It also looks at the areas of life where you started with a disadvantage, and gives advice on how to remedy them. The aim is not to label you, but to give you a clearer picture of yourself, so you can build on your strengths and grow where it matters most.
@@ -353,7 +353,7 @@ The Life Purpose (11th Codon) Reading focuses on your divine purpose and what yo
 Begin with the Life Activation
 The Life Activation prepares your energy for the Chronos Reading, and is a powerful first step on its own.
 Explore the Life Activation
-Receive Your Reading
+Life Activation required before your reading
 90 Minutes
 Hello, I am interested in a Chronos Reading.
 One-to-one, in person in Prague (Vršovice). Choose a time and pay securely online — your appointment is confirmed immediately by email.
@@ -762,8 +762,8 @@ all/ensofic-reiki-in-person
 all/ensofic-reiki-remote
 Energy Healing
 Ensofic Reiki
-The highest, brightest ray of creation
-Ensofic Reiki for your body and nervous system
+Ensofic Reiki works with the Ensofic Ray, described in the Mystery School tradition as the first ray of creation.
+This healing is designed to release tension, restore balance and support deep healing.
 The first ray of creation: pure, clear and direct
 The Ensofic Ray is the highest, brightest and most powerful ray of energy, the first ray of creation. It carries purity, clarity and focused concentration, so it goes straight to the core.
 Ensofic Reiki is a hands-on healing session that can bring relief from pain and support your body's own ability to recover. It is a good choice if you are recovering from an injury, an illness or an operation, if you live with pain that keeps coming back, or if your body feels exhausted and slow to recover. Many people leave the session feeling lighter and calmer, with less pain and better sleep. You can come in person in Prague or receive the session remotely, wherever you are in the world.
@@ -788,14 +788,14 @@ Ensofic Reiki is a single session that works mainly with the body, and one sessi
 What do I need to do to prepare?
 All you need to do is relax; there is nothing to learn or believe in advance.
 90 Minutes
-Choose in person in Prague (Vršovice) or remote below, pick a time and pay securely online — your appointment is confirmed immediately by email.
+Available in person in Prague or remotely, wherever you are in the world.
 Hello, I am interested in Ensofic Reiki.
 Ready to go deeper?
 Advanced Ensofic Ray Healing is a series of three sessions, in person in Prague, that works with body, soul and spirit together for a deeper and lasting change.
 Explore Advanced Ensofic Ray Healing
 What Happens in the Session
-We start with a conversation:
-Tell us what brings you, and about any injuries, operations or health conditions, especially anything that makes lying down or sitting uncomfortable.
+Your comfort:
+Let us know about any injuries, operations or health conditions, especially if sitting or lying down is uncomfortable, so we can adapt the session.
 The healing:
 You rest in a quiet room with soft music while the practitioner channels the Ensofic Ray through their hands. Just breathe and notice whatever you feel.
 A quiet moment:
@@ -898,7 +898,7 @@ full-spirit-activation
 8.500 CZK
 The Modern Mystery School · Lineage of King Salomon
 Awaken and anchor the soul and spirit into the body
-Open your soul to miracles
+Full Spirit Activation follows Life Activation. Please choose a date at least six weeks and no more than three months after your Life Activation. If it’s been longer, contact us first.
 Beneath the veil of our physical existence lies a vast and complex world of consciousness that, once awakened and activated, can radically transform the way we perceive and experience reality. Full Spirit Activation is a powerful process that brings light and clarity to our entire being, opening us to deeper levels of awareness and reconnecting us with our divine essence.
 While the Life Activation connects you to your original blueprint and Higher Self, the Full Spirit Activation acts as a portal to your true essence — awakening and anchoring the soul and the spirit into the physical body, creating a powerful bridge between the divine and the human experience.
 Let's Get Started
@@ -923,7 +923,7 @@ Tree of Life Awakening:
 Aligning you with the living map of creation within.
 Purificato & Crystalis:
 A set of spagyric energy sprays, included with your session, to support the process and a gentle detox.
-After such an intense session, it is recommended to allow yourself time to fully integrate the transformations. To maximise the benefits, complete the Life Activation first — at least six weeks and no more than three months beforehand.
+After your session, give yourself time to integrate the experience into your daily life.
 Discover Your Potential to Be a Divine Being
 2 Hours
 In person · Prague
@@ -994,7 +994,7 @@ About 1 hour, in person
 3.669 CZK
 For when other people's negativity weighs on you. Clears what isn't yours and brings back your lightness.
 For when someone still lives in your thoughts and it costs you energy. Releases the cords that keep you tied to the past.
-The next step after the Life Activation. Awakens and anchors your soul and spirit into your body.
+Already had a Life Activation? Book Full Spirit Activation six weeks to three months afterwards. If it’s been longer, talk to us before choosing a date.
 Have You Chosen a Package?
 Write to us and tell us which package you chose. We'll plan your sessions and classes together with you.
 Hello, I would like to start with one of your packages.
@@ -1419,8 +1419,9 @@ life-activation
 all/life-activation
 /images/life-activation
 The Modern Mystery School · Lineage of King Salomon
-Activate the innate gifts that reside in your DNA
-Awaken your divine blueprint, release patterns inherited through your family line, and step into your highest potential
+Awaken the gifts you were born with
+What if some of your greatest talents, strengths and abilities are still waiting to be discovered?
+Life Activation is an ancient spiritual healing session in the lineage of King Salomon, designed to awaken your innate potential, strengthen your connection with your Higher Self and help you move beyond inherited patterns that may be holding you back.
 A Closer Look at Your Session
 In addition to the activation itself, the session includes supplementary procedures designed to balance and stimulate the body in alignment with the newly activated information from the DNA.
 Crown Cap Removal:
@@ -1443,9 +1444,11 @@ Explore the Higher Dimensions
 DNA Activation is a return to the self—a session that not only brings light into the darkness of life but also opens doors to unlimited potential.
 At the Modern Mystery School, this activation serves as a gateway to spiritual evolution and the discovery of the true Self in a deeply transformative way. You can continue this journey by taking the classes and initiation offered by the Mystery School.
 This is a groundbreaking method for inner transformation and unlocking your personal potential . It combines ancient wisdom with modern energies to help you grow and evolve. This technique is offered by the Modern Mystery School through Certified Life Activation Practitioners. It serves as a gateway to higher consciousness and spiritual expansion.
-Meet Your Authentic Power and Higher Self!
+Discover more of who you truly are
 2 Hours
-One-to-one, in person in Prague (Vršovice). Choose a time and pay securely online — your appointment is confirmed immediately by email.
+One-to-one, in person in Prague (Vršovice)
+During your personal session, we work with your energy field, balance your chakras and perform the Life Activation. We conclude with a personal reading, offering insights into subconscious patterns and guidance for your next steps.
+Your experience continues beyond the session. We stay in touch over the following one to three months to support you as you integrate the changes into your daily life.
 Awaken More of Who You Truly Are
 A glowing strand of DNA, lit with points of golden light
 The gifts, the clarity and the strength you are looking for may already be inside you, waiting to wake up. Life Activation is the session that awakens them.
@@ -1860,9 +1863,8 @@ Energy Clearing
 Negative Energy Removal
 When other people's negativity weighs on you
 A clearing that helps you feel light, clear and yourself again
-Have you ever felt heavy after being around someone, without knowing why?
-Words and thoughts carry energy. When someone envies you, resents you or wishes you harm, even if they never say it out loud, you can feel it. It can sit on you like a grey cloud: your thoughts get foggy, things stop flowing, you sleep badly and you start doubting yourself.
-In this session we clear these negative thoughts, words and intentions from your energy, whether they came from one person or built up quietly over the years. Most people leave feeling lighter, clearer and more like themselves again.
+Sometimes a difficult encounter stays with you long after it’s over.
+We’ll talk about what you’ve been carrying, then guide you through a clearing ritual.
 Signs You May Need It
 You feel drained around certain people or in busy places
 Your thinking feels foggy, or there is a restlessness that won't pass
