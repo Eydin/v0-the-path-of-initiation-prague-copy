@@ -1593,7 +1593,7 @@ According to the Modern Mystery School , teachers in this lineage have passed on
 In this tradition, initiation marks the beginning of what the school calls the Great Work: living in accordance with your purpose and helping to create a better world.
 The Third Order
 The Three Lineage Holders
-All lineages have main key holders — individuals who hold and anchor the lineage on the planet, with the authority to keep the door of the Mystery School open to those who seek the Light. In this lineage they are titled the Third Order, and in union they maintain the purity of the lineage and its teachings. The Third Order was initiated in 2017.
+All lineages have main key holders — individuals who hold and anchor the lineage on the planet, with the authority to keep the door of the Mystery School open to those who seek the Light. In this lineage they are titled the Third Order, and in union they maintain the purity of the lineage and its teachings. The Third Order was formed in 2017.
 Today, these three lineage holders carry the great responsibility of maintaining the purity of the teachings — working in collaboration with the Council of Twelve women and the wider leadership, stewarding the lineage of King Salomon into the modern age.
 Sovereign Ipsissimus & Hierophant
 Founder of the Modern Mystery School
