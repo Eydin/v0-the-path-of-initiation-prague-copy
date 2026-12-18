@@ -3581,7 +3581,9 @@ intuition
 astral-travel
 initiation
 Where to begin
-Ready to awaken your innate gifts and bring more balance, meaning and joy into your life? We recommend beginning with a Life Activation . Think of it as preparing the soil: creating fertile ground for your personal growth and helping you receive more from the teachings, healing sessions and experiences you choose to explore along the way. You can also begin with a clearing session or a class that sparks your curiosity. Wherever you choose to start, there's room to explore, learn and grow at your own pace.
+Ready to awaken your innate gifts and bring more balance, meaning and joy into your life?
+We recommend beginning with a Life Activation . Think of it as preparing the soil: creating fertile ground for your personal growth and helping you receive more from the teachings, healing sessions and experiences you choose to explore along the way.
+You can also begin with a clearing session or a class that sparks your curiosity. Wherever you choose to start, there's room to explore, learn and grow at your own pace.
 Glowing DNA strands
 Life Activation is an ancient spiritual healing session in the lineage of King Salomon. It includes a personal reading and one to three months of follow-up support.
 One-to-one with Radu or Diana, about 2 hours.
