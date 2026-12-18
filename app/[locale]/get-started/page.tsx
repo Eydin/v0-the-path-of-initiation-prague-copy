@@ -3,6 +3,8 @@ import { getTranslations } from "next-intl/server"
 import { Clock } from "lucide-react"
 import { Link } from "@/i18n/navigation"
 import { BRAND } from "@/lib/brand-names"
+import { LIFE_ACTIVATION_PRICE } from "@/lib/session-pricing"
+import { SessionOfferPrice } from "@/components/session-offer"
 import { ModalityShell, ModalityHero, Panel, Body } from "@/components/modality"
 import { BookLink } from "@/components/book-link"
 import { ScrollReveal } from "@/components/scroll-reveal"
@@ -60,9 +62,12 @@ export default async function GetStarted({ params }: { params: Promise<{ locale:
                       <Clock className="h-4 w-4" />
                       {t(`${s.key}.duration`)}
                     </span>
-                    <span className="font-semibold">{t(`${s.key}.price`)}</span>
+                    {s.key !== "lifeActivation" && <span className="font-semibold">{t(`${s.key}.price`)}</span>}
                   </p>
                   <p className="mt-3 leading-relaxed text-muted-foreground">{t(`${s.key}.text`)}</p>
+                  {s.key === "lifeActivation" && (
+                    <p className="mt-3 text-primary"><SessionOfferPrice offer={LIFE_ACTIVATION_PRICE} /></p>
+                  )}
                   {s.href && (
                     <Link
                       href={s.href}

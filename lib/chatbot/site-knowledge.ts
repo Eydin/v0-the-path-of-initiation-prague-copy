@@ -983,12 +983,12 @@ Free Consultation Call
 30 minutes, on Zoom
 Not sure whether to choose a healing, a reading or a class? Diana and Radu can help you compare them before you book.
 2 hours, in person
-8.500 CZK
 Activates 22 of your 24 strands of DNA, so you can hold more Light and step into your highest potential. The first step for most people.
 About 1 hour, in person
 3.669 CZK
 For when other people's negativity weighs on you. Clears what isn't yours and brings back your lightness.
 For when someone still lives in your thoughts and it costs you energy. Releases the cords that keep you tied to the past.
+8.500 CZK
 Already had a Life Activation? Book Full Spirit Activation six weeks to three months afterwards. If it’s been longer, talk to us before choosing a date.
 Have You Chosen a Package?
 Choose your package below to pay for it in full and book your first session in Prague. We’ll arrange the remaining dates with you.
@@ -3554,6 +3554,12 @@ Crystal Magick: healing, reading and gridding.
 Egyptian Aura Healing — restoring the 7 layers of the aura.
 Sacred space and living temples.
 
+## PAGE: (component) session-offer.tsx
+Most frequently booked
+Individual bookings only
+Regular price
+Sale price
+
 ## PAGE: (component) teaser-section.tsx
 What you can expect
 A spiritual path you can live every day
@@ -3636,10 +3642,10 @@ Something went wrong. Please try again, or e-mail us directly at radu@thepathofi
 All fields are required unless marked optional.
 
 ## PAGE: (data) healings.ts
-8.500 CZK
 1.333 CZK
 life-activation
 /life-activation
+8.500 CZK
 full-spirit-activation
 /full-spirit-activation
 /galactic-activation

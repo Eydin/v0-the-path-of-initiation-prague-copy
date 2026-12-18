@@ -3,6 +3,7 @@ import { MMS_KNOWLEDGE } from "./mms-knowledge"
 import { LOCALE_NAMES } from "./config"
 import { CAL_ORIGIN, FREE_CALL_URL } from "@/lib/cal"
 import { HEALING_PACKAGE_PRICING, PACKAGE_PRICING } from "@/lib/package-pricing"
+import { LIFE_ACTIVATION_PRICE } from "@/lib/session-pricing"
 
 // Curated, high-confidence facts (from the site's structured data + key pages).
 // Kept first in the knowledge base so the most-asked questions are answered cleanly.
@@ -40,7 +41,9 @@ ${HEALING_PACKAGE_PRICING.map(({ slug, price }) => `  - ${slug.replaceAll("-", "
   are arranged together. Custom packages are by enquiry.
 - Sessions given by Radu only: Isis Healing, Space Realignment, Baby Blessing, Chronos Reading,
   Celestial Code Etheric Reconstruction, Hermetic Rebalancing and King Salomon Healing Modality – Auric Region.
-- Life Activation: activates 22 of 24 DNA strands; ~2 hours; price 8,500 CZK.
+- Life Activation: activates 22 of 24 DNA strands; ~2 hours. Most frequently booked. The individual session
+  is discounted from ${LIFE_ACTIVATION_PRICE.regular.toLocaleString("en-US")} CZK to ${LIFE_ACTIVATION_PRICE.current.toLocaleString("en-US")} CZK.
+  This offer does not reduce package prices, Empower Thyself or Full Spirit Activation.
 - The path: Life Activation → Empower Thyself → Healers Academy → Ritual Master, alongside
   healings, Sacred Geometry, Astral Travel, Spiritual Intuition and other workshops.
 

@@ -407,6 +407,12 @@
     "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuche es erneut oder kontaktiere uns direkt.",
     "footnote": "Du kannst dich jederzeit abmelden."
   },
+  "SessionOffer": {
+    "mostFrequentlyBooked": "Am häufigsten gebucht",
+    "individualOnly": "Nur bei Einzelbuchung",
+    "regular": "Regulärer Preis",
+    "current": "Aktionspreis"
+  },
   "LifeActivation": {
     "heroEyebrow": "Modern Mystery School · Linie von König Salomon",
     "heroSubtitle": "Wecke die Gaben, mit denen du geboren bist",
@@ -4127,7 +4133,6 @@
     },
     "lifeActivation": {
       "duration": "2 Stunden, persönlich",
-      "price": "8.500 CZK",
       "text": "Aktiviert 22 deiner 24 DNA-Stränge, damit du mehr Licht halten und in dein höchstes Potenzial treten kannst. Für die meisten Menschen der erste Schritt."
     },
     "negativeEnergy": {

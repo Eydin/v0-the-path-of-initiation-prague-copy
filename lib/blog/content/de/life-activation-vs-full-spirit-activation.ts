@@ -18,7 +18,7 @@ Stellen Sie es sich so vor: [Life Activation](/life-activation) schaltet Ihren u
 
 ### Dauer und Preis
 
-Beide Sitzungen dauern hier in Prag etwa **zwei Stunden** und werden zum selben Preis von **8.500 CZK** angeboten. Unterschiedlich ist nicht die Uhr, sondern die Tiefe dessen, was innerhalb dieses Zeitfensters geschieht — und, ebenso wichtig, was Sie mit Ihrer Zeit *danach* anfangen möchten.
+Beide Sitzungen in Prag dauern etwa **zwei Stunden**. [Aktuelle Preise für Einzelbuchungen vergleichen](/de/get-started).
 
 ### Ergänzende Verfahren
 

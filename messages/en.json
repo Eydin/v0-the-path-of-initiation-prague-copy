@@ -407,6 +407,12 @@
     "errorGeneric": "Something went wrong. Please try again or contact us directly.",
     "footnote": "You're free to unsubscribe at any time."
   },
+  "SessionOffer": {
+    "mostFrequentlyBooked": "Most frequently booked",
+    "individualOnly": "Individual bookings only",
+    "regular": "Regular price",
+    "current": "Sale price"
+  },
   "LifeActivation": {
     "heroEyebrow": "The Modern Mystery School · Lineage of King Salomon",
     "heroSubtitle": "Awaken the gifts you were born with",
@@ -4127,7 +4133,6 @@
     },
     "lifeActivation": {
       "duration": "2 hours, in person",
-      "price": "8.500 CZK",
       "text": "Activates 22 of your 24 strands of DNA, so you can hold more Light and step into your highest potential. The first step for most people."
     },
     "negativeEnergy": {

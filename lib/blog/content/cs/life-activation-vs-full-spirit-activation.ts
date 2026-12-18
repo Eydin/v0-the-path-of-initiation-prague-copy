@@ -18,7 +18,7 @@ Představte si to takto: [Life Activation](/life-activation) zapíná váš pův
 
 ### Délka a cena
 
-Obě sezení zde v Praze trvají zhruba **dvě hodiny** a jsou nabízena za stejnou cenu **8 500 Kč**. Rozdíl není v čase na hodinách, ale v hloubce toho, co se během něj odehraje — a stejně důležité je, co s tímto časem uděláte *potom*.
+Obě sezení v Praze trvají přibližně **dvě hodiny**. [Porovnejte aktuální ceny jednotlivých sezení](/cs/get-started).
 
 ### Doplňkové procedury
 

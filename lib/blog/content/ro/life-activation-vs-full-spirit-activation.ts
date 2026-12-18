@@ -18,7 +18,7 @@ Gândește-te astfel: [Life Activation](/life-activation) activează planul tău
 
 ### Durată și preț
 
-Ambele ședințe, aici la Praga, durează aproximativ **două ore** și sunt oferite la același preț de **8.500 CZK**. Ceea ce diferă nu este ceasul, ci profunzimea a ceea ce se întâmplă în acel interval — și, la fel de important, ce vei face cu timpul tău *după*.
+Ambele ședințe din Praga durează aproximativ **două ore**. [Compară prețurile actuale pentru ședințele rezervate individual](/ro/get-started).
 
 ### Proceduri suplimentare
 
