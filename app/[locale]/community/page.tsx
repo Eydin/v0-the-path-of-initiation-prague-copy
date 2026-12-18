@@ -455,11 +455,9 @@ export default async function CommunityPage({
         <section className="relative pb-20 pt-6">
           <div className="mx-auto max-w-3xl px-6 text-center">
             <ScrollReveal>
-              <p className="mb-3 font-serif text-sm uppercase tracking-[0.3em] text-primary">{t("ctaEyebrow")}</p>
               <h2 className="mb-5 font-serif text-3xl tracking-wide text-foreground md:text-4xl text-balance">
                 {t("ctaHeading")}
               </h2>
-              <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed text-muted-foreground">{t("ctaBody")}</p>
               <a
                 href={WHATSAPP_GENERAL}
                 target="_blank"

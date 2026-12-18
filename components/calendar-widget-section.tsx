@@ -1,6 +1,6 @@
-import { getFormatter, getTranslations } from "next-intl/server"
+import { getFormatter, getLocale, getTranslations } from "next-intl/server"
 import { Link } from "@/i18n/navigation"
-import { getHomeCalendar, parseLocalDate } from "@/lib/schedule"
+import { calendarDates, getHomeCalendar } from "@/lib/schedule"
 import { BookLink } from "./book-link"
 
 export async function CalendarWidgetSection() {
@@ -8,6 +8,7 @@ export async function CalendarWidgetSection() {
   const tCategories = await getTranslations("CalendarPage")
   const shared = await getTranslations()
   const format = await getFormatter()
+  const locale = await getLocale()
   const titles: Record<string, string> = {
     "community#meditation-evening": shared("CommunityPage.meditationEvening.title"),
     "community#socialization-evening": shared("CommunityPage.socializationEvening.title"),
@@ -37,26 +38,27 @@ export async function CalendarWidgetSection() {
             {featured.length === 0 && <p>{t("empty")}</p>}
             <ol>
               {featured.map((ev) => {
-                const date = parseLocalDate(ev.date)
+                const { start: date, range } = calendarDates(ev, locale)
                 const title = titles[ev.slug] ?? ev.title
-                const label = <span className="sr-only">: {title}, {format.dateTime(date, { dateStyle: "long", timeZone: "UTC" })}</span>
+                const label = <span className="sr-only">: {title}, {range?.label ?? format.dateTime(date, { dateStyle: "long", timeZone: "UTC" })}</span>
                 const category = ev.slug === "empower-thyself" ? t("initiation") : tCategories(`categories.${ev.category}`)
                 return (
                   <li key={`${ev.slug}-${ev.date}`} className="grid items-center gap-x-4 gap-y-[18px] border-t border-[#d8cbb0] py-6 min-[20rem]:grid-cols-[5rem_1fr] sm:grid-cols-[6rem_1fr_auto] sm:gap-x-7">
-                    <time dateTime={ev.date} className="flex items-center gap-2 min-[20rem]:block">
-                      <span className="block font-[family-name:var(--font-marcellus)] text-[40px] leading-none">
-                        {format.dateTime(date, { day: "numeric", timeZone: "UTC" })}
+                    <div className="flex items-center gap-2 min-[20rem]:block">
+                      <span className={`block font-[family-name:var(--font-marcellus)] leading-none ${range ? "text-2xl" : "text-[40px]"}`}>
+                        <time dateTime={ev.date}>{format.dateTime(date, { day: "numeric", timeZone: "UTC" })}</time>
+                        {range && <>–<time dateTime={range.end.toISOString().slice(0, 10)}>{format.dateTime(range.end, { day: "numeric", timeZone: "UTC" })}</time></>}
                       </span>
                       <span className="mt-1 block text-[15px] font-semibold text-[#6b4a12]">
                         {format.dateTime(date, { month: "long", timeZone: "UTC" })}
                       </span>
-                    </time>
+                    </div>
                     <div>
                       <h3 className="font-[family-name:var(--font-marcellus)] text-[26px]">
                         <Link href={`/${ev.slug}`} className="hover:underline">{title}</Link>
                       </h3>
                       <p className="mt-1 text-[#4a4560]">
-                        {category}, {ev.time}{ev.price && ev.category !== "Initiation" && `, ${ev.price}`}
+                        {category}, {range ? tCategories("bothDays", { hours: range.hours }) : ev.time}{ev.price && ev.category !== "Initiation" && `, ${ev.price}`}
                       </p>
                       {ev.slug === "community#socialization-evening" && (
                         <p className="mt-1 text-sm text-[#4a4560]">{shared("CommunityPage.returningOnly")}</p>

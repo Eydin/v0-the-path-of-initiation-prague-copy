@@ -252,7 +252,7 @@
     "intro": "Der erste Schritt sieht für jeden Menschen anders aus. Vielleicht zieht es dich zu einer Heilsitzung, eine bestimmte Lehre weckt deine Neugier oder du bist bereit, den Weg der Initiation zu erkunden.",
     "start": "Hier beginnen die meisten",
     "activationAlt": "Leuchtende DNA-Stränge",
-    "activationBody": "In dir steckt mehr, als du bisher entdeckt hast. Life Activation ist eine uralte spirituelle Praxis, die deine angeborenen Gaben wecken und dich wieder mit deinem Potenzial verbinden soll.",
+    "activationBody": "Life Activation ist eine uralte spirituelle Heilsitzung aus der Linie von King Salomon. Sie umfasst ein persönliches Reading und ein bis drei Monate Begleitung im Anschluss.",
     "activationMeta": "Einzelsitzung mit Radu oder Diana, etwa 2 Stunden.",
     "readMore": "Mehr erfahren",
     "appointment": "Nach Vereinbarung",
@@ -842,11 +842,11 @@
       },
       "readings": {
         "title": "Lesungen & Führung",
-        "blurb": "Einblick in deine Bestimmung, deine Seele und deinen Pfad.",
+        "blurb": "Bring eine konkrete Frage zur intuitiven Lesung mit Kristall mit. In der Chronos-Lesung erkundest du deine natürlichen Stärken, in der Lebenszweck-Lesung, wofür du sie einsetzen möchtest. Für die Chronos-Lesung und die Lebenszweck-Lesung brauchst du vorab eine Life Activation.",
         "items": [
-          { "name": "Lebenszweck-Lesung (11. Codon)", "description": "Eine Lesung deiner göttlichen Bestimmung, der Linie deiner Seele und der Gaben, die du trägst, auch bekannt als 11. Codon-Lesung. Folgt auf eine Life Activation." },
-          { "name": "Intuitive Lesung mit Kristall", "description": "Eine Lesung mit einem Kristall, die den Zugang zur Weisheit deines Höheren Selbst und deiner Führer öffnet." },
-          { "name": "Chronos-Lesung", "description": "Führung von Chronos zu den Gaben, mit denen du geboren wurdest, und zu den Lebensbereichen, in denen du mit einem Nachteil gestartet bist." }
+          { "name": "Lebenszweck-Lesung (11. Codon)", "description": "Erkunde, wie deine Gaben und die Herkunft deiner Seele mit deiner spirituellen Bestimmung zusammenhängen." },
+          { "name": "Intuitive Lesung mit Kristall", "description": "Betrachte eine Frage oder Entscheidung mithilfe von Zwillingskristallen. Du brauchst keine vorherige Sitzung." },
+          { "name": "Chronos-Lesung", "description": "Entdecke, wie du deine angeborenen Stärken nutzen und mit Herausforderungen umgehen kannst, die dich von Anfang an begleiten." }
         ]
       },
       "bodyWork": {
@@ -1401,9 +1401,7 @@
       "scheduleLead": "Den internationalen Kalender findest du hier:",
       "scheduleLinkLabel": "Kalender - Modern Mystery School UK und Europa"
     },
-    "ctaEyebrow": "Beginne mit einem Gespräch",
     "ctaHeading": "Tritt dem Kreis bei",
-    "ctaBody": "Wenn du dich berufen fühlst, mehr über unsere bevorstehenden Treffen zu erfahren, genaue Details zu bekommen oder zu erkunden, wie diese Gemeinschaft deine persönliche Reise unterstützen kann, wende dich direkt an Radu.",
     "ctaButton": "Kontaktiere die Gemeinschaft",
     "badgeInPerson": "Vor Ort · Vršovice, Prag 10",
     "badgeFree": "Gebetsabende sind kostenlos",
@@ -1481,7 +1479,7 @@
     "packButton": "Nach dem Paket fragen",
     "packInquiry": "Hallo, ich möchte das Paket mit 4 Meditationsabenden kaufen.",
     "newHereHeading": "Neu hier?",
-    "newHereBody": "Du bist bei jedem Gebets- oder Meditationsabend willkommen. Nach deinem ersten Besuch stehen dir auch unsere Begegnungsabende offen.",
+    "newHereBody": "Beginne mit einem Meditations- oder Gebetsabend. Unsere Begegnungsabende stehen dir nach deinem ersten Besuch offen.",
     "newHereCta": "Zu den Abenden",
     "returningOnly": "Offen für dich nach deinem ersten Besuch",
     "singleLabel": "Einzelner Abend",
@@ -1548,16 +1546,11 @@
       ]
     },
     "moreJourneys": "Weitere Erfahrungsberichte von Studierenden",
-    "ctaHeading": "Auch deine Reise kann beginnen",
-    "ctaBody": "Jede Geschichte oben begann genauso, wie sie auch für dich beginnen kann — mit einem einzigen ersten Schritt. Die Tür steht offen für alle, die den Ruf spüren.",
-    "ctaButton": "Beginne deine Reise"
+    "ctaButton": "Life Activation buchen"
   },
   "CertificationsPage": {
     "heading": "Zertifizierungen",
-    "subheading": "Radu und Diana sind hier, um dich dabei zu unterstützen, ein Leben zu erschaffen, für das es sich lohnt aufzuwachen",
-    "everyMorning": "Jeden Morgen",
-    "introLead": "Die Zertifizierungen für die Kurse, Initiationen und Heilsitzungen, die Radu und Diana anbieten, stammen von der <mms>Modern Mystery School International</mms>.",
-    "introBody": "Beide haben zahlreiche Initiationen und Ausbildungen durchlaufen, um sich vorzubereiten und in der Lage zu sein, die Energie zu halten, damit die Verwandlung bei ihren Schülern geschehen kann.",
+    "introLead": "Diana und Radu sind zertifizierte Lehrer, Heiler und Life Activation Practitioner der <mms>Modern Mystery School</mms>. Radu ist außerdem zertifizierter Guide und leitet die Empower Thyself Initiationen in Prag.",
     "certifiedAlt": "Zertifiziert von der Modern Mystery School — The Path of Initiation Prague",
     "qualificationsHeading": "Radus Qualifikationen",
     "qualifications": [
@@ -1581,11 +1574,10 @@
     "metaDescription": "Warum wir diese Arbeit machen, was wir anbieten und an welche Prinzipien und Standards wir uns halten: spirituelle Heilung und spirituelle Entwicklung in Prag mit Diana und Radu Coman, in der Linie von König Salomon.",
     "heroEyebrow": "The Path of Initiation · Prag",
     "heroHeading": "Unsere <emphasis>Mission</emphasis>",
-    "intro": "The Path of Initiation ist eine Praxis für spirituelle Heilung und spirituelle Entwicklung in Prag, geführt von Diana und Radu Coman. Wir sind zertifizierte Heiler und Lehrer der <mms>Modern Mystery School</mms> und arbeiten in der <lineage>Linie von König Salomon</lineage>. Wir lehren Menschen, die Kräfte ihrer Aura, ihrer Seele und ihres Geistes zu lenken und zu nutzen, damit sie sich selbst verstehen, klare Entscheidungen treffen und ein Leben mit Sinn führen.",
+    "intro": "Wir sind Diana und Radu Coman, zertifizierte Heiler und Lehrer der <mms>Modern Mystery School</mms>. In Prag geben wir die Lehren und Praktiken der <lineage>Linie von King Salomon</lineage> weiter.",
     "why": {
       "heading": "Warum wir das tun",
       "body1": "Die meisten Menschen lernen, die äußere Welt zu bewältigen: eine Karriere, Geld, einen Haushalt. Nur sehr wenige lernen, mit dem umzugehen, was in ihrem Inneren geschieht: mit ihrer Aura, ihrer Seele, ihrem Geist und den Mustern, die unter ihren Entscheidungen liegen. Diese Lücke kostet Menschen ihre Gesundheit, ihre Beziehungen und ihre Orientierung im Leben.",
-      "body2": "Die Mysterienschulen lehren diese Fähigkeiten seit sehr langer Zeit. Unsere Aufgabe ist es, diese Ausbildung in einer Form zugänglich zu machen, die zu einem Berufsleben in einer modernen Stadt passt. Wir sehen diese Arbeit nicht als Flucht aus einem gewöhnlichen, ehrgeizigen Leben. Wir sehen sie als das, was ein solches Leben tragfähig macht.",
       "measure": "Wir messen unseren Erfolg an einer einzigen Sache: ob die Menschen, mit denen wir arbeiten, besser in der Lage sind, ihr eigenes Leben zu führen."
     },
     "what": {
@@ -1614,7 +1606,7 @@
         },
         {
           "title": "Werkzeuge statt Abhängigkeit",
-          "body": "Wir messen unsere Arbeit daran, wie gut unsere Klienten allein zurechtkommen. Jede Sitzung und jeder Kurs endet mit etwas, das du selbst tun kannst."
+          "body": "Aus jeder Sitzung und jedem Kurs nimmst du etwas mit, das du selbst anwenden kannst."
         },
         {
           "title": "Die Verantwortung bleibt bei dir",
@@ -1680,7 +1672,7 @@
     },
     "working": {
       "heading": "Zusammenarbeit mit uns",
-      "body1": "Der erste Schritt ist ein kurzes Beratungsgespräch. Wir fragen, was dich zu uns führt, erklären die passenden Möglichkeiten und beantworten deine Fragen zu Inhalt, Terminen und Kosten. Wenn eine Sitzung oder ein Kurs der richtige nächste Schritt ist, buchen wir ihn gleich. Wenn nicht, sagen wir dir auch das und zeigen dir, was besser passt.",
+      "body1": "Du kannst direkt buchen. Wenn du noch unsicher bist, welche Sitzung oder welcher Kurs zu dir passt, helfen wir dir in einem kostenlosen 30-minütigen Gespräch bei der Entscheidung.",
       "body2": "Um ein Gespräch zu vereinbaren, schreib uns auf WhatsApp unter +420 792 908 296 oder nutze das Kontaktformular auf dieser Website.",
       "whatsappButton": "Schreib uns auf WhatsApp",
       "contactButton": "Kontaktformular",
@@ -1786,11 +1778,12 @@
   },
   "CalendarPage": {
     "eyebrow": "Der Weg vor dir",
-    "heading": "Kalender der Kurse",
-    "gatheringsCount": "{count} Treffen · Nächste 6 Monate",
-    "intro": "Jede Aktivierung, Initiation, jeder Workshop und jedes Gemeinschaftstreffen, das in Prag und an anderen internationalen Orten in der kommenden Saison stattfindet. Beschreite den Pfad Schritt für Schritt.",
+    "heading": "Kurse und Treffen",
+    "upcomingCount": "{count, plural, =0 {Keine bevorstehenden Veranstaltungen} one {# bevorstehende Veranstaltung} other {# bevorstehende Veranstaltungen}}",
+    "intro": "Hier findest du Workshops, Initiationen und Gemeinschaftsabende in Prag sowie ausgewählte Programme im Ausland. Alle Zeiten gelten für den jeweiligen Veranstaltungsort.",
     "empty": "Neue Termine werden gerade geplant. Bitte schau bald wieder vorbei.",
-    "classCount": "{count, plural, one {# Kurs} other {# Kurse}}",
+    "eventCount": "{count, plural, one {# Veranstaltung} other {# Veranstaltungen}}",
+    "bothDays": "{hours} an beiden Tagen",
     "categories": {
       "Activation": "Aktivierung",
       "Initiation": "Initiation",
@@ -2684,14 +2677,11 @@
     "maxDescription": "Ein angeleitetes System, das uralte yogische Technik mit moderner Methode verbindet, um Stress zu lösen und Vitalität wiederherzustellen.",
     "heroEyebrow": "Stille & Hingabe",
     "heroTitle": "Meditation und Gebet",
-    "heroSubtitle": "Praktiken der Stille, des Gebets und der Gemeinschaft",
-    "heroTagline": "Meditiere, bete und komme mit anderen auf dem Weg zusammen",
-    "introLead": "Schaffe Raum für Stille",
-    "introBody": "Ob du kommst, um deinen Geist zu beruhigen, zu beten oder einfach unter verwandten Herzen zu sein — hier findest du einen Ort.",
+    "heroSubtitle": "Du bist neu in der Meditation? Komm zu einem Abend mit Max Meditation.",
+    "introLead": "Wenn du eine Meditation für zu Hause lernen möchtest, wähle die Sanctuary Meditation Class.",
+    "introBody": "Du kennst die Technik schon aus dem <sanctuary>Kurs</sanctuary> oder aus Empower Thyself? Dann komm zur <practice>einstündigen geführten Meditation</practice>.",
     "sectionTitle": "Praktiken",
-    "sectionBlurb": "Geführte Meditationen, Gebet und Gemeinschaftsabende in Prag.",
     "sanctuaryDescription": "Eine einstündige geführte Meditation, um zu deinem Heiligtum zurückzukehren und deinem Höheren Selbst zu begegnen. Für alle, die den vollständigen Kurs besucht oder an Empower Thyself teilgenommen haben.",
-    "communityDescription": "Regelmäßige Abende mit Gebet, Meditation und Gemeinschaft, offen für Studierende, Eingeweihte und alle anderen Interessierten.",
     "ctaHeading": "Nicht sicher, wo du anfangen sollst?",
     "ctaBody": "Melde dich, und wir helfen dir, die Praxis zu finden, die zu deinem jetzigen Stand passt.",
     "inquiry": "Hallo, ich möchte mehr über Meditation und Gebet erfahren."
@@ -4131,7 +4121,7 @@
       "name": "Kostenloses Beratungsgespräch",
       "duration": "30 Minuten, über Zoom",
       "price": "Kostenlos",
-      "text": "Ein Raum, um mit uns in Kontakt zu kommen, zu erzählen, wo du gerade stehst und was du suchst, und gemeinsam deinen richtigen nächsten Schritt zu finden. Ob du einfach neugierig bist oder Klarheit in einem Bereich deines Lebens suchst, dieses Gespräch ist für dich da."
+      "text": "Du bist unsicher, ob eine Heilsitzung, eine Lesung oder ein Kurs zu dir passt? Diana und Radu helfen dir, die Angebote vor der Buchung zu vergleichen."
     },
     "lifeActivation": {
       "duration": "2 Stunden, persönlich",

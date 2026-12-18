@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { getFormatter, getTranslations } from "next-intl/server"
+import { Link } from "@/i18n/navigation"
 import { SCHEDULE, getUpcomingDates, parseLocalDate } from "@/lib/schedule"
 import { ModalityShell, ModalityHero, GuideIntro, Body, WhatsAppButton, EmailButton } from "@/components/modality"
 import { ScrollReveal } from "@/components/scroll-reveal"
@@ -13,7 +14,7 @@ export async function generateMetadata({
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: "MeditationPrayer" })
   const title = `${t("heroTitle")} | The Path of Initiation Prague`
-  const description = t("heroTagline")
+  const description = t("heroSubtitle")
   return {
     title,
     description,
@@ -54,11 +55,15 @@ export default async function MeditationAndPrayer({
         eyebrow={t("heroEyebrow")}
         title={t("heroTitle")}
         subtitle={t("heroSubtitle")}
-        tagline={t("heroTagline")}
       />
 
       <GuideIntro lead={t("introLead")}>
-        <Body>{t("introBody")}</Body>
+        <Body>
+          {t.rich("introBody", {
+            sanctuary: (text) => <Link href="/sanctuary-meditation" className="text-primary underline underline-offset-4">{text}</Link>,
+            practice: (text) => <Link href="/sanctuary-meditation-session" className="text-primary underline underline-offset-4">{text}</Link>,
+          })}
+        </Body>
       </GuideIntro>
 
       <section className="relative py-10 lg:py-14">
@@ -69,7 +74,6 @@ export default async function MeditationAndPrayer({
                 <h2 className="font-serif text-2xl tracking-wide text-primary md:text-3xl">{t("sectionTitle")}</h2>
                 <div className="h-px flex-1 bg-gradient-to-r from-primary/40 to-transparent" />
               </div>
-              <p className="mb-8 max-w-3xl text-muted-foreground">{t("sectionBlurb")}</p>
               <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
                 <ClassCard
                   name={tMax("heroTitle")}
@@ -103,7 +107,7 @@ export default async function MeditationAndPrayer({
                 />
                 <ClassCard
                   name={tCommunity("gatheringsHeading1")}
-                  description={t("communityDescription")}
+                  description={tCommunity("newHereBody")}
                   nextDate={formatDate(nextCommunity)}
                   location={locationOf("community#prayer-evening")}
                   href="/community"

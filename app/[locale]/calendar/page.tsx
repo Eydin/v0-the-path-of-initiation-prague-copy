@@ -6,8 +6,8 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import {
+  calendarDates,
   getUpcomingEventsByMonth,
-  getAllUpcomingEvents,
   parseLocalDate,
 } from "@/lib/schedule"
 
@@ -43,7 +43,7 @@ export default async function CalendarPage({
   const t = await getTranslations({ locale, namespace: "CalendarPage" })
   const format = await getFormatter({ locale })
   const months = getUpcomingEventsByMonth()
-  const total = getAllUpcomingEvents().length
+  const total = months.reduce((count, month) => count + month.events.length, 0)
 
   return (
     <div className="home-cream isolate overflow-x-hidden">
@@ -65,7 +65,7 @@ export default async function CalendarPage({
                   <div className="mx-auto mb-6 flex items-center justify-center gap-4">
                     <span className="h-px w-10 bg-primary/50" />
                     <span className="font-serif text-sm uppercase tracking-[0.25em] text-primary/90">
-                      {t("gatheringsCount", { count: total })}
+                      {t("upcomingCount", { count: total })}
                     </span>
                     <span className="h-px w-10 bg-primary/50" />
                   </div>
@@ -99,7 +99,7 @@ export default async function CalendarPage({
                         </h2>
                         <div className="h-px flex-1 bg-gradient-to-r from-primary/40 to-transparent" />
                         <span className="font-serif text-xs uppercase tracking-[0.25em] text-muted-foreground">
-                          {t("classCount", { count: group.events.length })}
+                          {t("eventCount", { count: group.events.length })}
                         </span>
                       </div>
 
@@ -112,7 +112,7 @@ export default async function CalendarPage({
                         />
 
                         {group.events.map((ev) => {
-                          const date = parseLocalDate(ev.date)
+                          const { start: date, range } = calendarDates(ev, locale)
                           const day = format.dateTime(date, { day: "2-digit", timeZone: "UTC" })
                           const weekday = format.dateTime(date, { weekday: "short", timeZone: "UTC" })
                           const isActivation = ev.category === "Activation"
@@ -146,11 +146,11 @@ export default async function CalendarPage({
                                 {/* illuminated date seal */}
                                 <div className="relative flex w-16 flex-shrink-0 flex-col items-center justify-center rounded-md border border-primary/30 bg-background/50 py-2.5 transition-colors group-hover:border-primary/60">
                                   <span className="absolute -inset-1.5 -z-10 rounded-md bg-primary/10 opacity-0 blur-md transition-opacity group-hover:opacity-100" />
-                                  <span className="font-serif text-3xl leading-none text-primary">
-                                    {day}
+                                  <span className={`font-serif leading-none text-primary ${range ? "text-xl" : "text-3xl"}`}>
+                                    {range ? `${day}–${format.dateTime(range.end, { day: "2-digit", timeZone: "UTC" })}` : day}
                                   </span>
-                                  <span className="mt-1.5 text-[0.65rem] uppercase tracking-[0.2em] text-muted-foreground">
-                                    {weekday}
+                                  <span className={`mt-1.5 text-center text-[0.65rem] uppercase text-muted-foreground ${range ? "" : "tracking-[0.2em]"}`}>
+                                    {range ? `${weekday}–${format.dateTime(range.end, { weekday: "short", timeZone: "UTC" })}` : weekday}
                                   </span>
                                 </div>
 
@@ -163,7 +163,9 @@ export default async function CalendarPage({
                                     <h3 className="font-serif text-lg leading-tight tracking-wide text-foreground transition-colors group-hover:text-primary">
                                       {ev.title}
                                     </h3>
-                                    {ev.duration && (
+                                    {range ? (
+                                      <span className="text-sm font-medium text-foreground">{range.label}</span>
+                                    ) : ev.duration && (
                                       <span className="rounded-full border border-primary/25 px-2.5 py-0.5 text-xs uppercase tracking-wider text-primary">
                                         {ev.duration}
                                       </span>
@@ -172,7 +174,7 @@ export default async function CalendarPage({
                                   <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted-foreground">
                                     <span className="inline-flex items-center gap-1.5">
                                       <Clock className="h-3.5 w-3.5 text-primary/70" />
-                                      {ev.time}
+                                      {range ? t("bothDays", { hours: range.hours }) : ev.time}
                                     </span>
                                     <span className="inline-flex items-center gap-1.5">
                                       <MapPin className="h-3.5 w-3.5 text-primary/70" />

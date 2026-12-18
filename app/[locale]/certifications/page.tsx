@@ -15,7 +15,7 @@ export async function generateMetadata({
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: "CertificationsPage" })
   const title = `${t("heading")} | The Path of Initiation Prague`
-  const description = t("subheading")
+  const description = t.markup("introLead", { mms: (text) => text })
   return {
     title,
     description,
@@ -41,30 +41,12 @@ export default async function Certifications({
             <div className="mx-auto max-w-7xl px-6">
               <ScrollReveal>
                 <div className="max-w-4xl mx-auto">
-                  <div className="bg-muted/30 backdrop-blur-sm border border-primary/20 rounded-lg p-12 md:p-16 text-center space-y-8">
+                  <div className="bg-muted/30 backdrop-blur-sm border border-primary/20 rounded-lg p-6 md:p-16 text-center space-y-8">
                     <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl tracking-wide text-primary">
                       {t("heading")}
                     </h1>
                     <div className="h-px w-16 bg-primary mx-auto" />
-                    <h2 className="font-serif text-2xl tracking-wide text-foreground">
-                      {t("subheading")}
-                    </h2>
-                    <p className="text-lg font-serif italic text-foreground leading-relaxed">
-                      {t("everyMorning")}
-                    </p>
-                  </div>
-                </div>
-              </ScrollReveal>
-            </div>
-          </section>
-
-          {/* Introduction Section */}
-          <section className="relative py-24 lg:py-32">
-            <div className="mx-auto max-w-7xl px-6">
-              <ScrollReveal>
-                <div className="max-w-4xl mx-auto">
-                  <div className="bg-muted/60 backdrop-blur-sm border border-primary/20 rounded-lg p-8 md:p-12 space-y-6">
-                    <p className="text-lg italic text-primary font-serif text-center">
+                    <p className="mx-auto max-w-2xl text-lg leading-relaxed text-pretty text-foreground">
                       {t.rich("introLead", {
                         mms: (chunks) => (
                           <a
@@ -78,11 +60,6 @@ export default async function Certifications({
                         ),
                       })}
                     </p>
-                    <div className="border-t border-primary/20 pt-6">
-                      <p className="text-lg leading-relaxed text-foreground text-center">
-                        {t("introBody")}
-                      </p>
-                    </div>
                     <div className="mt-8 flex justify-center">
                       <a
                         href="https://modernmysteryschoolint.com/certified-professionals/"

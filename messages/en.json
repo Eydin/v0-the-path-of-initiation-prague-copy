@@ -252,7 +252,7 @@
     "intro": "There is no single starting point that suits everyone. You may feel drawn to a healing session, curious about a particular teaching, or ready to explore the path of initiation.",
     "start": "Where most people begin",
     "activationAlt": "Glowing DNA strands",
-    "activationBody": "There is more to you than what you've discovered so far. Life Activation is an ancient spiritual practice designed to awaken your innate gifts and reconnect you with your potential.",
+    "activationBody": "Life Activation is an ancient spiritual healing session in the lineage of King Salomon. It includes a personal reading and one to three months of follow-up support.",
     "activationMeta": "One-to-one with Radu or Diana, about 2 hours.",
     "readMore": "Read more",
     "appointment": "By appointment",
@@ -842,11 +842,11 @@
       },
       "readings": {
         "title": "Readings & Guidance",
-        "blurb": "Insight into your purpose, your soul and your path.",
+        "blurb": "Bring a specific question to an Intuitive Reading with Crystal. Choose Chronos to explore your natural strengths, or Life Purpose to explore where you want to direct them. Both Chronos and Life Purpose require Life Activation first.",
         "items": [
-          { "name": "Life Purpose (11th Codon) Reading", "description": "A reading of your divine purpose, your soul's lineage and the gifts you carry, also known as the 11th Codon Reading. Follows a Life Activation." },
-          { "name": "Intuitive Reading with Crystal", "description": "A reading with a crystal that opens access to the wisdom of your Higher Self and guides." },
-          { "name": "Chronos Reading", "description": "Guidance from Chronos on the gifts you were born with, and on the areas of life where you started at a disadvantage." }
+          { "name": "Life Purpose (11th Codon) Reading", "description": "Explore how your gifts and your soul’s lineage relate to your spiritual purpose." },
+          { "name": "Intuitive Reading with Crystal", "description": "Bring a question or decision to explore through a pair of twin crystals. No previous session is needed." },
+          { "name": "Chronos Reading", "description": "Discover how to use the strengths you were born with and work through the challenges you started with." }
         ]
       },
       "bodyWork": {
@@ -1401,9 +1401,7 @@
       "scheduleLead": "See the international schedule over here:",
       "scheduleLinkLabel": "Calendar - Modern Mystery School UK and Europe"
     },
-    "ctaEyebrow": "Begin with a conversation",
     "ctaHeading": "Join the circle",
-    "ctaBody": "If you feel called to learn more about our upcoming gatherings, get precise logistics, or explore how this community can support your personal journey, reach out directly to Radu.",
     "ctaButton": "Contact the Community",
     "badgeInPerson": "In person · Vršovice, Prague 10",
     "badgeFree": "Prayer Evenings are free",
@@ -1481,7 +1479,7 @@
     "packButton": "Ask about the pack",
     "packInquiry": "Hello, I would like to buy the pack of 4 Meditation Evenings.",
     "newHereHeading": "New here?",
-    "newHereBody": "You are welcome at any Prayer Evening or Meditation Evening. After your first visit, our Socialization Evenings are open to you too.",
+    "newHereBody": "Start with meditation or prayer. Social evenings are open to returning guests.",
     "newHereCta": "See the evenings",
     "returningOnly": "Open to you after your first visit",
     "singleLabel": "Single evening",
@@ -1548,16 +1546,11 @@
       ]
     },
     "moreJourneys": "More Student Journeys",
-    "ctaHeading": "Your Journey Can Begin Too",
-    "ctaBody": "Every story above started the same way it can for you — with a single first step. The door is open to those who feel the call.",
-    "ctaButton": "Begin Your Journey"
+    "ctaButton": "Book a Life Activation"
   },
   "CertificationsPage": {
     "heading": "Certifications",
-    "subheading": "Radu and Diana are here to support you in creating a life worth waking up for",
-    "everyMorning": "Every morning",
-    "introLead": "The certifications for the classes, initiations and healing sessions that Radu and Diana offer come from <mms>Modern Mystery School International</mms>.",
-    "introBody": "They have each undergone numerous initiations and trainings to prepare themselves and to be able to hold the energy for the transformation to happen for their students.",
+    "introLead": "Diana and Radu are certified <mms>Modern Mystery School</mms> teachers, healers and Life Activation practitioners. Radu is also a certified Guide and leads Empower Thyself initiations in Prague.",
     "certifiedAlt": "Certified by the Modern Mystery School — The Path of Initiation Prague",
     "qualificationsHeading": "Radu's Qualifications",
     "qualifications": [
@@ -1581,11 +1574,10 @@
     "metaDescription": "Why we do this work, what we offer, and the principles and standards we hold ourselves to: spiritual healing and spiritual development in Prague with Diana and Radu Coman, in the lineage of King Salomon.",
     "heroEyebrow": "The Path of Initiation · Prague",
     "heroHeading": "Our <emphasis>Mission</emphasis>",
-    "intro": "The Path of Initiation is a spiritual healing and spiritual development practice in Prague, run by Diana and Radu Coman. We are certified healers and teachers in the <mms>Modern Mystery School</mms>, working in the <lineage>lineage of King Salomon</lineage>. We teach people to manage and use the powers of their aura, soul and spirit, so they can understand themselves, make clear choices and live with purpose.",
+    "intro": "We’re Diana and Radu Coman, certified healers and teachers with the <mms>Modern Mystery School</mms>. In Prague, we share the teachings and practices of the <lineage>lineage of King Salomon</lineage>.",
     "why": {
       "heading": "Why we do this",
       "body1": "Most people are taught how to manage the outside world: a career, money, a household. Very few are taught how to manage what happens inside: their aura, their soul, their spirit, and the patterns that sit underneath their decisions. That gap costs people their health, their relationships and their sense of direction.",
-      "body2": "The mystery schools have taught these skills for a very long time. Our job is to make that training available in a form that fits a working life in a modern city. We don't see this work as an escape from an ordinary, ambitious life. We see it as what makes that life sustainable.",
       "measure": "We measure our success by one thing: whether the people we work with become more capable of running their own lives."
     },
     "what": {
@@ -1614,7 +1606,7 @@
         },
         {
           "title": "Tools, not dependence",
-          "body": "We judge our work by how well clients manage on their own. Each session and class ends with something you can do yourself."
+          "body": "Each session and class ends with something you can do yourself."
         },
         {
           "title": "Responsibility stays with you",
@@ -1680,7 +1672,7 @@
     },
     "working": {
       "heading": "Working with us",
-      "body1": "The first step is a short consultation call. We ask what brings you to us, explain the options that fit, and answer your questions about content, schedule and cost. If a session or class is the right next step, we book it then. If it isn't, we tell you that too, and point you to what fits better.",
+      "body1": "You can book directly. If you’re unsure which session or class fits your needs, a free 30-minute call can help you decide.",
       "body2": "To arrange a call, message us on WhatsApp at +420 792 908 296 or use the contact form on this website.",
       "whatsappButton": "Message us on WhatsApp",
       "contactButton": "Contact form",
@@ -1786,11 +1778,12 @@
   },
   "CalendarPage": {
     "eyebrow": "The Path Ahead",
-    "heading": "Calendar of Classes",
-    "gatheringsCount": "{count, plural, =0 {No Gatherings Yet} one {# Gathering} other {# Gatherings}} · Next 6 Months",
-    "intro": "Every activation, initiation, workshop and community gathering held in Prague and other international locations over the coming season. Follow the path one step at a time.",
+    "heading": "Classes and gatherings",
+    "upcomingCount": "{count, plural, =0 {No upcoming events} one {# upcoming event} other {# upcoming events}}",
+    "intro": "Find workshops, initiations and community evenings in Prague, along with selected programmes abroad. Times are local to each venue.",
     "empty": "New dates are being scheduled. Please check back soon.",
-    "classCount": "{count, plural, one {# class} other {# classes}}",
+    "eventCount": "{count, plural, one {# event} other {# events}}",
+    "bothDays": "{hours} both days",
     "categories": {
       "Activation": "Activation",
       "Initiation": "Initiation",
@@ -2684,14 +2677,11 @@
     "maxDescription": "A guided system blending ancient yogic technique with modern method to release stress and restore vitality.",
     "heroEyebrow": "Stillness & Devotion",
     "heroTitle": "Meditation and Prayer",
-    "heroSubtitle": "Practices of stillness, prayer and fellowship",
-    "heroTagline": "Meditate, pray and gather with others on the path",
-    "introLead": "Make space for stillness",
-    "introBody": "Whether you come to quiet your mind, to pray, or simply to be among kindred hearts, you will find a place here.",
+    "heroSubtitle": "New to meditation? Join a Max Meditation evening.",
+    "introLead": "To learn a practice you can repeat at home, choose the Sanctuary Meditation Class.",
+    "introBody": "Already know it through the <sanctuary>class</sanctuary> or Empower Thyself? Join the <practice>one-hour guided practice</practice>.",
     "sectionTitle": "Practices",
-    "sectionBlurb": "Guided meditations, prayer and community evenings in Prague.",
     "sanctuaryDescription": "A one-hour guided meditation to return to your Sanctuary and meet your Higher Self. For those who have taken the full class or attended Empower Thyself.",
-    "communityDescription": "Regular evenings of prayer, meditation and fellowship, open to students, initiates and anyone else interested.",
     "ctaHeading": "Not Sure Where to Begin?",
     "ctaBody": "Reach out and we will help you find the practice that fits where you are right now.",
     "inquiry": "Hello, I would like to learn more about meditation and prayer."
@@ -4131,7 +4121,7 @@
       "name": "Free Consultation Call",
       "duration": "30 minutes, on Zoom",
       "price": "Free",
-      "text": "A space to connect with us, share where you are and what you are looking for, and find your right next step together. Whether you're curious about the work or looking for clarity in one area of your life, this call is here for you."
+      "text": "Not sure whether to choose a healing, a reading or a class? Diana and Radu can help you compare them before you book."
     },
     "lifeActivation": {
       "duration": "2 hours, in person",

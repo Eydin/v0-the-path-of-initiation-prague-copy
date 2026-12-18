@@ -198,8 +198,8 @@ Needs Review
 ## PAGE: /calendar
 force-dynamic
 The Path Ahead
-Calendar of Classes
-Every activation, initiation, workshop and community gathering held in Prague and other international locations over the coming season. Follow the path one step at a time.
+Classes and gatherings
+Find workshops, initiations and community evenings in Prague, along with selected programmes abroad. Times are local to each venue.
 New dates are being scheduled. Please check back soon.
 Activation
 Initiation
@@ -253,10 +253,7 @@ Hello, I am interested in the Celestial Code Etheric Reconstruction.
 
 ## PAGE: /certifications
 Certifications
-Radu and Diana are here to support you in creating a life worth waking up for
-Every morning
-The certifications for the classes, initiations and healing sessions that Radu and Diana offer come from Modern Mystery School International .
-They have each undergone numerous initiations and trainings to prepare themselves and to be able to hold the energy for the transformation to happen for their students.
+Diana and Radu are certified Modern Mystery School teachers, healers and Life Activation practitioners. Radu is also a certified Guide and leads Empower Thyself initiations in Prague.
 Certified by the Modern Mystery School — The Path of Initiation Prague
 Radu's Qualifications
 Radu is a certified Guide and Teacher in the lineage of the Modern Mystery School.
@@ -399,9 +396,7 @@ Hello, I would like to learn more about the International Mystery School Communi
 An expansive global circle of practitioners, initiates, and teachers sharing the ancient lineages, values, and spiritual lineage of the Modern Mystery School. Connecting here unlocks international events, global networking with conscious peers, and shared support infrastructures for systemic transformation.
 See the international schedule over here:
 Calendar - Modern Mystery School UK and Europe
-Begin with a conversation
 Join the circle
-If you feel called to learn more about our upcoming gatherings, get precise logistics, or explore how this community can support your personal journey, reach out directly to Radu.
 Contact the Community
 In person · Vršovice, Prague 10
 Prayer Evenings are free
@@ -458,7 +453,7 @@ Pack of 4 evenings
 Ask about the pack
 Hello, I would like to buy the pack of 4 Meditation Evenings.
 New here?
-You are welcome at any Prayer Evening or Meditation Evening. After your first visit, our Socialization Evenings are open to you too.
+Start with meditation or prayer. Social evenings are open to returning guests.
 See the evenings
 Open to you after your first visit
 Single evening
@@ -986,7 +981,7 @@ Book a Free Call
 Learn more
 Free Consultation Call
 30 minutes, on Zoom
-A space to connect with us, share where you are and what you are looking for, and find your right next step together. Whether you're curious about the work or looking for clarity in one area of your life, this call is here for you.
+Not sure whether to choose a healing, a reading or a class? Diana and Radu can help you compare them before you book.
 2 hours, in person
 8.500 CZK
 Activates 22 of your 24 strands of DNA, so you can hold more Light and step into your highest potential. The first step for most people.
@@ -1109,13 +1104,13 @@ A sacred ceremony with the energy of the Goddess Isis that releases old emotiona
 Remote Healings
 Receive healing from wherever you are, anywhere in the world.
 Readings & Guidance
-Insight into your purpose, your soul and your path.
+Bring a specific question to an Intuitive Reading with Crystal. Choose Chronos to explore your natural strengths, or Life Purpose to explore where you want to direct them. Both Chronos and Life Purpose require Life Activation first.
 Life Purpose (11th Codon) Reading
-A reading of your divine purpose, your soul's lineage and the gifts you carry, also known as the 11th Codon Reading. Follows a Life Activation.
+Explore how your gifts and your soul’s lineage relate to your spiritual purpose.
 Intuitive Reading with Crystal
-A reading with a crystal that opens access to the wisdom of your Higher Self and guides.
+Bring a question or decision to explore through a pair of twin crystals. No previous session is needed.
 Chronos Reading
-Guidance from Chronos on the gifts you were born with, and on the areas of life where you started at a disadvantage.
+Discover how to use the strengths you were born with and work through the challenges you started with.
 Body, Meridians & Chakras
 Restoring flow and balance in your body, your meridians and your energy centres.
 Laser Light Healing
@@ -1642,14 +1637,11 @@ community#socialization-evening
 A guided system blending ancient yogic technique with modern method to release stress and restore vitality.
 Stillness & Devotion
 Meditation and Prayer
-Practices of stillness, prayer and fellowship
-Meditate, pray and gather with others on the path
-Make space for stillness
-Whether you come to quiet your mind, to pray, or simply to be among kindred hearts, you will find a place here.
+New to meditation? Join a Max Meditation evening.
+To learn a practice you can repeat at home, choose the Sanctuary Meditation Class.
+Already know it through the class or Empower Thyself? Join the one-hour guided practice .
 Practices
-Guided meditations, prayer and community evenings in Prague.
 A one-hour guided meditation to return to your Sanctuary and meet your Higher Self. For those who have taken the full class or attended Empower Thyself.
-Regular evenings of prayer, meditation and fellowship, open to students, initiates and anyone else interested.
 Not Sure Where to Begin?
 Reach out and we will help you find the practice that fits where you are right now.
 Hello, I would like to learn more about meditation and prayer.
@@ -1707,9 +1699,7 @@ Hello, I would like to learn more about the International Mystery School Communi
 An expansive global circle of practitioners, initiates, and teachers sharing the ancient lineages, values, and spiritual lineage of the Modern Mystery School. Connecting here unlocks international events, global networking with conscious peers, and shared support infrastructures for systemic transformation.
 See the international schedule over here:
 Calendar - Modern Mystery School UK and Europe
-Begin with a conversation
 Join the circle
-If you feel called to learn more about our upcoming gatherings, get precise logistics, or explore how this community can support your personal journey, reach out directly to Radu.
 Contact the Community
 In person · Vršovice, Prague 10
 Prayer Evenings are free
@@ -1766,7 +1756,7 @@ Pack of 4 evenings
 Ask about the pack
 Hello, I would like to buy the pack of 4 Meditation Evenings.
 New here?
-You are welcome at any Prayer Evening or Meditation Evening. After your first visit, our Socialization Evenings are open to you too.
+Start with meditation or prayer. Social evenings are open to returning guests.
 See the evenings
 Open to you after your first visit
 Single evening
@@ -1946,10 +1936,9 @@ Our Mission | The Path of Initiation Prague
 Why we do this work, what we offer, and the principles and standards we hold ourselves to: spiritual healing and spiritual development in Prague with Diana and Radu Coman, in the lineage of King Salomon.
 The Path of Initiation · Prague
 Our Mission
-The Path of Initiation is a spiritual healing and spiritual development practice in Prague, run by Diana and Radu Coman. We are certified healers and teachers in the Modern Mystery School , working in the lineage of King Salomon . We teach people to manage and use the powers of their aura, soul and spirit, so they can understand themselves, make clear choices and live with purpose.
+We’re Diana and Radu Coman, certified healers and teachers with the Modern Mystery School . In Prague, we share the teachings and practices of the lineage of King Salomon .
 Why we do this
 Most people are taught how to manage the outside world: a career, money, a household. Very few are taught how to manage what happens inside: their aura, their soul, their spirit, and the patterns that sit underneath their decisions. That gap costs people their health, their relationships and their sense of direction.
-The mystery schools have taught these skills for a very long time. Our job is to make that training available in a form that fits a working life in a modern city. We don't see this work as an escape from an ordinary, ambitious life. We see it as what makes that life sustainable.
 We measure our success by one thing: whether the people we work with become more capable of running their own lives.
 What we do
 One-to-one sessions
@@ -1964,7 +1953,7 @@ Five principles guide how we work.
 Self-knowledge first
 Every method we teach serves one aim: helping you understand how you think, react and choose. “Know thyself” is the oldest instruction of the mystery schools, and it is still the most practical one.
 Tools, not dependence
-We judge our work by how well clients manage on their own. Each session and class ends with something you can do yourself.
+Each session and class ends with something you can do yourself.
 Responsibility stays with you
 We don't make decisions for clients, and we don't promise outcomes. We provide methods and guidance. What you do with them is your choice, and your results follow from it.
 Discernment over belief
@@ -1998,7 +1987,7 @@ A major decision or transition
 A long-standing interest in spiritual development, and a wish to study it properly within a structured tradition
 Some clients come for a single session. Others go on to train with us, and some continue further within the school, including training as healers.
 Working with us
-The first step is a short consultation call. We ask what brings you to us, explain the options that fit, and answer your questions about content, schedule and cost. If a session or class is the right next step, we book it then. If it isn't, we tell you that too, and point you to what fits better.
+You can book directly. If you’re unsure which session or class fits your needs, a free 30-minute call can help you decide.
 To arrange a call, message us on WhatsApp at +420 792 908 296 or use the contact form on this website.
 Message us on WhatsApp
 Contact form
@@ -2849,9 +2838,7 @@ How have the tools and practices helped you?
 The work with the body, with moon cycles, with rituals, with meditation—it's so important. It's not easy, it's really hard, but when you put it inside and work with yourself, you get it.
 I'm so thankful that I was made to feel safe to be the way I am, who I am. It made me feel like I could trust myself again and remember who I am.
 More Student Journeys
-Your Journey Can Begin Too
-Every story above started the same way it can for you — with a single first step. The door is open to those who feel the call.
-Begin Your Journey
+Book a Life Activation
 
 ## PAGE: /treating-negative-habits
 center 30%
@@ -3070,8 +3057,8 @@ Reserve a place
 New dates are on their way. Check the calendar or write to us!
 See the full calendar
 The Path Ahead
-Calendar of Classes
-Every activation, initiation, workshop and community gathering held in Prague and other international locations over the coming season. Follow the path one step at a time.
+Classes and gatherings
+Find workshops, initiations and community evenings in Prague, along with selected programmes abroad. Times are local to each venue.
 New dates are being scheduled. Please check back soon.
 Activation
 Initiation
@@ -3116,9 +3103,7 @@ Hello, I would like to learn more about the International Mystery School Communi
 An expansive global circle of practitioners, initiates, and teachers sharing the ancient lineages, values, and spiritual lineage of the Modern Mystery School. Connecting here unlocks international events, global networking with conscious peers, and shared support infrastructures for systemic transformation.
 See the international schedule over here:
 Calendar - Modern Mystery School UK and Europe
-Begin with a conversation
 Join the circle
-If you feel called to learn more about our upcoming gatherings, get precise logistics, or explore how this community can support your personal journey, reach out directly to Radu.
 Contact the Community
 In person · Vršovice, Prague 10
 Prayer Evenings are free
@@ -3175,7 +3160,7 @@ Pack of 4 evenings
 Ask about the pack
 Hello, I would like to buy the pack of 4 Meditation Evenings.
 New here?
-You are welcome at any Prayer Evening or Meditation Evening. After your first visit, our Socialization Evenings are open to you too.
+Start with meditation or prayer. Social evenings are open to returning guests.
 See the evenings
 Open to you after your first visit
 Single evening
@@ -3594,7 +3579,7 @@ Where to begin
 There is no single starting point that suits everyone. You may feel drawn to a healing session, curious about a particular teaching, or ready to explore the path of initiation.
 Where most people begin
 Glowing DNA strands
-There is more to you than what you've discovered so far. Life Activation is an ancient spiritual practice designed to awaken your innate gifts and reconnect you with your potential.
+Life Activation is an ancient spiritual healing session in the lineage of King Salomon. It includes a personal reading and one to three months of follow-up support.
 One-to-one with Radu or Diana, about 2 hours.
 Read more
 By appointment
