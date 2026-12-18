@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { HealingSessionPage, healingSessionMetadata } from "@/components/healing-session-page"
+import { CRYSTAL_HEALING_PACKAGE } from "@/lib/package-pricing"
 
 const config = {
   namespace: "CrystalHealing",
@@ -8,9 +9,8 @@ const config = {
   heroImage: "amethyst-geode.jpg",
   heroPosition: "center 50%",
   heroCaption: "Amethyst geode · photo by Calvin Chai, Unsplash",
-  investment: "3.669 CZK",
   relatedHref: "/sacred-rites-healing",
-  calEmbed: { link: "all/crystal-healing", namespace: "crystal-healing" },
+  optionSlugs: ["crystal-healing", CRYSTAL_HEALING_PACKAGE.slug],
 }
 
 export function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {

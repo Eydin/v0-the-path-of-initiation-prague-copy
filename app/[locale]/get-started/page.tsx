@@ -3,11 +3,11 @@ import { getTranslations } from "next-intl/server"
 import { Clock } from "lucide-react"
 import { Link } from "@/i18n/navigation"
 import { BRAND } from "@/lib/brand-names"
-import { ModalityShell, ModalityHero, Panel, Body, WhatsAppButton } from "@/components/modality"
+import { ModalityShell, ModalityHero, Panel, Body } from "@/components/modality"
 import { BookLink } from "@/components/book-link"
 import { ScrollReveal } from "@/components/scroll-reveal"
 
-// "Let's get started": our main sessions, each with its Cal.com booking (the Packages page leads here).
+// "Let's get started": our main sessions, each with its Cal.com booking.
 // The free 30-minute call is the Cal.com event "30min" (see lib/cal.ts).
 
 export async function generateMetadata({
@@ -29,6 +29,7 @@ export async function generateMetadata({
 export default async function GetStarted({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: "GetStartedPage" })
+  const shared = await getTranslations({ locale })
   const title = async (ns: string) => (await getTranslations({ locale, namespace: ns }))("heroTitle")
 
   const sessions = [
@@ -88,8 +89,9 @@ export default async function GetStarted({ params }: { params: Promise<{ locale:
       <Panel className="text-center">
         <h2 className="font-serif text-3xl tracking-wide text-primary md:text-4xl">{t("packageHeading")}</h2>
         <Body>{t("packageBody")}</Body>
-        <div className="flex justify-center pt-2">
-          <WhatsAppButton text={t("inquiry")} />
+        <div className="flex flex-wrap justify-center gap-6 pt-2">
+          <Link href="/packages#packages" className="text-primary underline underline-offset-4">{shared("Header.nav.packages")}</Link>
+          <Link href="/healing-packages#packages" className="text-primary underline underline-offset-4">{shared("Header.nav.healingPackages")}</Link>
         </div>
       </Panel>
     </ModalityShell>

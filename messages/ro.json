@@ -2327,13 +2327,13 @@
       },
       {
         "q": "O pot combina cu o altă vindecare?",
-        "a": "Da. Pachetul de vindecare cu cristale îți oferă două vindecări, această Ancient Crystal Healing și <link>Sacred Geometry Sacred Rites Healing</link>, pentru 4.444 CZK, în loc să le rezervi separat. Detaliile le stabilim împreună cu tine.",
+        "a": "Da. Pachetul de vindecare cu cristale include această vindecare și <link>Sacred Geometry Sacred Rites Healing</link>, în două ședințe separate de câte o oră. Când programezi prima ședință, achiți 4.444 CZK pentru ambele. Stabilim împreună ordinea și data celei de-a doua ședințe.",
         "href": "/sacred-rites-healing"
       }
     ],
     "bookingTitle": "Odihnă și refacere",
     "duration": "60 de minute",
-    "bookingNote": "Individual, în persoană la Praga (Vršovice). Alege o oră și plătește în siguranță online — programarea ta este confirmată imediat prin e-mail.",
+    "bookingNote": "Ambele opțiuni sunt disponibile în persoană la Praga (Vršovice).",
     "inquiry": "Bună, sunt interesat(ă) de Sacred Geometry Ancient Crystal Healing.",
     "originEyebrow": "Originea",
     "originHeading": "O vindecare din străvechiul Mu",
@@ -2349,14 +2349,15 @@
       {
         "name": "Ședință individuală",
         "meta": "1 oră · 3.669 CZK",
-        "includes": "Doar Sacred Geometry Ancient Crystal Healing."
+        "includes": "Doar Sacred Geometry Ancient Crystal Healing.",
+        "bookLabel": "Rezervă o singură ședință"
       },
       {
         "name": "Pachetul de vindecare cu cristale",
-        "meta": "2 ore · 4.444 CZK",
-        "includes": "Două vindecări la preț redus: Sacred Geometry Ancient Crystal Healing și <link>Sacred Geometry Sacred Rites Healing</link>. Detaliile le stabilim împreună cu tine.",
+        "meta": "2 ședințe separate de câte 1 oră · 4.444 CZK",
+        "includes": "Această vindecare și <link>Sacred Geometry Sacred Rites Healing</link>, în două ședințe separate. Le achiți pe amândouă când o programezi pe prima. Stabilim împreună ordinea și data celei de-a doua ședințe.",
         "href": "/sacred-rites-healing",
-        "linkLabel": "Despre Sacred Rites Healing"
+        "bookLabel": "Rezervă pachetul"
       }
     ],
     "relatedHeading": "Descoperă Sacred Rites Healing",
@@ -2399,7 +2400,7 @@
       },
       {
         "q": "O pot combina cu o altă vindecare?",
-        "a": "Da. Pachetul de vindecare cu cristale îți oferă două vindecări, această Sacred Rites Healing și <link>Sacred Geometry Ancient Crystal Healing</link>, pentru 4.444 CZK, în loc să le rezervi separat. Detaliile le stabilim împreună cu tine.",
+        "a": "Da. Pachetul de vindecare cu cristale include această vindecare și <link>Sacred Geometry Ancient Crystal Healing</link>, în două ședințe separate de câte o oră. Când programezi prima ședință, achiți 4.444 CZK pentru ambele. Stabilim împreună ordinea și data celei de-a doua ședințe.",
         "href": "/crystal-healing"
       },
       {
@@ -2413,14 +2414,15 @@
       {
         "name": "Ședință individuală",
         "meta": "1 oră · 3.669 CZK",
-        "includes": "Doar Sacred Geometry Sacred Rites Healing."
+        "includes": "Doar Sacred Geometry Sacred Rites Healing.",
+        "bookLabel": "Rezervă o singură ședință"
       },
       {
         "name": "Pachetul de vindecare cu cristale",
-        "meta": "2 ore · 4.444 CZK",
-        "includes": "Două vindecări la preț redus: Sacred Geometry Sacred Rites Healing și <link>Sacred Geometry Ancient Crystal Healing</link>. Detaliile le stabilim împreună cu tine.",
+        "meta": "2 ședințe separate de câte 1 oră · 4.444 CZK",
+        "includes": "Această vindecare și <link>Sacred Geometry Ancient Crystal Healing</link>, în două ședințe separate. Le achiți pe amândouă când o programezi pe prima. Stabilim împreună ordinea și data celei de-a doua ședințe.",
         "href": "/crystal-healing",
-        "linkLabel": "Despre Ancient Crystal Healing"
+        "bookLabel": "Rezervă pachetul"
       }
     ],
     "relatedHeading": "Combin-o cu cristalele",
@@ -2428,7 +2430,7 @@
     "relatedCta": "Descoperă Ancient Crystal Healing",
     "bookingTitle": "Vindecare și reînnoire",
     "duration": "60 de minute",
-    "bookingNote": "Individual, în persoană la Praga (Vršovice). Alege o oră și plătește în siguranță online — programarea ta este confirmată imediat prin e-mail.",
+    "bookingNote": "Ambele opțiuni sunt disponibile în persoană la Praga (Vršovice).",
     "inquiry": "Bună, sunt interesat(ă) de Sacred Geometry Sacred Rites Healing.",
     "originEyebrow": "Originea",
     "originHeading": "Un ritual cu cristale din Sacred Geometry II",
@@ -4032,8 +4034,12 @@
     "bookingNote": "Înainte de a începe seria, trebuie să primești Life Activation. Participarea la Empower Thyself este și ea obligatorie, fie înainte de serie, fie pe parcursul ei. Achită toate cele zece întâlniri când rezervi consultația la Praga (Vršovice). La consultație vei stabili cu Radu datele celor nouă ședințe de vindecare.",
     "inquiry": "Bună, sunt interesat(ă) de Regiunea Aurică King Salomon Healing Modality."
   },
+  "PackageBooking": {
+    "firstSession": "Prima ședință la Praga: {session}",
+    "paymentNote": "Când programezi prima ședință, achiți întregul pachet. Vom stabili împreună celelalte date.",
+    "bookAndPay": "Rezervă și plătește"
+  },
   "PackagesPage": {
-    "callAboutPackage": "Programează o discuție gratuită de 30 de minute despre pachetul {name}",
     "heroEyebrow": "Pentru cei pregătiți să se dedice călătoriei lor",
     "heroTitle": "Pachete",
     "heroSubtitle": "Un drum clar de vindecare și stăpânire de sine, parcurs ca o singură călătorie",
@@ -4041,10 +4047,10 @@
     "whyBody1": "Pachetele noastre sunt create pentru cei care simt că sunt pregătiți să se dedice pe deplin călătoriei lor. Ele reunesc sesiuni și cursuri puternice într-o ordine care s-a dovedit iar și iar, astfel încât fiecare pas te pregătește pentru următorul. Dacă îți iei în serios vindecarea și stăpânirea de sine, un pachet este cel mai susținător mod de a-ți începe transformarea.",
     "whyBody2": "Când îți oferi un drum clar, schimbările merg mai adânc: un sens mai puternic al scopului, o înțelegere mai clară a cine ești și un nou mod de a fi, cu mai multă bucurie, abundență și Lumină în viața ta.",
     "includedInEmpower": "Inclus în {brand}",
+    "pricingNote": "Aplicăm o reducere de 10% la suma prețurilor individuale, apoi rotunjim prețul pachetului în sus la următoarea sută de CZK. Economiile afișate se calculează pe baza prețului final.",
     "empowerItem": "{brand} + Inițiere (curs de 2 zile)",
     "kshmItem": "{name} (10 sesiuni)",
     "save": "Economisești {amount}",
-    "getStarted": "Să începem",
     "awaken": {
       "eyebrow": "Începutul",
       "name": "Trezire",
@@ -4075,11 +4081,9 @@
     "whyHeading": "De ce un pachet de vindecare?",
     "whyStatement": "Unele lucruri se vindecă în straturi.",
     "whyBody1": "Fiecare sesiune de vindecare este puternică în sine. Unele tipare stau însă mai adânc: o rană veche, un obicei care tot revine, o oboseală pe care odihna nu o atinge. Pachetele noastre de vindecare reunesc sesiuni care se susțin una pe alta, astfel încât fiecare pregătește terenul pentru următoarea.",
-    "whyBody2": "Împreună găsim ordinea și ritmul potrivit pentru sesiunile tale, ca să ai timp să integrezi fiecare pas și să simți schimbarea în viața de zi cu zi.",
+    "whyBody2": "Vom stabili împreună datele următoarelor ședințe, ca să ai timp să observi ce se schimbă între ele.",
     "whyBody3": "Scrie-ne cu orice întrebare. Vorbim cu drag despre asta împreună.",
     "save": "Economisești {amount} · {pct}%",
-    "getStarted": "Să începem",
-    "start": "Bună, aș dori să încep pachetul {name}.",
     "activation": {
       "eyebrow": "Aici încep cei mai mulți",
       "name": "Calea activării"
@@ -4095,6 +4099,11 @@
     "vitality": {
       "eyebrow": "Pentru energia ta",
       "name": "Vitalitate"
+    },
+    "crystal": {
+      "eyebrow": "Două ședințe separate de câte o oră",
+      "name": "Pachetul de vindecare cu cristale",
+      "order": "Stabilim împreună cu care dintre cele două vindecări începem"
     },
     "customHeading": "Un pachet creat pentru tine",
     "customBody": "Creăm și pachete de vindecare după nevoile tale. Spune-ne prin ce treci și vom contura împreună un drum.",
@@ -4137,7 +4146,6 @@
       "text": "Ai făcut deja o ședință de Life Activation? Programează ședința de Full Spirit Activation la șase săptămâni până la trei luni după Life Activation. Dacă a trecut mai mult timp, vorbește cu noi înainte să alegi o dată."
     },
     "packageHeading": "Ți-ai ales un pachet?",
-    "packageBody": "Scrie-ne ce pachet ai ales. Îți planificăm sesiunile și cursurile împreună.",
-    "inquiry": "Bună, aș dori să încep cu unul dintre pachetele voastre."
+    "packageBody": "Alege pachetul de mai jos pentru a-l achita integral și a programa prima ședință la Praga. Vom stabili împreună celelalte date."
   }
 }

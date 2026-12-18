@@ -2327,13 +2327,13 @@
       },
       {
         "q": "Mohu ho spojit s jiným léčením?",
-        "a": "Ano. Balíček krystalového léčení vám dá dvě léčení, toto Ancient Crystal Healing a <link>Sacred Geometry Sacred Rites Healing</link>, za 4.444 CZK, místo abyste si každé rezervovali zvlášť. Podrobnosti domluvíme s vámi.",
+        "a": "Ano. Balíček krystalového léčení zahrnuje toto léčení a <link>Sacred Geometry Sacred Rites Healing</link> ve dvou samostatných hodinových sezeních. Při rezervaci prvního sezení zaplatíte za obě celkem 4.444 CZK. Pořadí léčení a druhý termín domluvíme společně.",
         "href": "/sacred-rites-healing"
       }
     ],
     "bookingTitle": "Odpočinek a obnova",
     "duration": "60 minut",
-    "bookingNote": "Individuálně, osobně v Praze (Vršovice). Vyberte si termín a zaplaťte bezpečně online — vaše rezervace je okamžitě potvrzena e-mailem.",
+    "bookingNote": "Obě možnosti probíhají osobně v Praze ve Vršovicích.",
     "inquiry": "Dobrý den, mám zájem o Sacred Geometry Ancient Crystal Healing.",
     "originEyebrow": "Původ",
     "originHeading": "Léčení z dávného Mu",
@@ -2349,14 +2349,15 @@
       {
         "name": "Jednotlivé sezení",
         "meta": "1 hodina · 3.669 CZK",
-        "includes": "Samotné léčení Sacred Geometry Ancient Crystal Healing."
+        "includes": "Samotné léčení Sacred Geometry Ancient Crystal Healing.",
+        "bookLabel": "Rezervovat jedno sezení"
       },
       {
         "name": "Balíček krystalového léčení",
-        "meta": "2 hodiny · 4.444 CZK",
-        "includes": "Dvě léčení za sníženou cenu: Sacred Geometry Ancient Crystal Healing a <link>Sacred Geometry Sacred Rites Healing</link>. Podrobnosti domluvíme s vámi.",
+        "meta": "2 samostatná hodinová sezení · 4.444 CZK",
+        "includes": "Toto léčení a <link>Sacred Geometry Sacred Rites Healing</link> ve dvou samostatných termínech. Při rezervaci prvního sezení zaplatíte za obě. Pořadí a druhý termín domluvíme společně.",
         "href": "/sacred-rites-healing",
-        "linkLabel": "O Sacred Rites Healing"
+        "bookLabel": "Rezervovat balíček"
       }
     ],
     "relatedHeading": "Objevte Sacred Rites Healing",
@@ -2399,7 +2400,7 @@
       },
       {
         "q": "Mohu ho spojit s jiným léčením?",
-        "a": "Ano. Balíček krystalového léčení vám dá dvě léčení, toto Sacred Rites Healing a <link>Sacred Geometry Ancient Crystal Healing</link>, za 4.444 CZK, místo abyste si každé rezervovali zvlášť. Podrobnosti domluvíme s vámi.",
+        "a": "Ano. Balíček krystalového léčení zahrnuje toto léčení a <link>Sacred Geometry Ancient Crystal Healing</link> ve dvou samostatných hodinových sezeních. Při rezervaci prvního sezení zaplatíte za obě celkem 4.444 CZK. Pořadí léčení a druhý termín domluvíme společně.",
         "href": "/crystal-healing"
       },
       {
@@ -2413,14 +2414,15 @@
       {
         "name": "Jednotlivé sezení",
         "meta": "1 hodina · 3.669 CZK",
-        "includes": "Samotné léčení Sacred Geometry Sacred Rites Healing."
+        "includes": "Samotné léčení Sacred Geometry Sacred Rites Healing.",
+        "bookLabel": "Rezervovat jedno sezení"
       },
       {
         "name": "Balíček krystalového léčení",
-        "meta": "2 hodiny · 4.444 CZK",
-        "includes": "Dvě léčení za sníženou cenu: Sacred Geometry Sacred Rites Healing a <link>Sacred Geometry Ancient Crystal Healing</link>. Podrobnosti domluvíme s vámi.",
+        "meta": "2 samostatná hodinová sezení · 4.444 CZK",
+        "includes": "Toto léčení a <link>Sacred Geometry Ancient Crystal Healing</link> ve dvou samostatných termínech. Při rezervaci prvního sezení zaplatíte za obě. Pořadí a druhý termín domluvíme společně.",
         "href": "/crystal-healing",
-        "linkLabel": "O Ancient Crystal Healing"
+        "bookLabel": "Rezervovat balíček"
       }
     ],
     "relatedHeading": "Spojte ho s krystaly",
@@ -2428,7 +2430,7 @@
     "relatedCta": "Prozkoumat Ancient Crystal Healing",
     "bookingTitle": "Uzdravení a obnova",
     "duration": "60 minut",
-    "bookingNote": "Individuálně, osobně v Praze (Vršovice). Vyberte si termín a zaplaťte bezpečně online — vaše rezervace je okamžitě potvrzena e-mailem.",
+    "bookingNote": "Obě možnosti probíhají osobně v Praze ve Vršovicích.",
     "inquiry": "Dobrý den, mám zájem o Sacred Geometry Sacred Rites Healing.",
     "originEyebrow": "Původ",
     "originHeading": "Krystalový rituál ze Sacred Geometry II",
@@ -4032,8 +4034,12 @@
     "bookingNote": "Před zahájením série je nutné absolvovat Life Activation. Povinný je také kurz Empower Thyself, který můžete absolvovat před sérií nebo v jejím průběhu. Při rezervaci úvodní konzultace v Praze (Vršovicích) zaplatíte za všech deset setkání. Termíny devíti léčebných sezení s vámi Radu domluví při konzultaci.",
     "inquiry": "Dobrý den, mám zájem o aurickou oblast King Salomon Healing Modality."
   },
+  "PackageBooking": {
+    "firstSession": "První sezení v Praze: {session}",
+    "paymentNote": "Při rezervaci prvního sezení zaplatíte za celý balíček. Další termíny domluvíme společně.",
+    "bookAndPay": "Rezervovat a zaplatit"
+  },
   "PackagesPage": {
-    "callAboutPackage": "Rezervujte si bezplatný 30minutový hovor o balíčku {name}",
     "heroEyebrow": "Pro ty, kdo jsou připraveni oddat se své cestě",
     "heroTitle": "Balíčky",
     "heroSubtitle": "Jasná cesta uzdravení a sebeovládání, prožitá jako jedna pouť",
@@ -4041,10 +4047,10 @@
     "whyBody1": "Naše balíčky jsou vytvořeny pro ty, kdo cítí, že jsou připraveni plně se oddat své cestě. Spojují mocná sezení a kurzy v pořadí, které se znovu a znovu osvědčuje, takže každý krok vás připraví na ten další. Pokud to se svým uzdravením a sebeovládáním myslíte vážně, je balíček tím nejpodporujícím způsobem, jak začít svou proměnu.",
     "whyBody2": "Když si dopřejete jasnou cestu, proměny jdou hlouběji: silnější pocit smyslu, jasnější vědomí toho, kým jste, a nový způsob bytí, s více radostí, hojností a Světlem ve vašem životě.",
     "includedInEmpower": "Zahrnuto v {brand}",
+    "pricingNote": "Od součtu jednotlivých cen odečteme 10 % a cenu balíčku zaokrouhlíme nahoru na celé stokoruny. Uvedená úspora vychází z konečné ceny.",
     "empowerItem": "{brand} + iniciace (dvoudenní kurz)",
     "kshmItem": "{name} (10 sezení)",
     "save": "Ušetříte {amount}",
-    "getStarted": "Začněme",
     "awaken": {
       "eyebrow": "Začátek",
       "name": "Probuzení",
@@ -4075,11 +4081,9 @@
     "whyHeading": "Proč léčebný balíček?",
     "whyStatement": "Některé věci se léčí ve vrstvách.",
     "whyBody1": "Každé léčebné sezení je samo o sobě mocné. Některé vzorce však leží hlouběji: stará bolest, zvyk, který se stále vrací, únava, na kterou odpočinek nestačí. Naše léčebné balíčky spojují sezení, která se navzájem podporují, takže každé z nich připraví půdu pro to další.",
-    "whyBody2": "Společně najdeme správné pořadí a tempo vašich sezení, abyste měli čas každý krok integrovat a pocítit změnu ve svém každodenním životě.",
+    "whyBody2": "Další termíny společně naplánujeme tak, abyste měli čas vnímat, co se mezi jednotlivými sezeními mění.",
     "whyBody3": "S jakoukoli otázkou se na nás obraťte. Rádi si o tom s vámi promluvíme.",
     "save": "Ušetříte {amount} · {pct} %",
-    "getStarted": "Pojďme začít",
-    "start": "Dobrý den, rád/a bych začal/a s balíčkem {name}.",
     "activation": {
       "eyebrow": "Zde většina lidí začíná",
       "name": "Cesta aktivace"
@@ -4095,6 +4099,11 @@
     "vitality": {
       "eyebrow": "Pro vaši energii",
       "name": "Vitalita"
+    },
+    "crystal": {
+      "eyebrow": "Dvě samostatná hodinová sezení",
+      "name": "Balíček krystalového léčení",
+      "order": "Pořadí obou léčení domluvíme společně"
     },
     "customHeading": "Balíček vytvořený pro vás",
     "customBody": "Vytváříme také léčebné balíčky podle vašich potřeb. Řekněte nám, čím procházíte, a společně vytvoříme cestu pro vás.",
@@ -4137,7 +4146,6 @@
       "text": "Máte už za sebou Life Activation? Zvolte si termín Full Spirit Activation šest týdnů až tři měsíce po Life Activation. Pokud uplynula delší doba, ozvěte se nám před rezervací."
     },
     "packageHeading": "Vybrali jste si balíček?",
-    "packageBody": "Napište nám, který balíček jste si vybrali. Vaše sezení a kurzy naplánujeme společně s vámi.",
-    "inquiry": "Dobrý den, rád/a bych začal/a s jedním z vašich balíčků."
+    "packageBody": "Vyberte si níže balíček, zaplaťte za něj v plné výši a rezervujte si první sezení v Praze. Další termíny domluvíme společně."
   }
 }

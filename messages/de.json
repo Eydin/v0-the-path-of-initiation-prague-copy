@@ -2327,13 +2327,13 @@
       },
       {
         "q": "Kann ich sie mit einer anderen Heilung verbinden?",
-        "a": "Ja. Das Kristallheilungs-Paket gibt dir zwei Heilungen, diese Ancient Crystal Healing und die <link>Sacred Geometry Sacred Rites Healing</link>, für 4.444 CZK, statt jede einzeln zu buchen. Die Einzelheiten besprechen wir mit dir.",
+        "a": "Ja. Das Kristallheilungs-Paket umfasst diese Heilung und <link>Sacred Geometry Sacred Rites Healing</link> in zwei separaten Sitzungen von je einer Stunde. Bei der Buchung des ersten Termins bezahlst du insgesamt 4.444 CZK für beide. Die Reihenfolge und den zweiten Termin vereinbaren wir mit dir.",
         "href": "/sacred-rites-healing"
       }
     ],
     "bookingTitle": "Ruhen und Erneuern",
     "duration": "60 Minuten",
-    "bookingNote": "Einzelsitzung, persönlich in Prag (Vršovice). Wähle einen Termin und bezahle sicher online — deine Buchung wird sofort per E-Mail bestätigt.",
+    "bookingNote": "Beide Angebote finden vor Ort in Prag (Vršovice) statt.",
     "inquiry": "Hallo, ich interessiere mich für die Sacred Geometry Ancient Crystal Healing.",
     "originEyebrow": "Der Ursprung",
     "originHeading": "Eine Heilung aus dem alten Mu",
@@ -2349,14 +2349,15 @@
       {
         "name": "Einzelsitzung",
         "meta": "1 Stunde · 3.669 CZK",
-        "includes": "Die Sacred Geometry Ancient Crystal Healing für sich allein."
+        "includes": "Die Sacred Geometry Ancient Crystal Healing für sich allein.",
+        "bookLabel": "Einzelsitzung buchen"
       },
       {
         "name": "Kristallheilungs-Paket",
-        "meta": "2 Stunden · 4.444 CZK",
-        "includes": "Zwei Heilungen zu einem reduzierten Preis: die Sacred Geometry Ancient Crystal Healing und die <link>Sacred Geometry Sacred Rites Healing</link>. Die Einzelheiten besprechen wir mit dir.",
+        "meta": "2 separate Termine à 1 Stunde · 4.444 CZK",
+        "includes": "Diese Heilung und <link>Sacred Geometry Sacred Rites Healing</link> an zwei getrennten Terminen. Beim Buchen des ersten Termins bezahlst du beide Sitzungen. Die Reihenfolge und den zweiten Termin vereinbaren wir mit dir.",
         "href": "/sacred-rites-healing",
-        "linkLabel": "Über die Sacred Rites Healing"
+        "bookLabel": "Paket buchen"
       }
     ],
     "relatedHeading": "Entdecke die Sacred Rites Healing",
@@ -2399,7 +2400,7 @@
       },
       {
         "q": "Kann ich sie mit einer anderen Heilung verbinden?",
-        "a": "Ja. Das Kristallheilungs-Paket gibt dir zwei Heilungen, diese Sacred Rites Healing und die <link>Sacred Geometry Ancient Crystal Healing</link>, für 4.444 CZK, statt jede einzeln zu buchen. Die Einzelheiten besprechen wir mit dir.",
+        "a": "Ja. Das Kristallheilungs-Paket umfasst diese Heilung und <link>Sacred Geometry Ancient Crystal Healing</link> in zwei separaten Sitzungen von je einer Stunde. Bei der Buchung des ersten Termins bezahlst du insgesamt 4.444 CZK für beide. Die Reihenfolge und den zweiten Termin vereinbaren wir mit dir.",
         "href": "/crystal-healing"
       },
       {
@@ -2413,14 +2414,15 @@
       {
         "name": "Einzelsitzung",
         "meta": "1 Stunde · 3.669 CZK",
-        "includes": "Die Sacred Geometry Sacred Rites Healing für sich allein."
+        "includes": "Die Sacred Geometry Sacred Rites Healing für sich allein.",
+        "bookLabel": "Einzelsitzung buchen"
       },
       {
         "name": "Kristallheilungs-Paket",
-        "meta": "2 Stunden · 4.444 CZK",
-        "includes": "Zwei Heilungen zu einem reduzierten Preis: die Sacred Geometry Sacred Rites Healing und die <link>Sacred Geometry Ancient Crystal Healing</link>. Die Einzelheiten besprechen wir mit dir.",
+        "meta": "2 separate Termine à 1 Stunde · 4.444 CZK",
+        "includes": "Diese Heilung und <link>Sacred Geometry Ancient Crystal Healing</link> an zwei getrennten Terminen. Beim Buchen des ersten Termins bezahlst du beide Sitzungen. Die Reihenfolge und den zweiten Termin vereinbaren wir mit dir.",
         "href": "/crystal-healing",
-        "linkLabel": "Über die Ancient Crystal Healing"
+        "bookLabel": "Paket buchen"
       }
     ],
     "relatedHeading": "Verbinde sie mit Kristallen",
@@ -2428,7 +2430,7 @@
     "relatedCta": "Die Ancient Crystal Healing entdecken",
     "bookingTitle": "Heilen und Erneuern",
     "duration": "60 Minuten",
-    "bookingNote": "Einzelsitzung, persönlich in Prag (Vršovice). Wähle einen Termin und bezahle sicher online — deine Buchung wird sofort per E-Mail bestätigt.",
+    "bookingNote": "Beide Angebote finden vor Ort in Prag (Vršovice) statt.",
     "inquiry": "Hallo, ich interessiere mich für die Sacred Geometry Sacred Rites Healing.",
     "originEyebrow": "Der Ursprung",
     "originHeading": "Ein Kristallritus aus Sacred Geometry II",
@@ -4032,8 +4034,12 @@
     "bookingNote": "Vor Beginn der Serie brauchst du eine Life Activation. Auch die Teilnahme an Empower Thyself ist Pflicht, entweder vor oder während der Serie. Bei der Buchung des Beratungsgesprächs in Prag (Vršovice) bezahlst du alle zehn Termine. Die neun Heilsitzungen vereinbarst du dann mit Radu im Gespräch.",
     "inquiry": "Hallo, ich interessiere mich für die King Salomon Healing Modality Aura-Region."
   },
+  "PackageBooking": {
+    "firstSession": "Erste Sitzung in Prag: {session}",
+    "paymentNote": "Bei der Buchung deiner ersten Sitzung bezahlst du das gesamte Paket. Die weiteren Termine vereinbaren wir gemeinsam mit dir.",
+    "bookAndPay": "Buchen und bezahlen"
+  },
   "PackagesPage": {
-    "callAboutPackage": "Buche ein kostenloses 30-minütiges Gespräch zum Paket {name}",
     "heroEyebrow": "Für alle, die bereit sind, sich ihrem Weg zu verpflichten",
     "heroTitle": "Pakete",
     "heroSubtitle": "Ein klarer Weg der Heilung und Selbstmeisterung, gegangen als eine Reise",
@@ -4041,10 +4047,10 @@
     "whyBody1": "Unsere Pakete sind für alle geschaffen, die sich bereit fühlen, sich ganz ihrem Weg zu verpflichten. Sie verbinden kraftvolle Sitzungen und Kurse in einer Reihenfolge, die sich immer wieder bewährt hat, sodass jeder Schritt dich auf den nächsten vorbereitet. Wenn es dir ernst ist mit deiner Heilung und deiner Selbstmeisterung, ist ein Paket der unterstützendste Weg, deine Verwandlung zu beginnen.",
     "whyBody2": "Wenn du dir einen klaren Weg schenkst, gehen die Veränderungen tiefer: ein stärkeres Gefühl für deinen Sinn, ein klareres Bewusstsein dafür, wer du bist, und eine neue Art zu sein, mit mehr Freude, Fülle und Licht in deinem Leben.",
     "includedInEmpower": "In {brand} enthalten",
+    "pricingNote": "Wir ziehen 10 % von der Summe der Einzelpreise ab und runden den Paketpreis dann auf volle 100 CZK auf. Die angezeigte Ersparnis bezieht sich auf den Endpreis.",
     "empowerItem": "{brand} + Initiation (2-tägiger Kurs)",
     "kshmItem": "{name} (10 Sitzungen)",
     "save": "Du sparst {amount}",
-    "getStarted": "Lass uns beginnen",
     "awaken": {
       "eyebrow": "Der Anfang",
       "name": "Erwachen",
@@ -4075,11 +4081,9 @@
     "whyHeading": "Warum ein Heilungspaket?",
     "whyStatement": "Manches heilt in Schichten.",
     "whyBody1": "Jede Heilsitzung ist für sich schon kraftvoll. Manche Muster liegen jedoch tiefer: ein alter Schmerz, eine Gewohnheit, die immer wiederkehrt, eine Müdigkeit, die keine Ruhe erreicht. Unsere Heilungspakete verbinden Sitzungen, die sich gegenseitig unterstützen, sodass jede den Boden für die nächste bereitet.",
-    "whyBody2": "Gemeinsam finden wir die richtige Reihenfolge und das richtige Tempo für deine Sitzungen, damit du Zeit hast, jeden Schritt zu integrieren und die Veränderung in deinem Alltag zu spüren.",
+    "whyBody2": "Wir planen die weiteren Termine gemeinsam, damit du Zeit hast, die Veränderungen zwischen den Sitzungen wahrzunehmen.",
     "whyBody3": "Wende dich mit jeder Frage gern an uns. Wir sprechen gern mit dir darüber.",
     "save": "Du sparst {amount} · {pct} %",
-    "getStarted": "Lass uns beginnen",
-    "start": "Hallo, ich möchte mit dem Paket {name} beginnen.",
     "activation": {
       "eyebrow": "Hier beginnen die meisten",
       "name": "Aktivierungsweg"
@@ -4095,6 +4099,11 @@
     "vitality": {
       "eyebrow": "Für deine Energie",
       "name": "Vitalität"
+    },
+    "crystal": {
+      "eyebrow": "Zwei getrennte Termine à eine Stunde",
+      "name": "Kristallheilungs-Paket",
+      "order": "Wir entscheiden gemeinsam, welche Heilung zuerst stattfindet"
     },
     "customHeading": "Ein Paket nur für dich",
     "customBody": "Wir stellen auch Heilungspakete nach deinen eigenen Bedürfnissen zusammen. Erzähl uns, was du gerade durchlebst, und wir gestalten gemeinsam einen Weg für dich.",
@@ -4137,7 +4146,6 @@
       "text": "Hast du schon eine Life Activation erhalten? Wähle für deine Full Spirit Activation einen Termin sechs Wochen bis drei Monate danach. Wenn es länger her ist, sprich vor der Buchung mit uns."
     },
     "packageHeading": "Hast du ein Paket gewählt?",
-    "packageBody": "Schreib uns, welches Paket du gewählt hast. Wir planen deine Sitzungen und Kurse gemeinsam mit dir.",
-    "inquiry": "Hallo, ich möchte mit einem eurer Pakete beginnen."
+    "packageBody": "Wähle unten dein Paket, um es vollständig zu bezahlen und deine erste Sitzung in Prag zu buchen. Die weiteren Termine vereinbaren wir gemeinsam mit dir."
   }
 }

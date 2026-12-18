@@ -3,19 +3,15 @@ import Image from "next/image"
 import { getTranslations } from "next-intl/server"
 import { ArrowRight, Check } from "lucide-react"
 import { BRAND } from "@/lib/brand-names"
-import { waLink } from "@/lib/chatbot/config"
+import { HEALING_PACKAGE_PRICING } from "@/lib/package-pricing"
 import { BookLink } from "@/components/book-link"
+import { PackageBooking } from "@/components/package-booking"
 import { HostPortraits } from "@/components/guide-portrait"
 import { Link } from "@/i18n/navigation"
 import { ModalityShell, WhatsAppButton } from "@/components/modality"
 import { ScrollReveal } from "@/components/scroll-reveal"
 
-// Healing packages. The Activation Path (Life Activation + Full Spirit Activation, about 550 €) comes
-// first and is set apart in espresso and gold: it is where most people begin. The three healing
-// packages are each about 10% below the separate prices (rounded down to the hundred, like /packages).
-// Prices come from the session pages; keep them in step if those change. Euros are shown as an
-// approximation at EUR_RATE, rounded to 5 €. Packages are booked through WhatsApp (the Cal.com events
-// charge the full session prices); the free 30-minute call is offered below the cards.
+// Individual prices come from the session pages. Euro estimates are rounded to 5 €.
 
 type Item = { name: string; price: number; href: string }
 
@@ -48,6 +44,7 @@ export default async function HealingPackages({ params }: { params: Promise<{ lo
 
   const isis: Item = { name: await title("IsisHealing"), price: 6150, href: "/isis-healing" }
   const crystal: Item = { name: await title("CrystalHealing"), price: 3669, href: "/crystal-healing" }
+  const sacredRites: Item = { name: await title("SacredRitesHealing"), price: 3669, href: "/sacred-rites-healing" }
   const habits: Item = { name: await title("NegativeHabits"), price: 4900, href: "/treating-negative-habits" }
   const cord: Item = { name: await title("EmotionalCordCutting"), price: 3669, href: "/emotional-cord-cutting" }
   const shamanic: Item = { name: await title("ShamanicAuraClearing"), price: 3669, href: "/shamanic-aura-clearing" }
@@ -55,20 +52,16 @@ export default async function HealingPackages({ params }: { params: Promise<{ lo
   const ensofic: Item = { name: await title("EnsoficReiki"), price: 4900, href: "/ensofic-reiki" }
   const aura: Item = { name: await title("AuraHealing", { brand: BRAND.sacredGeometry }), price: 4800, href: "/aura-healing" }
 
-  const packages: { key: string; price: number; items: Item[]; featured?: boolean }[] = [
-    {
-      key: "activation",
-      price: 13500,
-      featured: true,
-      items: [
-        { name: BRAND.lifeActivation, price: 8500, href: "/life-activation" },
-        { name: BRAND.fullSpiritActivation, price: 8500, href: "/full-spirit-activation" },
-      ],
-    },
-    { key: "emotional", price: 13200, items: [isis, crystal, habits] },
-    { key: "clearing", price: 12100, items: [cord, shamanic, soul] },
-    { key: "vitality", price: 12000, items: [crystal, ensofic, aura] },
-  ]
+  const itemsByPackage = {
+    activation: [
+      { name: BRAND.lifeActivation, price: 8500, href: "/life-activation" },
+      { name: BRAND.fullSpiritActivation, price: 8500, href: "/full-spirit-activation" },
+    ],
+    emotional: [isis, crystal, habits],
+    clearing: [cord, shamanic, soul],
+    vitality: [crystal, ensofic, aura],
+    crystal: [crystal, sacredRites],
+  }
 
   return (
     <ModalityShell bg="healing-stones.jpg" position="center">
@@ -120,15 +113,16 @@ export default async function HealingPackages({ params }: { params: Promise<{ lo
         </div>
       </section>
 
-      {/* ── The four packages, two by two ── */}
+      {/* ── Healing packages ── */}
       <section id="packages" className="relative scroll-mt-24 py-12 md:py-20">
         <div className="mx-auto grid max-w-5xl items-stretch gap-6 px-6 md:grid-cols-2">
-          {packages.map((p, i) => {
-            const value = p.items.reduce((sum, it) => sum + it.price, 0)
+          {HEALING_PACKAGE_PRICING.map((p, i) => {
+            const items = itemsByPackage[p.key]
+            const value = items.reduce((sum, it) => sum + it.price, 0)
             const name = t(`${p.key}.name`)
-            const dark = p.featured
+            const dark = p.key === "activation"
             return (
-              <ScrollReveal key={p.key} delay={(i % 2) * 0.08} className="h-full">
+              <ScrollReveal key={p.key} delay={(i % 2) * 0.08} className="h-full md:last:odd:col-span-2 md:last:odd:mx-auto md:last:odd:w-[calc(50%-0.75rem)]">
                 <div
                   className={`flex h-full flex-col rounded-3xl p-8 transition-all duration-300 hover:-translate-y-1 ${
                     dark
@@ -159,7 +153,7 @@ export default async function HealingPackages({ params }: { params: Promise<{ lo
                   </div>
 
                   <ul className={`mt-6 space-y-4 border-t pt-6 ${dark ? "border-[#e7c667]/25" : "border-primary/15"}`}>
-                    {p.items.map((it) => (
+                    {items.map((it) => (
                       <li key={it.name} className="flex gap-3">
                         <span
                           className={`mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${
@@ -179,22 +173,12 @@ export default async function HealingPackages({ params }: { params: Promise<{ lo
                       </li>
                     ))}
                   </ul>
-                  <div className="mt-auto pt-7">
-                    <a
-                      href={waLink(t("start", { name }))}
-                      aria-label={`${t("getStarted")}: ${name} – WhatsApp`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={`flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 font-serif text-sm uppercase tracking-widest transition-all ${
-                        dark
-                          ? "bg-[#e7c667] text-[#2b1e16] hover:bg-[#f0d483]"
-                          : "border border-primary bg-primary text-primary-foreground hover:bg-primary/90"
-                      }`}
-                    >
-                      {t("getStarted")}
-                      <ArrowRight className="h-4 w-4" />
-                    </a>
-                  </div>
+                  <PackageBooking
+                    slug={p.slug}
+                    name={name}
+                    firstSession={p.key === "crystal" ? t(`${p.key}.order`) : items[0].name}
+                    dark={dark}
+                  />
                 </div>
               </ScrollReveal>
             )

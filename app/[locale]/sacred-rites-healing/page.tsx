@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { HealingSessionPage, healingSessionMetadata } from "@/components/healing-session-page"
+import { CRYSTAL_HEALING_PACKAGE } from "@/lib/package-pricing"
 
 const config = {
   namespace: "SacredRitesHealing",
@@ -8,9 +9,8 @@ const config = {
   heroImage: "healing-stones.jpg",
   heroPosition: "center 50%",
   heroCaption: "Healing stones · photo by Dan Farrell, Unsplash",
-  investment: "3.669 CZK",
   relatedHref: "/crystal-healing",
-  calEmbed: { link: "all/sacred-rites-healing", namespace: "sacred-rites-healing" },
+  optionSlugs: ["sacred-rites-healing", CRYSTAL_HEALING_PACKAGE.slug],
 }
 
 export function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {

@@ -1,7 +1,8 @@
 import { SITE_KNOWLEDGE } from "./site-knowledge"
 import { MMS_KNOWLEDGE } from "./mms-knowledge"
 import { LOCALE_NAMES } from "./config"
-import { FREE_CALL_URL } from "@/lib/cal"
+import { CAL_ORIGIN, FREE_CALL_URL } from "@/lib/cal"
+import { HEALING_PACKAGE_PRICING, PACKAGE_PRICING } from "@/lib/package-pricing"
 
 // Curated, high-confidence facts (from the site's structured data + key pages).
 // Kept first in the knowledge base so the most-asked questions are answered cleanly.
@@ -25,6 +26,18 @@ const KEY_FACTS = `
   right first step together. Book it online: ${FREE_CALL_URL}
 - Empower Thyself initiation (first level of initiation): the booking includes a Life Activation
   before the two-day in-person programme, followed by weekly check-ins and support for many months.
+- Packages (/packages): Life Activation is included in Empower Thyself, not charged twice.
+  Negative Energy Removal and Emotional Cord Cutting are valued at 3,669 CZK each.
+${PACKAGE_PRICING.map(({ key, slug, price, total, savings }) => `  - ${key}: ${price} CZK (separately ${total} CZK; save ${savings} CZK) — ${CAL_ORIGIN}/all/${slug}`).join("\n")}
+- Healing packages (/healing-packages):
+${HEALING_PACKAGE_PRICING.map(({ slug, price }) => `  - ${slug.replaceAll("-", " ")}: ${price} CZK — ${CAL_ORIGIN}/all/${slug}`).join("\n")}
+- For these eight packages, use the package's own booking link, not a free call or a single-session link.
+  The full package is paid at booking. Only the first in-person appointment in Prague is scheduled then.
+  Awaken, Alchemy, Transformation and Activation Path start with Life Activation. Emotional Healing starts
+  with Isis Healing with Radu, Clearing with Emotional Cord Cutting, and Vitality with Sacred Geometry
+  Ancient Crystal Healing. The Crystal Healing Package includes two separate one-hour visits: Ancient
+  Crystal Healing and Sacred Rites Healing, in either order agreed with the client. The remaining dates
+  are arranged together. Custom packages are by enquiry.
 - Sessions given by Radu only: Isis Healing, Space Realignment, Baby Blessing, Chronos Reading,
   Celestial Code Etheric Reconstruction, Hermetic Rebalancing and King Salomon Healing Modality – Auric Region.
 - Life Activation: activates 22 of 24 DNA strands; ~2 hours; price 8,500 CZK.

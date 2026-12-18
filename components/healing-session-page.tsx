@@ -16,6 +16,7 @@ import { MedicalDisclaimer, ModalityFaq, type FaqItem } from "@/components/modal
 import { Link } from "@/i18n/navigation"
 import { LinkedText } from "@/components/linked-text"
 import { CalcomPopupLoader } from "@/components/calcom-popup-loader"
+import { BookLink } from "@/components/book-link"
 import { getHostNames, GuidePortrait, type BookingHosts } from "@/components/guide-portrait"
 
 type SessionConfig = {
@@ -34,6 +35,8 @@ type SessionConfig = {
   kind?: "healing" | "reading" | "none"
   /** closing invitation to a related page (texts: relatedHeading / relatedBody / relatedCta) */
   relatedHref?: string
+  /** Separate checkouts in the same order as the translated session options. */
+  optionSlugs?: string[]
   /** Two booking buttons side by side (e.g. "Book In Person" / "Book Remote") instead of one. */
   bookOptions?: { labelKey: "bookInPerson" | "bookRemote"; href: string; calEmbed?: CalEmbed }[]
   /** Single Cal.com booking option — opens the popup directly from both the hero and the booking box. Omit for pages using `bookOptions` instead. */
@@ -75,7 +78,7 @@ export async function HealingSessionPage({ locale, config }: { locale: string; c
   const protocol = has("protocol") ? (t.raw("protocol") as { label: string; text: string }[]) : []
   const faq = has("faq") ? (t.raw("faq") as FaqItem[]) : []
   const options = has("options")
-    ? (t.raw("options") as { name: string; meta: string; includes: string; href?: string; linkLabel?: string }[])
+    ? (t.raw("options") as { name: string; meta: string; includes: string; href?: string }[])
     : []
 
   return (
@@ -93,7 +96,7 @@ export async function HealingSessionPage({ locale, config }: { locale: string; c
         position={config.heroPosition}
         caption={config.heroCaption}
         calEmbed={config.calEmbed}
-        bookLabel={bookLabel}
+        bookLabel={config.optionSlugs ? t("optionsHeading") : bookLabel}
       />
 
       <BookingBlock
@@ -101,7 +104,7 @@ export async function HealingSessionPage({ locale, config }: { locale: string; c
         kind={config.kind === "none" ? undefined : (config.kind ?? "healing")}
         title={has("bookingTitle") ? t("bookingTitle") : undefined}
         investment={config.investment}
-        duration={has("duration") ? t("duration") : undefined}
+        duration={!config.optionSlugs && has("duration") ? t("duration") : undefined}
         inquiry={t("inquiry")}
         note={t("bookingNote")}
         bookOptions={config.bookOptions}
@@ -117,20 +120,22 @@ export async function HealingSessionPage({ locale, config }: { locale: string; c
               <p className="mb-3 text-center text-xs uppercase tracking-[0.25em] text-primary">{t("optionsHeading")}</p>
             )}
             <div className="grid gap-3 sm:grid-cols-2">
-              {options.map((o) => (
-                <div key={o.name} className="rounded-lg border border-primary/30 p-4">
+              {options.map((o, i) => (
+                <div key={o.name} className="flex min-w-0 flex-col rounded-lg border border-primary/30 p-4">
                   <p className="font-serif text-lg text-foreground">{o.name}</p>
                   <p className="text-sm font-semibold text-primary">{o.meta}</p>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                     <LinkedText text={o.includes} href={o.href} />
                   </p>
-                  {o.href && o.linkLabel && (
-                    <Link
-                      href={o.href}
-                      className="mt-3 inline-flex items-center gap-1 text-sm text-primary underline underline-offset-4 hover:opacity-80"
-                    >
-                      {o.linkLabel} →
-                    </Link>
+                  {config.optionSlugs?.[i] && (
+                    <div className="mt-auto pt-4">
+                      <BookLink
+                        slug={config.optionSlugs[i]}
+                        className="flex min-h-11 w-full items-center justify-center rounded-md bg-primary px-3 py-2 text-center text-sm font-bold text-primary-foreground hover:brightness-110"
+                      >
+                        {t(`options.${i}.bookLabel`)}
+                      </BookLink>
+                    </div>
                   )}
                 </div>
               ))}

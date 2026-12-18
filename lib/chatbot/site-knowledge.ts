@@ -549,9 +549,8 @@ Hello, I am interested in the Core Will Infusion.
 center 30%
 center 50%
 Amethyst geode · photo by Calvin Chai, Unsplash
-3.669 CZK
 /sacred-rites-healing
-all/crystal-healing
+crystal-healing
 Energy Healing
 Sacred Geometry Ancient Crystal Healing
 Deep rest, renewal and a clear mind
@@ -575,10 +574,10 @@ No. Wear comfortable clothes and come as you are; all you need to do is lie down
 Is it safe?
 Yes. It is a gentle, non-invasive practice: the crystals simply rest on and around you.
 Can I combine it with another healing?
-Yes. The Crystal Healing Package gives you two healings, this Ancient Crystal Healing and the Sacred Geometry Sacred Rites Healing , for 4.444 CZK instead of booking each one separately. We'll arrange the details with you.
+Yes. The Crystal Healing Package includes this healing and Sacred Geometry Sacred Rites Healing in two separate one-hour appointments. You pay 4.444 CZK for both when you book the first. We’ll agree on the order and the second date with you.
 Rest and Restore
 60 Minutes
-One-to-one, in person in Prague (Vršovice). Choose a time and pay securely online — your appointment is confirmed immediately by email.
+Both options are in person in Prague (Vršovice).
 Hello, I am interested in the Sacred Geometry Ancient Crystal Healing.
 The origin
 A healing from Ancient Mu
@@ -591,10 +590,11 @@ Choose your session
 Single session
 1 hour · 3.669 CZK
 The Sacred Geometry Ancient Crystal Healing on its own.
+Book a single session
 Crystal Healing Package
-2 hours · 4.444 CZK
-Two healings at a reduced price: the Sacred Geometry Ancient Crystal Healing and the Sacred Geometry Sacred Rites Healing . We'll arrange the details with you.
-About the Sacred Rites Healing
+2 separate 1-hour sessions · 4.444 CZK
+This healing plus Sacred Geometry Sacred Rites Healing . Pay for both when you book your first visit. We’ll agree with you on which healing comes first and when to meet again.
+Book the package
 Discover the Sacred Rites Healing
 A healing with crystals and sacred chants that reaches deep into the subconscious, to heal old and new wounds and open the way for good fortune.
 Explore the Sacred Rites Healing
@@ -991,8 +991,7 @@ For when other people's negativity weighs on you. Clears what isn't yours and br
 For when someone still lives in your thoughts and it costs you energy. Releases the cords that keep you tied to the past.
 Already had a Life Activation? Book Full Spirit Activation six weeks to three months afterwards. If it’s been longer, talk to us before choosing a date.
 Have You Chosen a Package?
-Write to us and tell us which package you chose. We'll plan your sessions and classes together with you.
-Hello, I would like to start with one of your packages.
+Choose your package below to pay for it in full and book your first session in Prague. We’ll arrange the remaining dates with you.
 
 ## PAGE: /healers-academy
 The Second Level of Initiation
@@ -1042,9 +1041,8 @@ See the Packages
 Why a Healing Package?
 Some things heal in layers.
 Each healing session is powerful on its own. Some patterns sit deeper, though: an old hurt, a habit that keeps returning, a tiredness that rest does not reach. Our healing packages bring together sessions that support one another, so that each one prepares the ground for the next.
-Together we find the right order and pace for your sessions, so that you have time to integrate each step and feel the change in your daily life.
+We’ll plan the timing of your remaining sessions together, so you have time to notice what changes between visits.
 Please reach out to us with any questions. We are happy to talk it through with you.
-Let's Get Started
 Where most people begin
 Activation Path
 For the heart
@@ -1053,6 +1051,9 @@ Release and return to yourself
 Clearing
 For your energy
 Vitality
+Two separate one-hour sessions
+Crystal Healing Package
+Either healing, in the order we agree with you
 A Package Made for You
 We also create healing packages around your own needs. Tell us what you are going through, and we will shape a path together.
 Hello, I would like to ask about your healing packages.
@@ -2035,7 +2036,7 @@ A clear path of healing and self-mastery, walked as one journey
 Why Choose a Package?
 Our packages are created for those who feel ready to commit fully to their journey. They bring together powerful sessions and classes in an order that has proven itself again and again, so that each step prepares you for the next. If you are serious about your healing and your self-mastery, a package is the most supportive way to begin your transformation.
 When you give yourself a clear path, the shifts go deeper: a stronger sense of purpose, a clearer sense of who you are, and a new way of being, with more joy, abundance and Light in your life.
-Let's Get Started
+We take 10% off the total of the individual prices, then round the package price up to the nearest 100 CZK. The savings shown reflect the final price.
 The beginning
 Awaken
 Release what weighs on you, awaken your DNA and spirit, and step into the lineage through your initiation.
@@ -2253,9 +2254,8 @@ Wrote that the book of nature is written in the language of mathematics, its let
 center 30%
 center 50%
 Healing stones · photo by Dan Farrell, Unsplash
-3.669 CZK
 /crystal-healing
-all/sacred-rites-healing
+sacred-rites-healing
 Energy Healing
 Sacred Geometry Sacred Rites Healing
 Heal old and new wounds, and open the way for good fortune
@@ -2279,7 +2279,7 @@ No. Wear comfortable clothes and come as you are; all you need to do is sit, hol
 Is it safe?
 Yes. It is a gentle, non-invasive practice: you simply hold a crystal while the sacred rites are performed.
 Can I combine it with another healing?
-Yes. The Crystal Healing Package gives you two healings, this Sacred Rites Healing and the Sacred Geometry Ancient Crystal Healing , for 4.444 CZK instead of booking each one separately. We'll arrange the details with you.
+Yes. The Crystal Healing Package includes this healing and Sacred Geometry Ancient Crystal Healing in two separate one-hour appointments. You pay 4.444 CZK for both when you book the first. We’ll agree on the order and the second date with you.
 Can I learn to give this healing?
 Yes. It is taught in Sacred Geometry II , the crystal level of the Sacred Geometry series, which follows Sacred Geometry I.
 /sacred-geometry-2
@@ -2287,16 +2287,17 @@ Choose your session
 Single session
 1 hour · 3.669 CZK
 The Sacred Geometry Sacred Rites Healing on its own.
+Book a single session
 Crystal Healing Package
-2 hours · 4.444 CZK
-Two healings at a reduced price: the Sacred Geometry Sacred Rites Healing and the Sacred Geometry Ancient Crystal Healing . We'll arrange the details with you.
-About the Ancient Crystal Healing
+2 separate 1-hour sessions · 4.444 CZK
+This healing plus Sacred Geometry Ancient Crystal Healing . Pay for both when you book your first visit. We’ll agree with you on which healing comes first and when to meet again.
+Book the package
 Pair it with crystals
 The Sacred Geometry Ancient Crystal Healing takes you into deep rest and renewal. Together, the two make the Crystal Healing Package.
 Explore the Ancient Crystal Healing
 Heal and Renew
 60 Minutes
-One-to-one, in person in Prague (Vršovice). Choose a time and pay securely online — your appointment is confirmed immediately by email.
+Both options are in person in Prague (Vršovice).
 Hello, I am interested in the Sacred Geometry Sacred Rites Healing.
 The origin
 A crystal rite from Sacred Geometry II
@@ -3512,6 +3513,10 @@ Please enter your email address.
 Thank you — your subscription request has been received.
 Something went wrong. Please try again or contact us directly.
 You're free to unsubscribe at any time.
+
+## PAGE: (component) package-booking.tsx
+You pay for the full package when you book your first session. We’ll arrange the remaining dates with you.
+Book & pay
 
 ## PAGE: (component) parallax-image.tsx
 end start
