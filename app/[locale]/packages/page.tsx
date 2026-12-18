@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import { getTranslations } from "next-intl/server"
 import { ArrowRight, Check } from "lucide-react"
-import { BookLink } from "@/components/book-link"
+import { PackageBooking } from "@/components/package-booking"
 import { HostPortraits } from "@/components/guide-portrait"
 import { BRAND } from "@/lib/brand-names"
 import { PACKAGE_PRICING } from "@/lib/package-pricing"
@@ -149,20 +149,12 @@ export default async function Packages({ params }: { params: Promise<{ locale: s
                       </li>
                     ))}
                   </ul>
-                  <div className="mt-auto pt-6 lg:pt-5">
-                    <BookLink
-                      slug="30min"
-                      className={`flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 font-serif lg:py-2.5 text-sm uppercase tracking-widest transition-all ${
-                        dark
-                          ? "bg-[#e7c667] text-[#2b1e16] hover:bg-[#f0d483]"
-                          : "border border-primary bg-primary text-primary-foreground hover:bg-primary/90"
-                      }`}
-                    >
-                      {t("getStarted")}
-                      <span className="sr-only">: {t("callAboutPackage", { name: t(`${p.key}.name`) })}</span>
-                      <ArrowRight className="h-4 w-4" />
-                    </BookLink>
-                  </div>
+                  <PackageBooking
+                    slug={p.slug}
+                    name={t(`${p.key}.name`)}
+                    firstSession={itemNames[p.items[0].key]}
+                    dark={dark}
+                  />
                 </div>
               </ScrollReveal>
             )
