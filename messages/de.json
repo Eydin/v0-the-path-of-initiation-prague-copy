@@ -833,7 +833,9 @@
           { "name": "Sacred Geometry Sacred Rites Healing", "description": "Eine Heilung mit Kristallen und heiligen Gesängen, die alte und neue Wunden heilt und den Weg für das Glück öffnet." },
           { "name": "Hermetische Seelenrückholung", "description": "Gewinnt verlorene Fragmente des Selbst zurück und integriert sie zu Ganzheit." },
           { "name": "Lebensfunke — Fernheilung", "description": "Eine Fernheilung, die dir wiederherstellende Energie über jede Entfernung hinweg bringt." },
-          { "name": "Isis-Heilung", "description": "Eine heilige Zeremonie mit der Energie der Göttin Isis, die alten emotionalen Ballast löst und eine Wiedergeburt deines Emotionalkörpers unterstützt." }
+          { "name": "Isis-Heilung", "description": "Eine heilige Zeremonie mit der Energie der Göttin Isis, die alten emotionalen Ballast löst und eine Wiedergeburt deines Emotionalkörpers unterstützt." },
+          { "name": "Sternenkind-Heilung", "description": "Eine eigenständige Heilsitzung mit Kristallen, Klangspiel und Stimmgabel, um den Kopf freizubekommen. Du brauchst keine vorherige Sitzung." },
+          { "name": "Vereinte Chakra-Heilung", "description": "Diese Heilung bezieht alle 2.418 Chakrenpunkte ein, nicht nur die sieben Hauptchakren. Du brauchst keine vorherige Sitzung." }
         ]
       },
       "remote": {
@@ -865,20 +867,13 @@
     "heroEyebrow": "Die King-Salomon-Heilmethode",
     "heroTitle": "Spezialheilungen",
     "heroSubtitle": "Die tiefen Heilungen einer 3.000 Jahre alten Linie",
-    "heroTagline": "Für diejenigen, die bereit sind, über die grundlegenden Sitzungen hinauszugehen",
+    "heroTagline": "Einzelne Heilsitzungen und vollständige Programme in Prag",
     "introLead": "Was ist die King-Salomon-Heilmethode?",
     "introBody1": "Vor über dreitausend Jahren versammelte König Salomon die größten Heiler, Schamanen, Propheten und Alchemisten der Welt und brachte ihre Weisheit in ein einziges lebendiges Heilsystem. Dieses System — die King-Salomon-Heilmethode — wurde seitdem von Lehrer zu Schüler in einer ununterbrochenen Linie bewahrt und weitergegeben.",
-    "introBody2": "Dies sind keine grundlegenden Sitzungen. Es sind die tieferen, spezialisierten Heilungen der Tradition — präzise Arbeit am ätherischen, mentalen und aurischen Körper für diejenigen, die bereit sind, weiterzugehen. Jede wird eins zu eins angeboten. Wenn du dich zu einer davon hingezogen fühlst, melde dich, und wir finden den richtigen Ausgangspunkt für dich.",
-    "kshmGroupTitle": "King-Salomon-Heilmethoden-Sitzungen",
-    "kshmGroupBlurb": "Kernheilungen der Methode. Die Beherrschung all ihrer Zweige erfordert viele Jahre engagierter Ausbildung.",
-    "kshmSessions": [
-      { "name": "Sternenkind-Heilung", "description": "Eine energetische Reinigung deines gesamten Systems mit Kristallen und Klang, die deinen Geist von Ballast befreit und dich mit allem Lebendigen verbindet." },
-      { "name": "Vereinte Chakra-Heilung", "description": "Vereint und erweckt ein Chakrensystem aus 2.418 Punkten, weit über die sieben Hauptchakren hinaus." },
-      { "name": "King Salomon Healing Modality — Aura-Region", "tag": "Spezial", "description": "Eine Serie aus zehn Sitzungen zur tiefen Reinigung und Wiederherstellung deiner Aura, deines energetischen Schutzschilds und des Ortes, an dem du der Welt begegnest." }
-    ],
     "specialtyGroupTitle": "Spezialsitzungen",
-    "specialtyGroupBlurb": "Tiefere, spezialisierte Arbeit der Tradition — jede eins zu eins angeboten.",
+    "specialtyGroupBlurb": "Die Feuerseelen-Infusion kannst du als Einzelsitzung buchen. Die Heilung der Aura-Region bieten wir nur als vollständige Serie an.",
     "specialtySessions": [
+      { "name": "King Salomon Healing Modality — Aura-Region", "description": "Ein Beratungsgespräch und neun Heilsitzungen mit Radu zur Reinigung und Wiederherstellung deiner Aura. Vor Beginn der Serie brauchst du eine Life Activation. Auch die Teilnahme an Empower Thyself ist Pflicht, entweder vor oder während der Serie." },
       { "name": "Fortgeschrittene Ensofische Strahlenheilung", "description": "Drei 90-minütige Sitzungen persönlich, etwa im Abstand von einer Woche: eine tiefe Wandlung von Körper, Geist und Seele, die den Ensofischen Strahl für etwa zehn Monate in deinem Energiefeld versiegelt." },
       { "name": "Feuerseelen-Infusion", "description": "Entfacht das innere Feuer der Seele neu und stellt Leidenschaft, Antrieb und Lebenskraft wieder her, wo du dich erschöpft fühlst." },
       { "name": "Kernwillen-Infusion", "description": "Stärkt deinen Kernwillen — den inneren Sitz persönlicher Kraft, Entschlossenheit und Richtung." },
@@ -4019,8 +4014,8 @@
     ],
     "faq": [
       {
-        "q": "Brauche ich vorher andere Sitzungen?",
-        "a": "Ja. Wir empfehlen eine Life Activation und Empower Thyself, bevor du beginnst. Frag uns, und wir helfen dir, den richtigen Weg zu finden."
+        "q": "Was muss ich vor Beginn der Serie absolviert haben?",
+        "a": "Vor deinem ersten Termin musst du eine Life Activation erhalten haben. Empower Thyself ist ebenfalls erforderlich, aber du kannst auch noch während der Serie teilnehmen."
       },
       {
         "q": "Kann ich eine einzelne Sitzung buchen?",
@@ -4031,12 +4026,12 @@
         "a": "Ein Heilsystem aus der Linie von König Salomon, das in Regionen durchlaufen wird: die physische Region, die Region des Geistes und die Aura-Region. Jede Region ist eine Serie von Sitzungen."
       }
     ],
-    "relatedHeading": "Beginne mit einer einzelnen Sitzung",
+    "relatedHeading": "Eine Alternative als Einzelsitzung: Sternenkind-Heilung",
     "relatedBody": "Die Sternenkind-Heilung, die erste Sitzung der King-Salomon-Heilmethode, kannst du auch einzeln empfangen.",
     "relatedCta": "Die Sternenkind-Heilung entdecken",
-    "bookingTitle": "Beginne die Reise",
+    "bookingTitle": "Die gesamte Serie für die Aura-Region buchen",
     "duration": "10 × 2 Stunden",
-    "bookingNote": "Dies bucht die erste deiner zehn zweistündigen Sitzungen, das Beratungsgespräch, persönlich in Prag (Vršovice), zum vollen Programmpreis. Die neun Heilsitzungen planen wir gemeinsam mit dir, wenn wir uns treffen.",
+    "bookingNote": "Vor Beginn der Serie brauchst du eine Life Activation. Auch die Teilnahme an Empower Thyself ist Pflicht, entweder vor oder während der Serie. Bei der Buchung des Beratungsgesprächs in Prag (Vršovice) bezahlst du alle zehn Termine. Die neun Heilsitzungen vereinbarst du dann mit Radu im Gespräch.",
     "inquiry": "Hallo, ich interessiere mich für die King Salomon Healing Modality Aura-Region."
   },
   "PackagesPage": {

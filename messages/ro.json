@@ -833,7 +833,9 @@
           { "name": "Sacred Geometry Sacred Rites Healing", "description": "O vindecare cu cristale și cântări sacre care vindecă răni vechi și noi și deschide calea norocului." },
           { "name": "Recuperarea hermetică a sufletului", "description": "Recuperează și reintegrează fragmentele pierdute ale sinelui în întregime." },
           { "name": "Scânteia vieții — vindecare la distanță", "description": "O vindecare la distanță care îți aduce energie restauratoare de la orice distanță." },
-          { "name": "Vindecarea Isis", "description": "O ceremonie sacră cu energia zeiței Isis, care eliberează vechiul bagaj emoțional și sprijină renașterea corpului tău emoțional." }
+          { "name": "Vindecarea Isis", "description": "O ceremonie sacră cu energia zeiței Isis, care eliberează vechiul bagaj emoțional și sprijină renașterea corpului tău emoțional." },
+          { "name": "Vindecarea Semințelor Stelare", "description": "O ședință de sine stătătoare cu cristale, clopoței și diapazon pentru a liniști mintea. Nu ai nevoie de o ședință anterioară." },
+          { "name": "Vindecarea Unificată a Chakrelor", "description": "Această vindecare lucrează cu întregul sistem de 2.418 puncte energetice, dincolo de cele șapte chakre principale. Nu ai nevoie de o ședință anterioară." }
         ]
       },
       "remote": {
@@ -865,20 +867,13 @@
     "heroEyebrow": "Modalitatea de vindecare a regelui Solomon",
     "heroTitle": "Vindecări speciale",
     "heroSubtitle": "Vindecările profunde ale unei linii de 3.000 de ani",
-    "heroTagline": "Pentru cei pregătiți să meargă dincolo de ședințele fundamentale",
+    "heroTagline": "Ședințe individuale de vindecare și programe complete la Praga",
     "introLead": "Ce este Modalitatea de Vindecare a Regelui Solomon?",
     "introBody1": "Cu peste trei mii de ani în urmă, regele Solomon a adunat cei mai mari vindecători, șamani, profeți și alchimiști ai lumii și a adus înțelepciunea lor într-un singur sistem viu de vindecare. Acel sistem — Modalitatea de Vindecare a Regelui Solomon — a fost păstrat și transmis, de la profesor la elev, într-o linie neîntreruptă de atunci.",
-    "introBody2": "Acestea nu sunt ședințe fundamentale. Sunt vindecările mai profunde, specializate, ale tradiției — o lucrare precisă asupra corpurilor eteric, mental și auric pentru cei pregătiți să meargă mai departe. Fiecare este oferită individual. Dacă te simți atras de oricare dintre ele, contactează-ne și vom găsi punctul de plecare potrivit pentru tine.",
-    "kshmGroupTitle": "Ședințe ale Modalităților de Vindecare ale Regelui Solomon",
-    "kshmGroupBlurb": "Vindecările de bază ale modalității. Stăpânirea tuturor ramurilor sale necesită mulți ani de pregătire dedicată.",
-    "kshmSessions": [
-      { "name": "Vindecarea Semințelor Stelare", "description": "O curățare energetică a întregului tău sistem, cu cristale și sunet, care limpezește aglomerația din minte și te conectează cu tot ce este viu." },
-      { "name": "Vindecarea Unificată a Chakrelor", "description": "Unifică și trezește un sistem de chakre cu 2.418 puncte, mult dincolo de cele șapte chakre principale." },
-      { "name": "King Salomon Healing Modality — Regiunea Aurică", "tag": "Specializată", "description": "O serie de zece ședințe de purificare și refacere profundă a aurei tale, scutul tău energetic și locul în care te întâlnești cu lumea." }
-    ],
     "specialtyGroupTitle": "Ședințe speciale",
-    "specialtyGroupBlurb": "Lucrare mai profundă, specializată a tradiției — fiecare oferită individual.",
+    "specialtyGroupBlurb": "Poți rezerva o singură ședință de Infuzie a Focului Sufletului. Programul pentru Regiunea Aurică este disponibil doar ca serie completă.",
     "specialtySessions": [
+      { "name": "King Salomon Healing Modality — Regiunea Aurică", "description": "O consultație și nouă ședințe de vindecare cu Radu pentru purificarea și refacerea aurei tale. Înainte de a începe seria, trebuie să primești Life Activation. Participarea la Empower Thyself este și ea obligatorie, fie înainte de serie, fie pe parcursul ei." },
       { "name": "Vindecare avansată cu raza Ensofică", "description": "Trei ședințe de 90 de minute în persoană, la aproximativ o săptămână distanță: o transformare profundă a trupului, minții și sufletului care sigilează Raza Ensofică în câmpul tău energetic pentru aproximativ zece luni." },
       { "name": "Infuzie a Focului Sufletului", "description": "Reaprinde focul interior al sufletului, restabilind pasiunea, motivația și forța vitală acolo unde te simți epuizat." },
       { "name": "Infuzie a Voinței de Bază", "description": "Îți întărește voința de bază — sediul interior al puterii personale, hotărârii și direcției." },
@@ -4019,8 +4014,8 @@
     ],
     "faq": [
       {
-        "q": "Am nevoie mai întâi de alte ședințe?",
-        "a": "Da. Înainte să începi, sunt recomandate Life Activation și Empower Thyself. Întreabă-ne și te ajutăm să găsești drumul potrivit."
+        "q": "Ce trebuie să fac înainte de a începe seria?",
+        "a": "Trebuie să primești Life Activation înainte de prima întâlnire. Participarea la Empower Thyself este obligatorie, dar poți urma cursul și pe parcursul seriei."
       },
       {
         "q": "Pot programa o singură ședință?",
@@ -4031,12 +4026,12 @@
         "a": "Un sistem de vindecare din linia regelui Solomon, parcurs pe regiuni: Regiunea Fizică, Regiunea Minții și Regiunea Aurică. Fiecare regiune este o serie de ședințe."
       }
     ],
-    "relatedHeading": "Începe cu o singură ședință",
+    "relatedHeading": "O alternativă într-o singură ședință: Vindecarea Semințelor Stelare",
     "relatedBody": "Vindecarea Semințelor Stelare, prima ședință din Modalitatea de Vindecare a Regelui Solomon, poate fi primită și separat.",
     "relatedCta": "Descoperă Vindecarea Semințelor Stelare",
-    "bookingTitle": "Începe călătoria",
+    "bookingTitle": "Rezervă seria completă pentru Regiunea Aurică",
     "duration": "10 × 2 ore",
-    "bookingNote": "Aceasta rezervă prima dintre cele zece ședințe de 2 ore, consultația, în persoană la Praga (Vršovice), la prețul integral al programului. Cele nouă ședințe de vindecare le vom programa împreună cu tine când ne întâlnim.",
+    "bookingNote": "Înainte de a începe seria, trebuie să primești Life Activation. Participarea la Empower Thyself este și ea obligatorie, fie înainte de serie, fie pe parcursul ei. Achită toate cele zece întâlniri când rezervi consultația la Praga (Vršovice). La consultație vei stabili cu Radu datele celor nouă ședințe de vindecare.",
     "inquiry": "Bună, sunt interesat(ă) de Regiunea Aurică King Salomon Healing Modality."
   },
   "PackagesPage": {

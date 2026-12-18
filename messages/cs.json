@@ -833,7 +833,9 @@
           { "name": "Sacred Geometry Sacred Rites Healing", "description": "Léčení krystaly a posvátnými zpěvy, které uzdravuje staré i nové rány a otevírá cestu štěstí." },
           { "name": "Hermetický návrat duše", "description": "Získává zpět a znovu integruje ztracené fragmenty já do celistvosti." },
           { "name": "Jiskra života — dálkové léčení", "description": "Dálkové léčení, které k vám na jakoukoli vzdálenost přináší obnovující energii." },
-          { "name": "Léčení Isis", "description": "Posvátný obřad s energií bohyně Isis, který uvolňuje staré emoční zátěže a podporuje znovuzrození vašeho emočního těla." }
+          { "name": "Léčení Isis", "description": "Posvátný obřad s energií bohyně Isis, který uvolňuje staré emoční zátěže a podporuje znovuzrození vašeho emočního těla." },
+          { "name": "Léčení hvězdného semene", "description": "Samostatné léčení pomocí krystalů, zvonkohry a ladičky, které pomáhá zklidnit zahlcenou mysl. Předchozí sezení není nutné." },
+          { "name": "Sjednocené léčení čaker", "description": "Léčení pracuje s celým systémem 2 418 čakrových bodů, nejen se sedmi hlavními čakrami. Předchozí sezení není nutné." }
         ]
       },
       "remote": {
@@ -865,20 +867,13 @@
     "heroEyebrow": "Léčebná modalita krále Šalomouna",
     "heroTitle": "Speciální léčení",
     "heroSubtitle": "Hluboká léčení tříletisícileté linie",
-    "heroTagline": "Pro ty, kdo jsou připraveni jít za hranice základních sezení",
+    "heroTagline": "Jednotlivá léčení a ucelené programy v Praze",
     "introLead": "Co je léčebná modalita krále Šalomouna?",
     "introBody1": "Před více než třemi tisíci lety shromáždil král Šalomoun největší léčitele, šamany, proroky a alchymisty světa a spojil jejich moudrost do jednoho živého léčebného systému. Tento systém — léčebná modalita krále Šalomouna — je od té doby uchováván a předáván z učitele na žáka v nepřerušené linii.",
-    "introBody2": "Toto nejsou základní sezení. Jsou to hlubší, specializovaná léčení tradice — přesná práce na éterickém, mentálním a aurickém těle pro ty, kdo jsou připraveni jít dál. Každé je nabízeno individuálně. Pokud vás některé z nich přitahuje, ozvěte se nám a najdeme pro vás ten správný výchozí bod.",
-    "kshmGroupTitle": "Sezení léčebných modalit krále Šalomouna",
-    "kshmGroupBlurb": "Základní léčení modality. Zvládnutí všech jejích větví vyžaduje mnoho let oddaného výcviku.",
-    "kshmSessions": [
-      { "name": "Léčení hvězdného semene", "description": "Energetická očista celého vašeho systému pomocí krystalů a zvuku, která vyčistí zahlcenou mysl a propojí vás se vším živým." },
-      { "name": "Sjednocené léčení čaker", "description": "Sjednocuje a probouzí systém čaker o 2 418 bodech, daleko za hranicí sedmi hlavních čaker." },
-      { "name": "King Salomon Healing Modality — aurická oblast", "tag": "Speciální", "description": "Série deseti sezení hluboké očisty a obnovy vaší aury, vašeho energetického štítu a místa, kde se setkáváte se světem." }
-    ],
     "specialtyGroupTitle": "Speciální sezení",
-    "specialtyGroupBlurb": "Hlubší, specializovaná práce tradice — každé nabízeno individuálně.",
+    "specialtyGroupBlurb": "Vlévání ohně duše si můžete rezervovat jako samostatné sezení. Léčení aurické oblasti nabízíme pouze jako ucelenou sérii.",
     "specialtySessions": [
+      { "name": "King Salomon Healing Modality — aurická oblast", "description": "Radu vás provede konzultací a devíti léčebnými sezeními zaměřenými na očistu a obnovu vaší aury. Před zahájením série je nutné absolvovat Life Activation. Povinný je také kurz Empower Thyself, který můžete absolvovat před sérií nebo v jejím průběhu." },
       { "name": "Pokročilé léčení paprskem Ensof", "description": "Tři 90minutová sezení osobně, zhruba s týdenním odstupem: hluboká proměna těla, mysli i duše, která zapečetí paprsek Ensof ve vašem energetickém poli zhruba na deset měsíců." },
       { "name": "Vlévání ohně duše", "description": "Znovu zapaluje vnitřní oheň duše a obnovuje vášeň, hnací sílu a životní energii tam, kde se cítíte vyčerpáni." },
       { "name": "Vlévání jádra vůle", "description": "Posiluje vaše jádro vůle — vnitřní sídlo osobní síly, odhodlání a směřování." },
@@ -4019,8 +4014,8 @@
     ],
     "faq": [
       {
-        "q": "Potřebuji předchozí sezení?",
-        "a": "Ano. Než začnete, doporučujeme Life Activation a Empower Thyself. Zeptejte se nás a pomůžeme vám najít správnou cestu."
+        "q": "Co musím absolvovat před zahájením série?",
+        "a": "Před první schůzkou musíte absolvovat Life Activation. Kurz Empower Thyself je také povinný, ale můžete ho absolvovat i v průběhu série."
       },
       {
         "q": "Mohu si objednat jen jedno sezení?",
@@ -4031,12 +4026,12 @@
         "a": "Léčebný systém z linie krále Šalomouna, kterým se prochází po oblastech: fyzická oblast, oblast mysli a aurická oblast. Každá oblast je sérií sezení."
       }
     ],
-    "relatedHeading": "Začněte jedním sezením",
+    "relatedHeading": "Samostatná alternativa: Léčení hvězdného semene",
     "relatedBody": "Léčení hvězdného semene, první sezení léčebné modality krále Šalomouna, můžete přijmout i samostatně.",
     "relatedCta": "Prozkoumat léčení hvězdného semene",
-    "bookingTitle": "Vydejte se na cestu",
+    "bookingTitle": "Rezervace celé série léčení aurické oblasti",
     "duration": "10 × 2 hodiny",
-    "bookingNote": "Tímto rezervujete první z deseti dvouhodinových sezení, konzultaci, osobně v Praze (Vršovice), za plnou cenu programu. Devět léčebných sezení naplánujeme společně s vámi při setkání.",
+    "bookingNote": "Před zahájením série je nutné absolvovat Life Activation. Povinný je také kurz Empower Thyself, který můžete absolvovat před sérií nebo v jejím průběhu. Při rezervaci úvodní konzultace v Praze (Vršovicích) zaplatíte za všech deset setkání. Termíny devíti léčebných sezení s vámi Radu domluví při konzultaci.",
     "inquiry": "Dobrý den, mám zájem o aurickou oblast King Salomon Healing Modality."
   },
   "PackagesPage": {

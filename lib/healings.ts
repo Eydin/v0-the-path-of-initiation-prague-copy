@@ -37,12 +37,12 @@ export async function getHealingGroups(locale?: string) {
   ]
 
   // where each one takes place
-  const auraFormat: Healing["format"][] = ["inPerson", "inPerson", "inPerson", "inPerson", "both", "both", "inPerson", "inPerson", "inPerson", "remote", "inPerson"]
+  const auraFormat: Healing["format"][] = ["inPerson", "inPerson", "inPerson", "inPerson", "both", "both", "inPerson", "inPerson", "inPerson", "remote", "inPerson", "inPerson", "inPerson"]
 
-  const auraEnergy: Healing[] = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((i) => ({
+  const auraEnergy: Healing[] = auraFormat.map((format, i) => ({
     name: i === 0 ? t("groups.auraEnergy.items.0.name", { brand: BRAND.sacredGeometry }) : t(`groups.auraEnergy.items.${i}.name`),
     description: t(`groups.auraEnergy.items.${i}.description`),
-    format: auraFormat[i],
+    format,
     ...(i === 0
       ? { price: "4.800 CZK", bookSlug: "aura-healing", detailsHref: "/aura-healing" }
       : {}),
@@ -74,6 +74,8 @@ export async function getHealingGroups(locale?: string) {
     ...(i === 8 ? { price: "6.150 CZK", bookSlug: "soul-retrieval", detailsHref: "/soul-retrieval" } : {}),
     ...(i === 9 ? { price: "6.150 CZK", bookSlug: "spark-of-life", detailsHref: "/spark-of-life" } : {}),
     ...(i === 10 ? { price: "6.150 CZK", bookSlug: "isis-healing", detailsHref: "/isis-healing" } : {}),
+    ...(i === 11 ? { price: "4.900 CZK", bookSlug: "starseed-healing", detailsHref: "/starseed-healing" } : {}),
+    ...(i === 12 ? { price: "4.900 CZK", bookSlug: "unified-chakra-healing", detailsHref: "/unified-chakra-healing" } : {}),
   }))
 
   // The remote-capable sessions also appear in "Aura & Energy" above — same cards, so the two never drift apart.

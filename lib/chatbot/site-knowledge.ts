@@ -1101,6 +1101,10 @@ Spark of Life — Distance Healing
 A remote healing that carries restorative energy to you across any distance.
 Isis Healing
 A sacred ceremony with the energy of the Goddess Isis that releases old emotional baggage and supports a rebirth of your emotional body.
+Starseed Healing
+A standalone healing with crystals, chimes and a tuning fork to clear mental clutter. No previous session is needed.
+Unified Chakra Healing
+This healing works with the full system of 2,418 chakra points, beyond the seven main chakras. No previous session is needed.
 Remote Healings
 Receive healing from wherever you are, anywhere in the world.
 Readings & Guidance
@@ -1351,18 +1355,18 @@ A clearer mind and calmer thoughts
 Stronger intuition
 An easier connection with the angelic forces
 Inner strength
-Do I need previous sessions?
-Yes. A Life Activation and Empower Thyself are recommended before you begin. Ask us and we will help you find the right path.
+What do I need to complete before the series starts?
+You must receive Life Activation before your first appointment. Empower Thyself is also required, but you can attend it during the series if you haven’t already.
 Can I book a single session?
 No. The Auric Region is one complete process of ten sessions, and once you begin, it is completed as a whole.
 What is the King Salomon Healing Modality?
 A system of healing from the lineage of King Salomon, worked through in regions: the Physical, the Mind and the Auric Region. Each region is a series of sessions.
-Begin with a single session
+A standalone alternative: Starseed Healing
 Starseed Healing, the first session of the King Salomon Healing Modality, can also be received on its own.
 Explore Starseed Healing
-Begin the Journey
+Book the full Auric Region series
 10 × 2 Hours
-This books the first of your ten 2-hour sessions, the consultation, in person in Prague (Vršovice), at the full programme price. We'll schedule the nine healing sessions together with you when you meet.
+Life Activation is required before you begin. You must also attend Empower Thyself, either before or during the series. You pay for all ten appointments when you book the consultation in Prague (Vršovice). Radu will arrange the nine healing sessions with you then.
 Hello, I am interested in the King Salomon Healing Modality — Auric Region.
 
 ## PAGE: /laser-light-healing
@@ -2610,21 +2614,13 @@ Hello, I would like to learn more about Spark of Life distance healing.
 The King Salomon Healing Modality
 Specialty Healings
 The deep healings of a 3,000-year lineage
-For those ready to go beyond the foundational sessions
+Individual healings and complete programmes in Prague
 What is the King Salomon Healing Modality?
 Over three thousand years ago, King Salomon gathered the greatest healers, shamans, prophets and alchemists of the world and brought their wisdom into one living system of healing. That system — the King Salomon Healing Modality — has been kept and passed down, teacher to student, in an unbroken lineage ever since.
-These are not foundational sessions. They are the deeper, specialised healings of the tradition — precise work on the etheric, mental and auric bodies for those who are ready to go further. Each is offered one-to-one. If you feel drawn to any of them, reach out and we will find the right starting point for you.
-King Salomon Healing Modalities Sessions
-Core healings of the modality. Mastering all of its branches takes many years of dedicated training.
-Starseed Healing
-An energetic cleanse of your whole system with crystals and sound, clearing the clutter of the mind and connecting you to all living things.
-Unified Chakra Healing
-Unifies and awakens a chakra system of 2,418 points, far beyond the seven main chakras.
-King Salomon Healing Modality — Auric Region
-Specialty
-A ten-session series of deep purification and restoration of your aura, your energetic shield and meeting point with the world.
 Specialty Sessions
-Deeper, specialised work of the tradition — each offered one-to-one.
+You can book Fire Soul Infusion as a single session. The Auric Region is offered only as a complete series.
+King Salomon Healing Modality — Auric Region
+A consultation and nine healing sessions with Radu to purify and restore your aura. Life Activation is required before you begin. You must also attend Empower Thyself, either before or during the series.
 Advanced Ensofic Ray Healing
 Three 90-minute sessions in person, about a week apart: a deep transformation of body, mind and soul that seals the Ensofic Ray in your energy field for about ten months.
 Fire Soul Infusion
@@ -2634,6 +2630,7 @@ Strengthens your core will — the inner seat of personal power, resolve and dir
 Archangel Michael Interstellar Tube of Light
 Calls on Archangel Michael to surround you in a column of protective light, clearing and shielding your energy field.
 Hermetic Rebalancing
+Specialty
 Realigns body, mind and spirit through the Hermetic laws, restoring deep inner equilibrium where life has pulled you out of balance.
 Etheric Reconstruction
 Rebuilds and repairs the etheric body across its layers, mending energetic damage held over long periods of time.
@@ -3671,6 +3668,10 @@ spark-of-life
 /spark-of-life
 isis-healing
 /isis-healing
+starseed-healing
+/starseed-healing
+unified-chakra-healing
+/unified-chakra-healing
 life-purpose-reading
 /life-purpose-reading
 intuitive-crystal-reading

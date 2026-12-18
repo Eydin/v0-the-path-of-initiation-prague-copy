@@ -38,19 +38,6 @@ export default async function SpecialtyHealings({
   const inquiry = t("inquiry")
 
   // each card links to its own page and opens its Cal.com booking popup
-  const kshmCards = [
-    { bookSlug: "starseed-healing", detailsHref: "/starseed-healing", price: "4.900 CZK" },
-    { bookSlug: "unified-chakra-healing", detailsHref: "/unified-chakra-healing", price: "4.900 CZK" },
-    { bookSlug: "kshm-auric-region", detailsHref: "/kshm-auric-region", price: "85.500 CZK" },
-  ]
-  const kshmSessions: Healing[] = kshmCards.map((card, i) => ({
-    name: t(`kshmSessions.${i}.name`),
-    tag: t.has(`kshmSessions.${i}.tag`) ? t(`kshmSessions.${i}.tag`) : undefined,
-    description: t(`kshmSessions.${i}.description`),
-    ...card,
-  }))
-
-  // each card links to its own page and opens its Cal.com booking popup
   const specialtyCards: {
     price: string
     detailsHref?: string
@@ -58,6 +45,7 @@ export default async function SpecialtyHealings({
     bookOptions?: Healing["bookOptions"]
     format?: Healing["format"]
   }[] = [
+    { bookSlug: "kshm-auric-region", detailsHref: "/kshm-auric-region", price: "85.500 CZK", format: "inPerson" },
     { bookSlug: "advanced-ensofic-ray-healing", detailsHref: "/advanced-ensofic-ray-healing", price: "11.900 CZK" },
     { bookSlug: "fire-soul-infusion", detailsHref: "/fire-soul-infusion", price: "6.150 CZK" },
     { bookSlug: "core-will-infusion", detailsHref: "/core-will-infusion", price: "6.150 CZK" },
@@ -79,11 +67,11 @@ export default async function SpecialtyHealings({
     { bookSlug: "chronos-reading", detailsHref: "/chronos-reading", price: "6.150 CZK" },
   ]
 
-  const specialtySessions: Healing[] = Array.from({ length: 11 }, (_, i) => ({
+  const specialtySessions: Healing[] = specialtyCards.map((card, i) => ({
     name: t(`specialtySessions.${i}.name`),
     tag: t.has(`specialtySessions.${i}.tag`) ? t(`specialtySessions.${i}.tag`) : undefined,
     description: t(`specialtySessions.${i}.description`),
-    ...specialtyCards[i],
+    ...card,
   }))
 
   return (
@@ -97,14 +85,7 @@ export default async function SpecialtyHealings({
 
       <GuideIntro lead={t("introLead")}>
         <Body>{t("introBody1")}</Body>
-        <Body>{t("introBody2")}</Body>
       </GuideIntro>
-
-      <HealingGroup
-        title={t("kshmGroupTitle")}
-        blurb={t("kshmGroupBlurb")}
-        items={kshmSessions}
-      />
 
       <HealingGroup
         title={t("specialtyGroupTitle")}
